@@ -1,0 +1,230 @@
+"""Turn an episode JSON into a finished vertical video.
+
+    python3 -m engine.build episodes/<slug>.json            # full render -> out/<slug>/
+    python3 -m engine.build episodes/<slug>.json --check    # only check frames (contact sheet)
+"""
+import json, math, os, random, subprocess, sys
+import numpy as np
+import soundfile as sf
+from PIL import Image, ImageDraw
+from . import art as A
+from .art import W, H, FPS
+from .scenes import SCENES, knock_times, title_card
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MODELS = os.environ.get("TTS_MODELS", os.path.join(ROOT, "models"))
+SR = 24000
+FIXED = {"jumpscare": 0.9}
+
+# ---------------- voice ----------------
+def synth(ep, outdir):
+    from kokoro_onnx import Kokoro
+    k = Kokoro(os.path.join(MODELS, "kokoro-v1.0.onnx"), os.path.join(MODELS, "voices-v1.0.bin"))
+    durs = []
+    for i, sc in enumerate(ep["scenes"]):
+        text = sc.get("text", "").strip()
+        if not text: durs.append(0.0); continue
+        s, sr = k.create(text, voice=sc.get("voice", ep.get("voice", "am_onyx")), speed=sc.get("speed", ep.get("speed", 0.8)), lang="en-us")
+        idx = np.where(np.abs(s) > 0.01)[0]
+        s = s[max(0, idx[0]-800): idx[-1]+2400]
+        sf.write(os.path.join(outdir, f"line{i}.wav"), s, sr)
+        durs.append(len(s)/sr)
+    return durs
+
+def timeline(ep, durs):
+    t, out = 0.0, []
+    for i, (sc, d) in enumerate(zip(ep["scenes"], durs)):
+        kind = sc["kind"]
+        lead = sc.get("lead", 1.4 if i == 0 else 0.0)
+        gap = sc.get("gap", 0.7)
+        if kind == "door": gap = max(gap, 0.4 + 0.6*sc.get("opts", {}).get("knocks", 0))
+        dur = FIXED.get(kind, lead + d + gap) if not d else lead + d + gap
+        if kind == "end": dur = max(dur, 2.2)
+        out.append(dict(i=i, kind=kind, text=sc.get("text", ""), opts=sc.get("opts", {}), fx=sc.get("fx", []),
+                        sfx=sc.get("sfx", []), echo=sc.get("echo", False), start=t, lead=lead, speech=d, dur=dur,
+                        hero=ep.get("hero", {"age": "kid"}), title=ep["title"]))
+        t += dur
+    return out
+
+# ---------------- captions ----------------
+def chunks(text, maxw=3):
+    out, cur = [], []
+    for w in text.split():
+        cur.append(w)
+        if len(cur) >= maxw or w.endswith((".", ",", "?", "!", "...")): out.append(" ".join(cur)); cur = []
+    if cur: out.append(" ".join(cur))
+    return out
+
+def caption_at(sc, t):
+    ts = t - sc["lead"]
+    if not sc["text"] or ts < 0 or ts > sc["speech"] + 0.3 or sc["kind"] in ("end", "phone"): return None
+    cs = chunks(sc["text"]); tot = sum(len(c)+4 for c in cs); acc = 0
+    for c in cs:
+        span = (len(c)+4)/tot*sc["speech"]
+        if ts < acc + span: return c
+        acc += span
+    return cs[-1]
+
+def draw_caption(img, text, red=False):
+    d = ImageDraw.Draw(img); size = 76; f = A.font(A.FONT_CAP, size)
+    while f.getlength(text) > W-140 and size > 44: size -= 4; f = A.font(A.FONT_CAP, size)
+    d.text((W//2, 1440), text, font=f, anchor="mm", fill=(255, 70, 70) if red else (255, 255, 255), stroke_width=8, stroke_fill=(0, 0, 0))
+
+# ---------------- frame ----------------
+def frame(sc, t, n, total_t):
+    img, (z, (cx, cy)) = SCENES[sc["kind"]](t, sc)
+    fx = sc["fx"]
+    if "heartbeat" in fx:
+        ph = (t % 0.9)/0.9; z *= 1 + 0.012*math.exp(-ph*10)
+    if "shake" in fx:
+        cx += 6*math.sin(t*41); cy += 5*math.sin(t*37)
+    if z != 1.0:
+        cw, ch = W/z, H/z
+        x0 = min(max(cx - cw/2, 0), W-cw); y0 = min(max(cy - ch/2, 0), H-ch)
+        img = img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0+cw, y0+ch))
+    if "flicker" in fx and (int(t*11) % 7 == 0 or int(t*5) % 13 == 0):
+        img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 150)))
+    if "red" in fx:
+        img.alpha_composite(Image.new("RGBA", (W, H), (120, 0, 10, 60)))
+    if "dark" in fx:
+        img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 90)))
+    if "static" in fx:
+        g = np.random.default_rng(n).integers(0, 255, (H//6, W//6), dtype=np.uint8)
+        st = Image.fromarray(g, "L").resize((W, H), Image.NEAREST).convert("RGBA"); st.putalpha(50)
+        img.alpha_composite(st)
+    if sc["i"] == 0 and t < sc["lead"] + 1.2:
+        title_card(img, sc["title"], int(255*min(1, (sc["lead"] + 1.2 - t)/0.4)), 560)
+    img.alpha_composite(A.vignette())
+    cap = caption_at(sc, t)
+    if cap: draw_caption(img, cap, red=("red_caption" in fx))
+    rgb = Image.blend(img.convert("RGB"), A.grain(n % 4), 0.06)
+    if t < 0.2 and sc["i"] > 0 and sc["kind"] != "jumpscare":
+        rgb = Image.blend(Image.new("RGB", (W, H)), rgb, t/0.2)
+    return rgb
+
+def render_scene(sc, outdir):
+    n = int(round(sc["dur"]*FPS)); out = os.path.join(outdir, f"scene{sc['i']:02d}.mp4"); tmp = out[:-4] + ".tmp.mp4"
+    if os.path.exists(out) and os.environ.get("RESUME"): return out
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", tmp],
+                         stdin=subprocess.PIPE)
+    for k in range(n): p.stdin.write(frame(sc, k/FPS, k, 0).tobytes())
+    p.stdin.close()
+    if p.wait() != 0: raise RuntimeError(f"ffmpeg failed on scene {sc['i']}")
+    os.replace(tmp, out); return out
+
+# ---------------- audio ----------------
+def mix_audio(TL, outdir):
+    from scipy.signal import butter, lfilter
+    lp = lambda x, f: lfilter(*butter(2, f/(SR/2)), x)
+    total = TL[-1]["start"] + TL[-1]["dur"]; N = int(total*SR) + SR; t = np.arange(N)/SR
+    rng = np.random.default_rng(0)
+    mix = (0.05*np.sin(2*np.pi*55*t) + 0.035*np.sin(2*np.pi*82.4*t + 0.5*np.sin(2*np.pi*0.1*t)) + 0.02*np.sin(2*np.pi*116.5*t))
+    mix *= 0.7 + 0.3*np.sin(2*np.pi*0.07*t)
+    mix += lp(rng.normal(0, 1, N), 500)*(0.25 + 0.2*np.sin(2*np.pi*0.13*t))*0.12
+
+    def add(sig, at, g=1.0):
+        i = int(at*SR); j = min(N, i+len(sig))
+        if i < N: mix[i:j] += g*sig[:j-i]
+    def env(n, a, dcy): tt = np.arange(n)/SR; return np.minimum(1, tt/a)*np.exp(-tt*dcy), tt
+    def knock():
+        n = int(0.35*SR); e, tt = env(n, 0.001, 22)
+        return 0.9*(np.sin(2*np.pi*95*tt)*e + 0.6*np.sin(2*np.pi*180*tt)*np.exp(-tt*35)) + 0.5*lp(rng.normal(0, 1, n), 2500)*np.exp(-tt*90)
+    def sting(d=3.5):
+        n = int(d*SR); e, tt = env(n, 0.08, 0.9)
+        return 0.06*sum(np.sin(2*np.pi*f*tt + 3*np.sin(2*np.pi*6*tt)*0.002*f) for f in (622, 659, 698, 932))*e
+    def hit():  # jumpscare: loud dissonant slam
+        n = int(1.2*SR); e, tt = env(n, 0.003, 3.0)
+        s = sum(np.sin(2*np.pi*f*tt) for f in (73, 110, 466, 494, 988, 1046))*0.12 + lp(rng.normal(0, 1, n), 4000)*0.5
+        return s*e
+    def heartbeat(d):
+        n = int(d*SR); out = np.zeros(n); tt = np.arange(int(0.25*SR))/SR
+        beat = np.sin(2*np.pi*50*tt)*np.exp(-tt*25)
+        for k in np.arange(0, d, 0.9):
+            for off in (0, 0.22):
+                i = int((k+off)*SR); j = min(n, i+len(beat))
+                if j > i: out[i:j] += beat[:j-i]*(1 if off == 0 else 0.7)
+        return out*0.5
+    def creak():
+        n = int(1.4*SR); tt = np.arange(n)/SR
+        f = 180 + 60*np.sin(2*np.pi*0.7*tt)
+        return 0.08*np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*lp(np.abs(rng.normal(0, 1, n)), 900)*np.sin(np.pi*tt/1.4)
+    def whisper(d=2.0):
+        n = int(d*SR); tt = np.arange(n)/SR
+        from scipy.signal import butter as b2
+        hp = lfilter(*b2(2, [2000/(SR/2), 7000/(SR/2)], "band"), rng.normal(0, 1, n))
+        return 0.25*hp*(0.5+0.5*np.sin(2*np.pi*3.1*tt))**2*np.sin(np.pi*tt/d)
+    def buzz():
+        n = int(0.9*SR); tt = np.arange(n)/SR
+        return 0.15*np.sin(2*np.pi*170*tt)*((tt % 0.45) < 0.3)
+    def footsteps(d=2.0):
+        out = np.zeros(int(d*SR))
+        for k in np.arange(0, d-0.3, 0.55):
+            s = knock()*0.35; i = int(k*SR); j = min(len(out), i+len(s)); out[i:j] += s[:j-i]
+        return out
+    def thunder():
+        n = int(3*SR); e, tt = env(n, 0.02, 1.2); return lp(rng.normal(0, 1, n), 150)*e*1.2
+    def static(d):
+        return rng.normal(0, 1, int(d*SR))*0.05
+
+    for sc in TL:
+        base = sc["start"]; sp = sc["lead"] + sc["speech"]
+        if sc["speech"]:
+            v, _ = sf.read(os.path.join(outdir, f"line{sc['i']}.wav"))
+            if sc["echo"]:
+                o = np.concatenate([v, np.zeros(int(0.7*SR))])
+                for k in (1, 2, 3): i = int(0.22*k*SR); o[i:i+len(v)] += v*(0.35**k)
+                v = o
+            add(v, base + sc["lead"])
+        for kt in knock_times(sc) if sc["kind"] == "door" else []: add(knock(), base + kt, 0.9)
+        if sc["kind"] == "jumpscare": add(hit(), base + 0.05, 1.0)
+        for s in sc["sfx"]:
+            name, _, when = s.partition("@")
+            at = base + (sc["lead"] + float(when)*sc["speech"] if when else sc["lead"])
+            {"sting": lambda: add(sting(), at), "heartbeat": lambda: add(heartbeat(sc["dur"]), base),
+             "creak": lambda: add(creak(), at), "whisper": lambda: add(whisper(), at, 1.0), "buzz": lambda: add(buzz(), at),
+             "footsteps": lambda: add(footsteps(), at), "thunder": lambda: add(thunder(), at, 0.8),
+             "static": lambda: add(static(sc["dur"]), base), "hit": lambda: add(hit(), at)}[name]()
+    mix = mix[:int(total*SR)]
+    f = int(1.0*SR); mix[-f:] *= np.linspace(1, 0, f)
+    mix = mix/np.max(np.abs(mix))*0.92
+    path = os.path.join(outdir, "mix.wav"); sf.write(path, mix.astype(np.float32), SR)
+    return path, total
+
+# ---------------- main ----------------
+def main(path, check=False):
+    ep = json.load(open(path))
+    slug = ep.get("slug") or os.path.splitext(os.path.basename(path))[0]
+    outdir = os.path.join(ROOT, "out", slug); os.makedirs(outdir, exist_ok=True)
+    durs = synth(ep, outdir)
+    TL = timeline(ep, durs)
+    total = TL[-1]["start"] + TL[-1]["dur"]
+    print(f"length {total:.1f}s across {len(TL)} scenes")
+    if total > 60: print("WARNING: over 60 seconds - shorten the story")
+    # check frames: two moments per scene
+    thumbs = []
+    for sc in TL:
+        for f in (0.35, 0.85):
+            thumbs.append(frame(sc, min(sc["dur"]-0.05, sc["lead"] + f*max(sc["speech"], sc["dur"]-sc["lead"])), 0, total).resize((216, 384)))
+    cols = 8; rows = math.ceil(len(thumbs)/cols)
+    sheet = Image.new("RGB", (216*cols, 384*rows))
+    for k, im in enumerate(thumbs): sheet.paste(im, ((k % cols)*216, (k//cols)*384))
+    sheet.save(os.path.join(outdir, "check.jpg"), quality=85)
+    if check: print("check sheet:", os.path.join(outdir, "check.jpg")); return
+    files = [render_scene(sc, outdir) for sc in TL]
+    with open(os.path.join(outdir, "list.txt"), "w") as fh:
+        for f in files: fh.write(f"file '{os.path.basename(f)}'\n")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", "list.txt", "-c", "copy", "video_only.mp4"], cwd=outdir, check=True)
+    mix, _ = mix_audio(TL, outdir)
+    final = os.path.join(outdir, "video.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "video_only.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", final],
+                   cwd=outdir, check=True)
+    # thumbnail: first scene with title
+    frame(TL[0], TL[0]["lead"]*0.5, 0, total).save(os.path.join(outdir, "thumbnail.jpg"), quality=90)
+    json.dump(ep.get("post", {}), open(os.path.join(outdir, "post.json"), "w"), indent=2)
+    for f in files + [os.path.join(outdir, "video_only.mp4")]: os.remove(f)
+    print("done:", final)
+
+if __name__ == "__main__":
+    main(sys.argv[1], "--check" in sys.argv)

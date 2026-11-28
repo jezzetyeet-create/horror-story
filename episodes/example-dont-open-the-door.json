@@ -1,0 +1,201 @@
+{
+  "title": "DON'T OPEN IT",
+  "slug": "example-dont-open-the-door",
+  "story_type": "original",
+  "voice": "am_onyx",
+  "speed": 0.82,
+  "hero": {
+    "age": "teen",
+    "skin": 0,
+    "hair": 3,
+    "shirt": 4
+  },
+  "scenes": [
+    {
+      "kind": "room",
+      "text": "At three oh seven a.m., Emma's phone buzzed. A text. From her mom.",
+      "opts": {
+        "room": "bedroom",
+        "props": [
+          "bed",
+          "door"
+        ],
+        "hero": {
+          "x": 700,
+          "y": 1640,
+          "look": -1
+        },
+        "zoom": [
+          1.0,
+          1.1
+        ]
+      },
+      "sfx": [
+        "buzz@0.1"
+      ]
+    },
+    {
+      "kind": "phone",
+      "text": "Are you awake? Don't leave your room. Someone is in the house.",
+      "opts": {
+        "time": "3:07 AM",
+        "contact": "Mom",
+        "messages": [
+          {
+            "text": "Are you awake?",
+            "at": 0.0
+          },
+          {
+            "text": "Don't leave your room.",
+            "at": 0.3
+          },
+          {
+            "text": "Someone is in the house.",
+            "at": 0.6
+          }
+        ]
+      },
+      "sfx": [
+        "buzz@0.0",
+        "buzz@0.3",
+        "buzz@0.6"
+      ]
+    },
+    {
+      "kind": "room",
+      "text": "Emma froze. Down the hall... slow footsteps. Getting closer.",
+      "opts": {
+        "room": "hallway",
+        "hero": {
+          "x": 540,
+          "y": 1960,
+          "view": "back",
+          "scale": 1.0
+        },
+        "creature": {
+          "kind": "shadow",
+          "x": 540,
+          "y": 1130,
+          "scale": 0.28,
+          "reveal_at": 0.5
+        },
+        "zoom": [
+          1.0,
+          1.15
+        ],
+        "focus": [
+          540,
+          950
+        ]
+      },
+      "fx": [
+        "heartbeat",
+        "flicker"
+      ],
+      "sfx": [
+        "heartbeat",
+        "footsteps@0.3"
+      ]
+    },
+    {
+      "kind": "door",
+      "text": "Then, a soft knock on her bedroom door. Emma, sweetie. It's Mom. Let me in.",
+      "opts": {
+        "room": "bedroom",
+        "knocks": 2,
+        "clock": "3:09"
+      },
+      "sfx": [
+        "heartbeat"
+      ],
+      "fx": [
+        "heartbeat"
+      ]
+    },
+    {
+      "kind": "phone",
+      "text": "Her phone lit up one last time. That's not me. I'm hiding in the garage.",
+      "opts": {
+        "time": "3:09 AM",
+        "contact": "Mom",
+        "messages": [
+          {
+            "text": "Are you awake?",
+            "at": 0
+          },
+          {
+            "text": "Don't leave your room.",
+            "at": 0
+          },
+          {
+            "text": "Someone is in the house.",
+            "at": 0
+          },
+          {
+            "text": "That's not me.",
+            "at": 0.35,
+            "creepy": true
+          },
+          {
+            "text": "I'm hiding in the garage.",
+            "at": 0.6,
+            "creepy": true
+          }
+        ]
+      },
+      "fx": [
+        "red_caption"
+      ],
+      "sfx": [
+        "buzz@0.35",
+        "sting@0.4"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "The doorknob started to turn. And the voice whispered... I can hear you texting.",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "eye_color": "red"
+        }
+      },
+      "echo": true,
+      "fx": [
+        "flicker",
+        "red"
+      ],
+      "sfx": [
+        "whisper@0.6",
+        "creak@0.0"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "eye_color": "red"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "She Got a Text at 3AM... \"Don't Open the Door\" #horror #shorts",
+    "caption": "Never open the door at 3AM. \ud83d\udeaa\ud83d\udc41\ufe0f #horror #scarystories #horrorstory #creepy #animation",
+    "description": "An original animated horror short. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "scarystories",
+      "horrorstory",
+      "creepy",
+      "animation",
+      "shorts"
+    ]
+  }
+}
