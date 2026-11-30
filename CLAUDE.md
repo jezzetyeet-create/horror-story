@@ -1,6 +1,7 @@
 # Horror Shorts: daily run instructions
 
-This repo makes one complete, animated, ~1-minute horror story per run and posts it.
+This repo makes a WEEKLY BATCH of 7 complete, animated, ~1-minute horror stories and schedules them on YouTube,
+one per day (see POSTING.md). Repeat steps 1-3 for each of the 7 stories, then post them all.
 Each scheduled run starts in a fresh session. Follow these steps in order.
 
 ## 0. Setup check
@@ -47,9 +48,9 @@ Fill `post`: `youtube_title` (under 100 chars, ends with #shorts), `caption` (Ti
 - Pull 3 frames from the final video with ffmpeg and look at them before posting.
 
 ## 4. Post
-See `POSTING.md` for how to publish with the connected posting tool and what `config.json` → `approval` means.
+Follow `POSTING.md` exactly (YouTube Studio in the owner's built-in browser, scheduled one per day).
 
 ## 5. Record and save
 - Append to `episodes/log.json`: date, slug, title, story_type, premise (one line), creature, setting, twist, post links.
 - Commit `episodes/` and any engine changes (never commit `out/` or `models/`). Push to the default branch.
-- Finish with a 2-line summary: title + where it was posted (or why it wasn't).
+- Finish with a short summary: the 7 titles and the day/time each goes public (or what didn't post and why).

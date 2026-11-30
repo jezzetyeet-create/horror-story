@@ -1,1 +1,8 @@
-{"approval": true, "post_time_local": "18:00", "timezone": "America/New_York"}
+{
+  "batch_size": 7,
+  "publish_time_local": "18:00",
+  "timezone": "America/Havana",
+  "platforms": [
+    "youtube"
+  ]
+}
