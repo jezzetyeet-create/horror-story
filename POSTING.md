@@ -8,6 +8,12 @@ If the built-in browser can't be reached (computer off / app closed) or YouTube 
 videos anyway, push them to the `media` branch, record them in `episodes/log.json` as `"posted": false`, and finish by
 telling the owner what is waiting. Never type passwords; the owner signs in themselves.
 
+## HARD RULE: never touch the owner's old videos
+The channel has old videos and drafts from 2017–2019 (Roblox recordings, "My pain your healing", etc.). NEVER open,
+edit, publish, schedule, change the visibility of, or delete ANY video or draft that this program did not upload.
+Only touch a video you just uploaded in this same run (its title matches an episode in `episodes/log.json` and it was
+created today). Never use bulk actions or "select all" in Content. If unsure whether a video is ours, leave it alone.
+
 ## Weekly batch
 Each run makes **7 episodes** and schedules them to go public one per day at `config.json → publish_time_local`
 (timezone `config.json → timezone`), starting the day after the run. Scheduled videos stay private until their time,
