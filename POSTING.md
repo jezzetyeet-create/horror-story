@@ -16,7 +16,8 @@ created today). Never use bulk actions or "select all" in Content. If unsure whe
 
 ## Weekly batch
 Each run makes **7 episodes** and schedules them to go public one per day at `config.json → publish_time_local`
-(timezone `config.json → timezone`), starting the day after the run. Scheduled videos stay private until their time,
+(timezone `config.json → timezone`). Start on the day after the LATEST `scheduled_for` date in `episodes/log.json`,
+or tomorrow if that is later, so batches never overlap or leave gaps. Record each episode's `scheduled_for` date. Scheduled videos stay private until their time,
 so the owner can watch or delete them in YouTube Studio during the week.
 
 ## Step 1: put the videos at public links
