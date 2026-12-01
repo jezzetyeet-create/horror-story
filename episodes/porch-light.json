@@ -1,0 +1,144 @@
+{
+  "title": "THREE FLASHES",
+  "slug": "porch-light",
+  "story_type": "original",
+  "voice": "af_sarah",
+  "speed": 0.84,
+  "hero": {
+    "age": "teen",
+    "skin": 2,
+    "hair": 3,
+    "shirt": 5
+  },
+  "scenes": [
+    {
+      "kind": "exterior",
+      "text": "Every night at ten, the porch light across the street flashes three times. Never more, never less. Mom says it's the old man saying goodnight. We always flash ours back.",
+      "opts": {
+        "place": "house"
+      },
+      "fx": [
+        "flicker"
+      ],
+      "sfx": [
+        "creak@0.8"
+      ]
+    },
+    {
+      "kind": "window",
+      "text": "Mom works nights now, so tonight it was my job. Ten o'clock. Three flashes. I flipped our switch. On. Off. On.",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 1,
+          "eye_color": "yellow",
+          "reveal_at": 2.0
+        }
+      },
+      "fx": [
+        "flicker"
+      ],
+      "sfx": [
+        "buzz@0.75"
+      ]
+    },
+    {
+      "kind": "window",
+      "text": "Then his light flashed again. Faster. Faster. Like he was screaming. And something tall stepped out of his front door.",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 1,
+          "eye_color": "yellow",
+          "x": 610,
+          "y": 1480,
+          "scale": 0.7,
+          "reveal_at": 0.55
+        }
+      },
+      "fx": [
+        "flicker",
+        "heartbeat"
+      ],
+      "sfx": [
+        "sting@0.6",
+        "heartbeat@0.7"
+      ]
+    },
+    {
+      "kind": "phone",
+      "text": "I texted Mom. She wrote back. Honey, he died last spring. That house has been empty for months.",
+      "opts": {
+        "time": "10:03 PM",
+        "contact": "Mom",
+        "messages": [
+          {
+            "text": "the old man's light is going crazy",
+            "me": true,
+            "at": 0.0
+          },
+          {
+            "text": "Honey... he died last spring.",
+            "at": 0.35
+          },
+          {
+            "text": "That house has been empty for months.",
+            "at": 0.6,
+            "creepy": true
+          }
+        ]
+      },
+      "sfx": [
+        "buzz@0.35",
+        "buzz@0.6"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "So every night, for years... we'd been telling something across the street that we were home. Alone.",
+      "echo": true,
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 1,
+          "eye_color": "yellow"
+        }
+      },
+      "fx": [
+        "red",
+        "flicker"
+      ],
+      "sfx": [
+        "whisper@0.6"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 1,
+          "eye_color": "yellow"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "Mom's Rule: When the Porch Light Flashes 3 Times, Flash Back #shorts",
+    "caption": "Three flashes every night at 10. We always answered. We shouldn't have. \ud83d\udca1\ud83d\udc41\ufe0f #horror #scarystories #creepy #horrorstory #animation",
+    "description": "An original animated horror short about a nightly porch-light ritual and the house across the street. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "scarystories",
+      "creepy",
+      "horrorstory",
+      "animation",
+      "shorts"
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "title": "COUNT OUT LOUD",
+  "slug": "count-out-loud",
+  "story_type": "original",
+  "voice": "af_nicole",
+  "speed": 0.86,
+  "hero": {
+    "age": "adult",
+    "skin": 0,
+    "hair": 1,
+    "shirt": 4
+  },
+  "scenes": [
+    {
+      "kind": "room",
+      "text": "In this town, when the power goes out, everyone does the same thing. You count the people in your house. Out loud.",
+      "opts": {
+        "room": "kitchen",
+        "props": [
+          "window"
+        ],
+        "hero": {
+          "x": 700,
+          "y": 1380,
+          "scale": 0.9
+        }
+      },
+      "fx": [
+        "flicker"
+      ],
+      "sfx": [
+        "buzz@0.1"
+      ]
+    },
+    {
+      "kind": "room",
+      "text": "I live alone. So last night, when the lights died, I said it into the dark. One.",
+      "opts": {
+        "room": "kitchen",
+        "props": [
+          "window"
+        ],
+        "hero": {
+          "x": 700,
+          "y": 1380,
+          "scale": 0.9,
+          "eyes": "open"
+        }
+      },
+      "fx": [
+        "dark"
+      ],
+      "sfx": [
+        "static@0.05"
+      ]
+    },
+    {
+      "kind": "room",
+      "text": "And from the hallway, something answered. Two.",
+      "opts": {
+        "room": "hallway",
+        "hero": {
+          "x": 540,
+          "y": 1400,
+          "scale": 0.9,
+          "view": "back"
+        },
+        "creature": {
+          "kind": "crawler",
+          "eye_color": "white",
+          "x": 600,
+          "y": 930,
+          "scale": 0.32,
+          "reveal_at": 0.6
+        }
+      },
+      "fx": [
+        "dark",
+        "heartbeat"
+      ],
+      "sfx": [
+        "whisper@0.65",
+        "heartbeat@0.7"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "I ran. In the morning I told my neighbor. She went quiet. Then she said, you keep counting until nobody answers. It only leaves on the last number.",
+      "opts": {
+        "place": "street",
+        "people": [
+          {
+            "age": "elder",
+            "skin": 2,
+            "shirt": 2,
+            "x": 760,
+            "y": 1330,
+            "scale": 0.4,
+            "eyes": "scared"
+          }
+        ],
+        "hero": {
+          "x": 380,
+          "y": 1330,
+          "scale": 0.4
+        }
+      }
+    },
+    {
+      "kind": "face",
+      "text": "Tonight the power went out again. I said one. And from every room in my house... two. Three. Four.",
+      "echo": true,
+      "opts": {
+        "creature": {
+          "kind": "crawler",
+          "eye_color": "white"
+        }
+      },
+      "fx": [
+        "red",
+        "flicker"
+      ],
+      "sfx": [
+        "whisper@0.5"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "crawler",
+          "eye_color": "white"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "When the Power Goes Out, Count Out Loud. I Live Alone. #shorts",
+    "caption": "One. ...Two. I live alone. \ud83d\udd6f\ufe0f\ud83d\udc41\ufe0f #horror #scarystories #creepy #horrorstory #animation",
+    "description": "An original animated horror short about a town's blackout rule and a voice that counts back. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "scarystories",
+      "creepy",
+      "horrorstory",
+      "animation",
+      "shorts"
+    ]
+  }
+}

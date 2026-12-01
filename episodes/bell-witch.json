@@ -1,0 +1,29 @@
+{
+  "title": "THE BELL WITCH",
+  "slug": "bell-witch",
+  "story_type": "reported",
+  "voice": "bm_daniel",
+  "speed": 0.84,
+  "hero": {"age": "adult", "skin": 0, "hair": 1, "shirt": 3},
+  "scenes": [
+    {"kind": "exterior", "text": "1817. A farm in Tennessee. People say it started with knocking on the walls at night. Then scratching. Then something gnawing at the bedposts.",
+     "opts": {"place": "house"}, "sfx": ["creak@0.5", "creak@0.85"]},
+    {"kind": "room", "text": "The family said they heard chains dragging across the floor. Their sheets were pulled off the beds by hands no one could see.",
+     "opts": {"room": "bedroom", "props": ["bed", "door"], "light_under_door": true, "hero": {"x": 800, "y": 1380, "scale": 0.85, "scared_at": 0.5}},
+     "fx": ["flicker"], "sfx": ["footsteps@0.2", "sting@0.6"]},
+    {"kind": "door", "text": "Then it started to talk. Visitors claimed the voice could repeat two sermons, from two churches miles apart, word for word, at the same time.",
+     "opts": {"scratches": true, "scratch_at": 0.2, "knocks": 3, "clock": "1817"}, "fx": ["dark"], "sfx": ["whisper@0.4"]},
+    {"kind": "window", "text": "After four years, it said goodbye, and promised to return in seven. People say it kept that promise.",
+     "opts": {"creature": {"kind": "faceless", "outfit": 0, "x": 610, "y": 1500, "scale": 0.8, "reveal_at": 0.5}}, "fx": ["heartbeat"], "sfx": ["heartbeat@0.5"]},
+    {"kind": "face", "text": "Then it made one last promise. It would come back in one hundred and seven years. That was 1935. Nobody is sure it ever left.", "echo": true,
+     "opts": {"creature": {"kind": "faceless", "outfit": 0}}, "fx": ["red"], "sfx": ["whisper@0.8"]},
+    {"kind": "jumpscare", "opts": {"creature": {"kind": "faceless", "outfit": 0, "eye_color": "white"}}},
+    {"kind": "end", "text": "", "opts": {}}
+  ],
+  "post": {
+    "youtube_title": "The Bell Witch: The Voice That Promised to Come Back #shorts",
+    "caption": "Tennessee, 1817. Knocks, chains, and a voice that made one last promise. 🔔👁️ #horror #bellwitch #scarystories #haunted #paranormal #animation",
+    "description": "The Bell Witch legend of Adams, Tennessee, told the way people have reported it since 1817. An animated horror short. New scary story every night.",
+    "hashtags": ["horror", "bellwitch", "scarystories", "haunted", "paranormal", "animation", "shorts"]
+  }
+}
