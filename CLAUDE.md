@@ -71,6 +71,8 @@ Follow `POSTING.md` → "Cloud upload (default)". Scheduled runs are cloud-only:
 - Finish with a short summary: titles and the day/time each goes public (or what didn't post and why).
 
 ## 6. Optimize and refresh the hub (every run, keep it short)
+CLOUD RUNS: get numbers through Windsor (POSTING.md → "Views"), never through the browser. Skip any item below that
+only YouTube Studio can give.
 - In YouTube Studio → Content → Shorts, read views and comments for this program's Shorts (only ones in log.json).
   For each PUBLIC one, open `studio.youtube.com/video/<id>/analytics/tab-overview/period-default` (views, likes,
   "Stayed to watch" %, subscribers, watch hours) and `studio.youtube.com/video/<id>/comments` (new comment text).
