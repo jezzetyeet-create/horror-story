@@ -1,6 +1,6 @@
 # Horror Shorts: daily run instructions
 
-This repo runs once a DAY and makes a small batch (`config.json → batch_size`, normally 3) of complete, animated,
+This repo runs once a DAY and makes `config.json → batch_size` (now 1) new complete, animated,
 ~1-minute horror stories and schedules them on YouTube into the next free release slots (see POSTING.md).
 The owner's Claude usage is limited and shared with other work: be efficient, skip work that isn't needed, and never
 make more than batch_size videos in one run.
@@ -18,7 +18,8 @@ make NOTHING this run: just do step 6 (optimize) and finish. If the computer/bro
 Any `episodes/*.json` that has no entry in `episodes/log.json` is a story written earlier and not built yet.
 Build those first (they count toward batch_size) before writing new ones.
 Also any log entry with `"posted": false` was built but not uploaded: rebuild it (out/ is not kept) and upload it first
-into the earliest empty slot, then update its log entry (it counts toward batch_size).
+into the earliest empty slot, then update its log entry. Waiting uploads do NOT count toward batch_size: upload all of
+them (as many as YouTube allows today) and still make batch_size new ones.
 
 ## 1. Write a NEW story
 Rules (from the channel owner, do not break them):

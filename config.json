@@ -1,5 +1,5 @@
 {
-  "batch_size": 3,
+  "batch_size": 1,
   "per_day": 1,
   "slots": [
     "18:00",
