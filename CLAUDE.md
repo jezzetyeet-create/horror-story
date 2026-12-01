@@ -17,6 +17,8 @@ make NOTHING this run: just do step 6 (optimize) and finish. If the computer/bro
 ## 0c. Use stories already written
 Any `episodes/*.json` that has no entry in `episodes/log.json` is a story written earlier and not built yet.
 Build those first (they count toward batch_size) before writing new ones.
+Also any log entry with `"posted": false` was built but not uploaded: rebuild it (out/ is not kept) and upload it first
+into the earliest empty slot, then update its log entry (it counts toward batch_size).
 
 ## 1. Write a NEW story
 Rules (from the channel owner, do not break them):

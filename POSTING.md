@@ -63,5 +63,11 @@ for (const t of ['dragenter','dragover','drop']) tgt.dispatchEvent(new DragEvent
 8. Confirm in Content → **Shorts** tab that the video appears once with the right visibility / scheduled time.
    Record the video URL (Studio shows it under "Video link") in `episodes/log.json`.
 
+## Daily upload limit
+On 2026-11-30 the 3rd upload of the day failed with "Daily upload limit reached" (unverified channel). If it appears,
+close the dialog, log the rest as `"posted": false`, and tell the owner they can lift it by verifying the channel
+("Verify" link in the upload dialog). Also: the browser pane may be tiny; `resize_window` 1280x900 first, and click the
+title/description boxes by coordinate (ref clicks can miss), then confirm both texts with javascript before Next.
+
 ## Not set up yet
 Instagram, TikTok, Facebook: not connected. Ask the owner before adding them.

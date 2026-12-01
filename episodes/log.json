@@ -100,5 +100,44 @@
     "scheduled_for": "2026-12-07",
     "publish_time": "18:00 America/Havana (Studio 'Local Time' GMT-05:00)",
     "posted": "YouTube Short, scheduled public 2026-12-07 18:00: https://youtube.com/shorts/SF5I18MRllo"
+  },
+  {
+    "date": "2026-11-30",
+    "slug": "after-three",
+    "title": "AFTER THREE",
+    "story_type": "original",
+    "premise": "Trucker rule: the night station signs off at 3 AM; if anyone's still talking after three, turn it off. A voice describes his truck",
+    "creature": "crawler, red eyes (seen in rear-view mirror)",
+    "setting": "night road, truck cab (new 'cab' scene)",
+    "twist": "The radio knob was already off all night; the voice was coming from the back seat",
+    "scheduled_for": "2026-12-08",
+    "publish_time": "18:00 America/Havana (Studio 'Local Time' GMT-05:00)",
+    "posted": "YouTube Short, scheduled public 2026-12-08 18:00: https://youtube.com/shorts/ux-2TS_bPzs"
+  },
+  {
+    "date": "2026-11-30",
+    "slug": "flatwoods-hill",
+    "title": "THE FLATWOODS HILL",
+    "story_type": "reported",
+    "premise": "1952 Flatwoods, WV: a light falls on a farm hill; locals climb up and meet a 10-ft glowing-faced figure and a burning mist (Flatwoods Monster)",
+    "creature": "tall, plain dark body, yellow eyes",
+    "setting": "woods hill under red sky, country road",
+    "twist": "Experts said it was an owl, but people reported the grass flattened in a path wider than a car",
+    "scheduled_for": "2026-12-09",
+    "publish_time": "18:00 America/Havana (Studio 'Local Time' GMT-05:00)",
+    "posted": "YouTube Short, scheduled public 2026-12-09 18:00: https://youtube.com/shorts/8N4iy1gSFvY"
+  },
+  {
+    "date": "2026-11-30",
+    "slug": "covered-mirrors",
+    "title": "COVERED MIRRORS",
+    "story_type": "original",
+    "premise": "At Grandma's house every mirror is covered at night; if a sheet falls, don't look. Teen looks and sees something tall behind her reflection",
+    "creature": "shadow, white eyes",
+    "setting": "hallway mirror, grandma's bedroom (new 'mirror' scene)",
+    "twist": "Grandma's uncovered mirror shows the girl alone in bed, yet the arms holding her squeeze tighter",
+    "scheduled_for": null,
+    "posted": false,
+    "not_posted_reason": "2026-11-30: YouTube 'Daily upload limit reached' after 2 uploads (channel needs phone verification). Upload next run into the earliest empty slot (Dec 10)."
   }
 ]
