@@ -1,0 +1,210 @@
+{
+  "title": "CAMERA FOUR",
+  "slug": "camera-four",
+  "story_type": "original",
+  "voice": "am_michael",
+  "speed": 0.86,
+  "hero": {
+    "age": "adult",
+    "skin": 3,
+    "hair": 0,
+    "shirt": 5
+  },
+  "scenes": [
+    {
+      "kind": "room",
+      "text": "Rule one for night guards at the Delmar Mall. If camera four ever shows someone... don't turn around.",
+      "opts": {
+        "room": "hallway",
+        "hero": {
+          "x": 540,
+          "y": 2150,
+          "look": 0,
+          "scale": 1.0
+        },
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "focus": [
+          540,
+          900
+        ]
+      },
+      "sfx": [
+        "footsteps@0.1"
+      ]
+    },
+    {
+      "kind": "monitor",
+      "text": "At two fourteen a.m., Marcus checked the screens. Empty halls. Empty food court. Nothing. Then camera four, the one that's always black, flickered on.",
+      "opts": {
+        "time": "02:14:07",
+        "feeds": [
+          {
+            "label": "CAM 1",
+            "opts": {
+              "room": "hallway"
+            }
+          },
+          {
+            "label": "CAM 2",
+            "opts": {
+              "room": "kitchen"
+            }
+          },
+          {
+            "label": "CAM 3",
+            "opts": {
+              "room": "basement"
+            }
+          },
+          {
+            "label": "CAM 4",
+            "opts": {
+              "room": "living",
+              "hero": {
+                "x": 540,
+                "y": 1760,
+                "view": "back",
+                "scale": 1.1
+              },
+              "focus_y": 1250,
+              "creature": {
+                "kind": "faceless",
+                "outfit": 2,
+                "eye_color": "white",
+                "x": 540,
+                "y": 1650,
+                "scale": 0.9,
+                "reveal_at": 0.95
+              }
+            },
+            "static_at": -1
+          }
+        ]
+      },
+      "fx": [
+        "static"
+      ],
+      "sfx": [
+        "static",
+        "buzz@0.85"
+      ]
+    },
+    {
+      "kind": "monitor",
+      "text": "It showed his own office. Right now. From behind. His chair. His back. And something pale, standing right behind him.",
+      "opts": {
+        "time": "02:14:31",
+        "feeds": [
+          {
+            "label": "CAM 4",
+            "opts": {
+              "room": "living",
+              "hero": {
+                "x": 540,
+                "y": 1760,
+                "view": "back",
+                "scale": 1.1
+              },
+              "focus_y": 1250,
+              "creature": {
+                "kind": "faceless",
+                "outfit": 2,
+                "eye_color": "white",
+                "x": 560,
+                "y": 1640,
+                "scale": 0.95,
+                "reveal_at": 0.6
+              }
+            }
+          }
+        ]
+      },
+      "fx": [
+        "heartbeat"
+      ],
+      "sfx": [
+        "heartbeat",
+        "sting@0.65"
+      ]
+    },
+    {
+      "kind": "phone",
+      "text": "He texted the day guard. Which way does camera four point? The answer came fast. There is no camera four. We took it out years ago.",
+      "opts": {
+        "time": "2:15 AM",
+        "contact": "Dave (day shift)",
+        "messages": [
+          {
+            "text": "Which way does camera 4 point??",
+            "at": 0.05,
+            "me": true
+          },
+          {
+            "text": "There is no camera 4.",
+            "at": 0.55,
+            "creepy": true
+          },
+          {
+            "text": "We took it out years ago.",
+            "at": 0.75,
+            "creepy": true
+          }
+        ]
+      },
+      "sfx": [
+        "buzz@0.55"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "The feed was never a camera. It was what the thing could see. On the screen, it leaned down and whispered... you can turn around now.",
+      "opts": {
+        "creature": {
+          "kind": "faceless",
+          "outfit": 2,
+          "eye_color": "white"
+        }
+      },
+      "echo": true,
+      "fx": [
+        "flicker",
+        "static"
+      ],
+      "sfx": [
+        "whisper@0.7"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "faceless",
+          "outfit": 2,
+          "eye_color": "white"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "Night Guard Rule #1: Never Trust Camera Four #shorts",
+    "caption": "If camera four shows someone... don't turn around. 📹😨 #horror #scarystories #nightshift #creepy #horrorstory #animation",
+    "description": "An original animated horror short about a mall night guard and a camera that shouldn't exist. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "scarystories",
+      "nightshift",
+      "creepy",
+      "horrorstory",
+      "animation",
+      "shorts"
+    ]
+  }
+}

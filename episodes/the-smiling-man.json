@@ -1,0 +1,148 @@
+{
+  "title": "THE SMILING MAN",
+  "slug": "the-smiling-man",
+  "story_type": "reported",
+  "voice": "bm_george",
+  "speed": 0.85,
+  "hero": {
+    "age": "adult",
+    "skin": 0,
+    "hair": 3,
+    "shirt": 3
+  },
+  "scenes": [
+    {
+      "kind": "exterior",
+      "text": "People online still pass this one around as true. A man was walking home through the city at two a.m. Not a car. Not a sound. The streets were completely empty.",
+      "opts": {
+        "place": "street",
+        "hero": {
+          "x": 280,
+          "y": 1390,
+          "scale": 0.45
+        }
+      },
+      "sfx": [
+        "footsteps@0.1"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "Then he noticed someone at the far end of the block. Dancing. Slowly. Up the middle of the road, toward him.",
+      "opts": {
+        "place": "street",
+        "creature": {
+          "kind": "tall",
+          "outfit": 2,
+          "eye_color": "white",
+          "x": 640,
+          "y": 1450,
+          "scale": 0.22,
+          "reveal_at": 0.3
+        }
+      },
+      "sfx": [
+        "sting@0.5"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "As it got closer, he saw the face. A smile far too wide for a human mouth. Eyes that never blinked.",
+      "opts": {
+        "place": "street",
+        "creature": {
+          "kind": "tall",
+          "outfit": 2,
+          "eye_color": "white",
+          "x": 560,
+          "y": 1700,
+          "scale": 0.55,
+          "reveal_at": 0.0,
+          "grin_at": 0.3
+        }
+      },
+      "fx": [
+        "heartbeat"
+      ],
+      "sfx": [
+        "heartbeat"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "He crossed the street. It stopped dancing. Turned its head, very slowly. And tiptoed straight back toward him, still grinning.",
+      "opts": {
+        "place": "street",
+        "hero": {
+          "x": 240,
+          "y": 1390,
+          "scale": 0.45,
+          "eyes": "scared"
+        },
+        "creature": {
+          "kind": "tall",
+          "outfit": 2,
+          "eye_color": "white",
+          "x": 780,
+          "y": 1720,
+          "scale": 0.6,
+          "reveal_at": 0.0,
+          "grin": 1.0
+        }
+      },
+      "fx": [
+        "flicker"
+      ],
+      "sfx": [
+        "creak@0.5"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "Then, still smiling, it danced away. He said that was the worst part. It wasn't leaving. It was letting him go... this time.",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 2,
+          "eye_color": "white"
+        }
+      },
+      "echo": true,
+      "fx": [
+        "red"
+      ],
+      "sfx": [
+        "whisper@0.7"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 2,
+          "eye_color": "white"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "He Met the Smiling Man at 2AM... #shorts",
+    "caption": "A man walking home at 2AM met someone dancing toward him. 😁🌃 #horror #smilingman #scarystories #creepypasta #urbanlegend #animation",
+    "description": "The Smiling Man, an encounter people online share as true, told as an animated horror short. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "smilingman",
+      "scarystories",
+      "creepypasta",
+      "urbanlegend",
+      "animation",
+      "shorts"
+    ]
+  }
+}

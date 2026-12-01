@@ -1,0 +1,166 @@
+{
+  "title": "THE ELEVATOR GAME",
+  "slug": "the-elevator-game",
+  "story_type": "reported",
+  "voice": "am_onyx",
+  "speed": 0.76,
+  "hero": {
+    "age": "adult",
+    "skin": 0,
+    "hair": 2,
+    "shirt": 1
+  },
+  "scenes": [
+    {
+      "kind": "elevator",
+      "text": "Players online swear this ritual is real. Get in an elevator alone, late at night, on the first floor.",
+      "opts": {
+        "floors": [
+          "1"
+        ],
+        "hero": {
+          "x": 760,
+          "y": 2150
+        }
+      },
+      "sfx": [
+        "buzz@0.8"
+      ]
+    },
+    {
+      "kind": "elevator",
+      "text": "Press floors four, two, six, two, and ten, in that order. Never step out. If anyone gets on... start over.",
+      "opts": {
+        "floors": [
+          "1",
+          "4",
+          "2",
+          "6",
+          "2",
+          "10"
+        ],
+        "hero": {
+          "x": 760,
+          "y": 2150
+        }
+      },
+      "sfx": [
+        "buzz@0.2",
+        "buzz@0.5",
+        "buzz@0.8"
+      ]
+    },
+    {
+      "kind": "elevator",
+      "text": "Then press five. On five, they say a young woman will step in, and stand beside you. Whatever happens, don't look at her. Don't speak to her.",
+      "opts": {
+        "floors": [
+          "10",
+          "5"
+        ],
+        "doors_open_at": 0.35,
+        "creature": {
+          "kind": "faceless",
+          "outfit": 1,
+          "eye_color": "white",
+          "reveal_at": 0.42,
+          "scale": 0.95
+        },
+        "hero": {
+          "x": 800,
+          "y": 2150,
+          "scared_at": 0.5
+        }
+      },
+      "fx": [
+        "flicker"
+      ],
+      "sfx": [
+        "sting@0.45"
+      ]
+    },
+    {
+      "kind": "elevator",
+      "text": "Press one. If it climbs to ten instead, you've left our world. Players say you'll know. You'll be the only person there.",
+      "opts": {
+        "floors": [
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "creature": {
+          "kind": "faceless",
+          "outfit": 1,
+          "eye_color": "white",
+          "inside": true,
+          "x": 300,
+          "y": 1760,
+          "reveal_at": 0.0,
+          "scale": 0.95
+        },
+        "hero": {
+          "x": 800,
+          "y": 2150,
+          "eyes": "scared"
+        }
+      },
+      "fx": [
+        "heartbeat"
+      ],
+      "sfx": [
+        "heartbeat"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "Most people quit before floor five. But one player posted just one line after. I made it back home. So did she.",
+      "opts": {
+        "creature": {
+          "kind": "faceless",
+          "outfit": 1,
+          "eye_color": "white"
+        }
+      },
+      "echo": true,
+      "fx": [
+        "red",
+        "flicker"
+      ],
+      "sfx": [
+        "whisper@0.75"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "faceless",
+          "outfit": 1,
+          "eye_color": "white"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "The Elevator Game: Don't Look at the Woman on Floor 5 #shorts",
+    "caption": "4, 2, 6, 2, 10, 5. Whatever you do, don't look at her. 🛗👁️ #horror #elevatorgame #scarystories #urbanlegend #creepy #animation",
+    "description": "The Elevator Game, an internet ritual people swear is real, as an animated horror short. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "elevatorgame",
+      "scarystories",
+      "urbanlegend",
+      "creepy",
+      "animation",
+      "shorts"
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "title": "THE HAT MAN",
+  "slug": "the-hat-man",
+  "story_type": "reported",
+  "voice": "bf_emma",
+  "speed": 0.76,
+  "hero": {
+    "age": "teen",
+    "skin": 2,
+    "hair": 1,
+    "shirt": 3
+  },
+  "scenes": [
+    {
+      "kind": "room",
+      "text": "People all over the world report the same nightmare. You wake in the dark. Your eyes are open. But you cannot move a single muscle. You cannot even scream.",
+      "opts": {
+        "room": "living",
+        "props": [
+          "window"
+        ],
+        "hero": {
+          "x": 760,
+          "y": 2080,
+          "eyes": "closed",
+          "scared_at": 0.55
+        }
+      },
+      "fx": [
+        "dark"
+      ],
+      "sfx": [
+        "heartbeat@0.5"
+      ]
+    },
+    {
+      "kind": "room",
+      "text": "Then you see him. In the corner. A tall shadow of a man in a long coat... and a wide brimmed hat.",
+      "opts": {
+        "room": "living",
+        "props": [
+          "window"
+        ],
+        "hero": {
+          "x": 820,
+          "y": 2080,
+          "eyes": "scared",
+          "look": -1
+        },
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "yellow",
+          "outfit": 0,
+          "hat": true,
+          "x": 300,
+          "y": 1560,
+          "scale": 0.85,
+          "reveal_at": 0.35
+        }
+      },
+      "fx": [
+        "flicker"
+      ],
+      "sfx": [
+        "sting@0.4"
+      ]
+    },
+    {
+      "kind": "room",
+      "text": "He doesn't walk. He doesn't make a sound. But every time you blink, he is just... a little closer.",
+      "opts": {
+        "room": "hallway",
+        "hero": null,
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "yellow",
+          "outfit": 0,
+          "hat": true,
+          "x": 540,
+          "y": 1700,
+          "scale": 1.05,
+          "reveal_at": 0.0
+        },
+        "zoom": [
+          1.0,
+          1.25
+        ],
+        "focus": [
+          540,
+          1100
+        ]
+      },
+      "fx": [
+        "heartbeat",
+        "flicker"
+      ],
+      "sfx": [
+        "heartbeat"
+      ]
+    },
+    {
+      "kind": "window",
+      "text": "Doctors call it sleep paralysis. The brain half awake, painting dreams onto the room. Nothing more. Nothing real.",
+      "opts": {
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "yellow",
+          "outfit": 0,
+          "hat": true,
+          "x": 610,
+          "y": 1520,
+          "reveal_at": 0.9
+        }
+      },
+      "sfx": [
+        "creak@0.85"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "But no one can explain why strangers who never heard of him all draw the exact same man. Down to the hat.",
+      "opts": {
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "yellow",
+          "outfit": 0,
+          "hat": true
+        }
+      },
+      "echo": true,
+      "fx": [
+        "red"
+      ],
+      "sfx": [
+        "whisper@0.6"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "yellow",
+          "outfit": 0,
+          "hat": true
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "Why Do Strangers All See the Same Hat Man? #shorts",
+    "caption": "You wake up. You can't move. And he's standing in the corner. 🎩👁️ #horror #hatman #sleepparalysis #scarystories #paranormal #animation",
+    "description": "The Hat Man: the shadow figure people around the world report during sleep paralysis, as an animated horror short. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "hatman",
+      "sleepparalysis",
+      "scarystories",
+      "paranormal",
+      "animation",
+      "shorts"
+    ]
+  }
+}

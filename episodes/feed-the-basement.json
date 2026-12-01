@@ -1,0 +1,149 @@
+{
+  "title": "FEED THE BASEMENT",
+  "slug": "feed-the-basement",
+  "story_type": "original",
+  "voice": "am_onyx",
+  "speed": 0.76,
+  "hero": {
+    "age": "adult",
+    "skin": 1,
+    "hair": 1,
+    "shirt": 2
+  },
+  "scenes": [
+    {
+      "kind": "room",
+      "text": "The house came cheap. With one note taped to the fridge. Leave a plate by the basement door every night. Never skip.",
+      "opts": {
+        "room": "kitchen",
+        "props": [
+          "door"
+        ],
+        "hero": {
+          "x": 820,
+          "y": 2080,
+          "look": -1
+        }
+      },
+      "sfx": [
+        "creak@0.6"
+      ]
+    },
+    {
+      "kind": "room",
+      "text": "Ben figured the last owner had a cat. So every night, a plate of leftovers. Every morning, the plate was licked clean. Spotless.",
+      "opts": {
+        "room": "basement",
+        "hero": null,
+        "creature": {
+          "kind": "crawler",
+          "eye_color": "yellow",
+          "x": 560,
+          "y": 1640,
+          "scale": 0.9,
+          "reveal_at": 0.7
+        },
+        "zoom": [
+          1.0,
+          1.12
+        ]
+      },
+      "fx": [
+        "dark"
+      ],
+      "sfx": [
+        "whisper@0.75"
+      ]
+    },
+    {
+      "kind": "door",
+      "text": "Then one night, he forgot. At three a.m., something scratched at the basement door. Slow. Patient. Very hungry.",
+      "opts": {
+        "room": "basement",
+        "scratches": true,
+        "scratch_at": 0.4,
+        "clock": "3:00",
+        "color": 1
+      },
+      "fx": [
+        "heartbeat"
+      ],
+      "sfx": [
+        "heartbeat",
+        "creak@0.5"
+      ]
+    },
+    {
+      "kind": "phone",
+      "text": "In the morning, a new note waited on the fridge, in the same old handwriting. You forgot. So did the man before you.",
+      "opts": {
+        "time": "7:02 AM",
+        "contact": "Note on the fridge",
+        "messages": [
+          {
+            "text": "You forgot.",
+            "at": 0.6,
+            "creepy": true
+          },
+          {
+            "text": "So did the man before you.",
+            "at": 0.8,
+            "creepy": true
+          }
+        ]
+      },
+      "fx": [
+        "red_caption"
+      ],
+      "sfx": [
+        "sting@0.62"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "He never moved out. He's still down there. The plates were never for a pet. They were for him. And now he wants company.",
+      "opts": {
+        "creature": {
+          "kind": "crawler",
+          "eye_color": "yellow"
+        }
+      },
+      "echo": true,
+      "fx": [
+        "flicker",
+        "red"
+      ],
+      "sfx": [
+        "whisper@0.6"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "crawler",
+          "eye_color": "yellow"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "The Note Said: Feed the Basement. Never Skip. #shorts",
+    "caption": "The house came with one rule: leave a plate by the basement door. 🍽️🚪 #horror #scarystories #basement #creepy #horrorstory #animation",
+    "description": "An original animated horror short about a cheap house with one rule. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "scarystories",
+      "basement",
+      "creepy",
+      "horrorstory",
+      "animation",
+      "shorts"
+    ]
+  }
+}

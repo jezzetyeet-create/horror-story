@@ -1,0 +1,160 @@
+{
+  "title": "OVER HERE",
+  "slug": "over-here",
+  "story_type": "original",
+  "voice": "af_bella",
+  "speed": 0.84,
+  "hero": {
+    "age": "elder",
+    "skin": 1,
+    "shirt": 1
+  },
+  "scenes": [
+    {
+      "kind": "exterior",
+      "text": "Rule of the Pine Hollow trail. After dark, if you hear someone you love calling your name... don't answer it. Don't follow it.",
+      "opts": {
+        "place": "woods",
+        "hero": {
+          "x": 540,
+          "y": 1390,
+          "scale": 0.4
+        }
+      },
+      "sfx": [
+        "whisper@0.5"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "Ruth and Harold got separated on the trail at sunset. Then, from the trees, his voice. Ruth! Over here!",
+      "opts": {
+        "place": "woods",
+        "red_sky": true,
+        "hero": {
+          "x": 380,
+          "y": 1390,
+          "scale": 0.4,
+          "look": 1
+        }
+      },
+      "sfx": [
+        "sting@0.6"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "She followed it for an hour. Deeper. Darker. The birds went quiet. Until she finally found Harold, standing all alone in a cold, moonlit clearing.",
+      "opts": {
+        "place": "woods",
+        "hero": {
+          "x": 300,
+          "y": 1390,
+          "scale": 0.4,
+          "look": 1
+        },
+        "people": [
+          {
+            "age": "elder",
+            "skin": 3,
+            "shirt": 0,
+            "x": 760,
+            "y": 1390,
+            "scale": 0.4,
+            "look": -1
+          }
+        ]
+      },
+      "sfx": [
+        "footsteps@0.1"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "He was shaking, pale as paper. Why do you keep calling me, he asked. Ruth, I've been following your voice for an hour.",
+      "opts": {
+        "place": "woods",
+        "hero": {
+          "x": 300,
+          "y": 1390,
+          "scale": 0.4,
+          "eyes": "scared"
+        },
+        "people": [
+          {
+            "age": "elder",
+            "skin": 3,
+            "shirt": 0,
+            "x": 760,
+            "y": 1390,
+            "scale": 0.4,
+            "eyes": "scared"
+          }
+        ],
+        "creature": {
+          "kind": "tall",
+          "outfit": 3,
+          "eye_color": "white",
+          "x": 540,
+          "y": 1380,
+          "scale": 0.3,
+          "reveal_at": 0.75
+        }
+      },
+      "fx": [
+        "heartbeat"
+      ],
+      "sfx": [
+        "heartbeat"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "It led them both to the same place. Then, from the dark, in both their voices at once... Over here.",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 3,
+          "eye_color": "white"
+        }
+      },
+      "echo": true,
+      "fx": [
+        "flicker",
+        "red"
+      ],
+      "sfx": [
+        "whisper@0.7"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 3,
+          "eye_color": "white"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "If You Hear Your Name in the Woods, Don't Answer #shorts",
+    "caption": "She followed her husband's voice for an hour. He was following hers. 🌲😱 #horror #scarystories #woods #creepy #horrorstory #animation",
+    "description": "An original animated horror short about a trail rule and a voice in the trees. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "scarystories",
+      "woods",
+      "creepy",
+      "horrorstory",
+      "animation",
+      "shorts"
+    ]
+  }
+}

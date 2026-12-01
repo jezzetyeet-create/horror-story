@@ -114,9 +114,15 @@ def person(age="kid", skin=0, hair=0, shirt=0, eyes="open", look=0, view="front"
 
 # ---------------- creatures ----------------
 @lru_cache(None)
-def creature(kind="tall", grin=0.0, outfit=0, eyes_on=True, eye_color="yellow"):
+def creature(kind="tall", grin=0.0, outfit=0, eyes_on=True, eye_color="yellow", hat=False):
     """kind: tall (long-limbed figure), crawler (on all fours), faceless (no face, just a smile), shadow (silhouette).
-    outfit: 0 none, 1 pink nightgown, 2 torn suit, 3 white sheet dress."""
+    outfit: 0 none, 1 pink nightgown, 2 torn suit, 3 white sheet dress. hat: wide-brimmed hat (not for crawler)."""
+    if hat and kind != "crawler":
+        base = creature(kind, grin, outfit, eyes_on, eye_color, False).copy()
+        def hfn(d, s):
+            R(d, s, (135, 0, 295, 100), r=18, fill=(4, 3, 8))
+            E(d, s, (20, 72, 410, 128), fill=(4, 3, 8))
+        base.alpha_composite(sprite(430, 1090, hfn)); return base
     k = (8, 6, 14); ec = EYE if eye_color == "yellow" else (RED_EYE if eye_color == "red" else (240, 240, 255))
     if kind == "crawler":
         def fn(d, s):

@@ -1,0 +1,144 @@
+{
+  "title": "RED EYES",
+  "slug": "mothman-red-eyes",
+  "story_type": "reported",
+  "voice": "am_onyx",
+  "speed": 0.85,
+  "hero": {
+    "age": "adult",
+    "skin": 2,
+    "hair": 0,
+    "shirt": 1
+  },
+  "scenes": [
+    {
+      "kind": "exterior",
+      "text": "November, nineteen sixty six. Two young couples are driving past an abandoned explosives plant in West Virginia, close to midnight.",
+      "opts": {
+        "place": "road"
+      },
+      "sfx": [
+        "thunder@0.2"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "Their headlights catch something by the gate. Taller than a man. Grey wings folded on its back. And two red eyes, glowing like hot coals in the dark.",
+      "opts": {
+        "place": "road",
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "red",
+          "outfit": 0,
+          "x": 780,
+          "y": 1420,
+          "scale": 0.5,
+          "reveal_at": 0.35
+        }
+      },
+      "fx": [
+        "heartbeat"
+      ],
+      "sfx": [
+        "heartbeat",
+        "sting@0.6"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "They floor it. They later told police the thing rose into the air and kept pace with the car, at a hundred miles an hour.",
+      "opts": {
+        "place": "woods",
+        "red_sky": true,
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "red",
+          "outfit": 0,
+          "x": 540,
+          "y": 900,
+          "scale": 0.35,
+          "reveal_at": 0.2
+        }
+      },
+      "fx": [
+        "shake"
+      ],
+      "sfx": [
+        "whisper@0.5"
+      ]
+    },
+    {
+      "kind": "room",
+      "text": "Over the next year, dozens of people reported the same red eyes. Outside windows. On rooftops. Just watching. Never blinking.",
+      "opts": {
+        "room": "living",
+        "props": [
+          "window"
+        ],
+        "hero": {
+          "x": 720,
+          "y": 1640,
+          "look": -1,
+          "scared_at": 0.5
+        },
+        "window_creature": {
+          "reveal_at": 0.35
+        }
+      },
+      "fx": [
+        "flicker"
+      ],
+      "sfx": [
+        "creak@0.3"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "But here is what the town still whispers. It never hurt anyone. People say it wasn't hunting them. It was warning them.",
+      "opts": {
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "red",
+          "outfit": 0
+        }
+      },
+      "echo": true,
+      "fx": [
+        "red",
+        "flicker"
+      ],
+      "sfx": [
+        "whisper@0.6"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "red",
+          "outfit": 0
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "They Saw Glowing Red Eyes on a West Virginia Road... (Mothman) #shorts",
+    "caption": "In 1966, people reported a winged thing with red eyes chasing their car. 🦇👁️ #horror #mothman #scarystories #cryptid #truescary #animation",
+    "description": "The Mothman legend of Point Pleasant, West Virginia, told as people reported it in 1966. An animated horror short. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "mothman",
+      "scarystories",
+      "cryptid",
+      "truescary",
+      "animation",
+      "shorts"
+    ]
+  }
+}
