@@ -27,6 +27,8 @@ Rules (from the channel owner, do not break them):
   For `reported`: use web search to find a real, publicly documented account; tell it as "reportedly" / "people say";
   never name private individuals or describe real victims; no real crimes against real people.
 - **One complete story per video.** It must have a clear ending. Never "Part 1", never "to be continued".
+- **Voice starts immediately** (owner, Dec 1): the build starts narration at 0.15 s with the title over it; never add a
+  silent intro.
 - **Actually scary.** Open with a hook in the first sentence (a rule, a time, a warning). Build dread with small wrong
   details. End on a twist that recontextualizes everything, then the jumpscare. No gore, no harm to children shown on screen.
 - **Length:** 110–150 narrated words, total video 45–60 seconds. The build prints the length; if over 60s, cut words.

@@ -35,7 +35,7 @@ def timeline(ep, durs):
     t, out = 0.0, []
     for i, (sc, d) in enumerate(zip(ep["scenes"], durs)):
         kind = sc["kind"]
-        lead = sc.get("lead", 1.4 if i == 0 else 0.0)
+        lead = sc.get("lead", 0.15 if i == 0 else 0.0)  # voice starts at once; title overlays the first line
         gap = sc.get("gap", 0.7)
         if kind == "door": gap = max(gap, 0.4 + 0.6*sc.get("opts", {}).get("knocks", 0))
         dur = FIXED.get(kind, lead + d + gap) if not d else lead + d + gap

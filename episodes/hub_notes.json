@@ -1,5 +1,5 @@
 {
-  "next_action": "Today ~5:15 PM Havana: upload the 5 waiting Shorts into Dec 10–14 (if YouTube's daily limit has lifted).",
+  "next_action": "Today ~5:15 PM Havana: upload the 5 re-rendered Shorts into Dec 10–14 (if YouTube's daily limit has lifted).",
   "activity": [
     {
       "at": "2026-11-30",
@@ -20,14 +20,24 @@
     {
       "at": "2026-12-01",
       "what": "Wrote and built Dec 12–14 (Three Flashes, The Bell Witch, Count Out Loud). Set up this hub. 5 Shorts wait for upload tonight."
+    },
+    {
+      "at": "2026-12-01",
+      "what": "You approved starting the voice immediately. Re-rendering the 5 unreleased Shorts (Dec 10–14) with it before tonight's upload."
     }
   ],
   "tips": [
     {
       "area": "Hook",
-      "tip": "Start the narration in the first half-second instead of after the 1.4 s silent title card.",
+      "tip": "Voice starts in the first fraction of a second, with the title shown over the first line (approved Dec 1).",
       "why": "62.6% of viewers swiped away on “Don't Open the Door”, but people who stayed watched 84% of it. The opening loses them, not the story.",
-      "status": "Waiting for your OK"
+      "status": "Doing it"
+    },
+    {
+      "area": "Monetization",
+      "tip": "Keep each Short clearly different: new creature looks, new scene types, researched legends, different voices.",
+      "why": "YouTube's monetization review looks at the whole channel and rules out “inauthentic” mass-produced, repetitive videos.",
+      "status": "Doing it"
     },
     {
       "area": "First frame",
@@ -52,6 +62,12 @@
       "tip": "Keep Shorts at 45–55 seconds.",
       "why": "84% average viewed means the length isn't hurting people who stay.",
       "status": "Doing it"
+    },
+    {
+      "area": "Monetization",
+      "tip": "Target 500 subscribers + 3M Shorts views in 90 days first (fan funding), then 1,000 subscribers + 10M Shorts views in 90 days (ads).",
+      "why": "From Feb 1, 2027, new channels need 20M Shorts views in 90 days to join with ads. Getting in before then is easier but unlikely from 580 views. Plan for the 2027 numbers.",
+      "status": "Measuring"
     }
   ],
   "pace": [
