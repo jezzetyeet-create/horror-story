@@ -1,12 +1,33 @@
-# Posting (YouTube Shorts through YouTube Studio)
+# Posting (YouTube Shorts) — CLOUD, no owner computer needed
 
-Posting uses YouTube Studio in the Claude desktop app's **built-in browser** on the owner's computer
-(tools `mcp__remote-devices__Claude_Browser__*`). The browser is already signed in to the channel
-**Marco** (channel id `UC_OeFkBNqnGRahRYZA2IVCw`). Windsor.ai is NOT used: its YouTube upload failed every time.
+Default route: the **Windsor.ai connector** (`mcp__Windsor_ai__execute_action`, connector `youtube`, account `132876`,
+channel **Marco** `UC_OeFkBNqnGRahRYZA2IVCw`). It worked on 2026-12-01 (video k92GShdJFYE). Runs happen in the cloud;
+do NOT use the owner's computer or the built-in browser in scheduled runs.
 
-If the built-in browser can't be reached (computer off / app closed) or YouTube asks for a sign-in: build and save the
-videos anyway, push them to the `media` branch, record them in `episodes/log.json` as `"posted": false`, and finish by
-telling the owner what is waiting. Never type passwords; the owner signs in themselves.
+## Cloud upload (default)
+1. Put the video at a public URL on the `media` branch (see "Step 1" below).
+2. `execute_action` `upload_video` with: `video_url`, `title` (= post.youtube_title), `description` (post.description +
+   blank line + hashtags as #tags), `tags`, `category_id` "24", `made_for_kids` **false** (always),
+   `privacy_status` "private", and `publish_at` = the chosen slot as ISO 8601 with offset `-05:00`
+   (e.g. `2026-12-11T18:00:00-05:00`). YouTube keeps it private and publishes it at that time.
+3. Log `video_id`, URL and `scheduled_for` in `episodes/log.json`, with `"posted": "scheduled"`.
+4. If it fails (e.g. "rate-limited"): wait 1 minute and retry ONCE. If it still fails, log `"posted": false`
+   (the next run retries it first) and tell the owner. Never retry in a loop.
+5. Videos uploaded private WITHOUT a publish time (log `"posted": "private-needs-publish"`): on or after their
+   `scheduled_for` date at the slot time, set them public with `update_video_details` (`privacy_status` "public").
+   Only ever do this for video ids listed in `episodes/log.json`.
+
+## Slots (cloud version of "Check the schedule")
+`episodes/log.json` is the source of truth: every video this program uploaded is in it with `scheduled_for`.
+A slot = a day (America/Havana) + a time from `config.json → slots` (first `per_day`). Schedule each new video into the
+earliest empty slot at least 2 hours in the future. Backlog days = consecutive filled days from tomorrow.
+
+## Views (for the optimize step)
+Use Windsor `get_fields`/`get_data` on connector `youtube` (fields like video title / views) for this program's videos
+only. If that fails, skip the optimize numbers; do not open a browser.
+
+## Manual fallback (ONLY when the owner asks in chat with the computer on)
+The Studio browser steps further down still work (the Claude app's built-in browser is signed in to Marco).
 
 ## HARD RULE: never touch the owner's old videos
 The channel has old videos and drafts from 2017–2019 (Roblox recordings, "My pain your healing", etc.). NEVER open,

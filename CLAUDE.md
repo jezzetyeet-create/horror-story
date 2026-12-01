@@ -11,7 +11,7 @@ Each scheduled run starts in a fresh session. Follow these steps in order.
 - Read `config.json` and `episodes/log.json` (every story already made: titles, premises, monsters, settings).
 
 ## 0b. Check YouTube first (cheap, before making anything)
-Follow POSTING.md → "Check the schedule". If `config.json → max_backlog_days` or more days ahead are already filled,
+Follow POSTING.md → "Slots" (uses episodes/log.json, no browser). If `config.json → max_backlog_days` or more days ahead are already filled,
 make NOTHING this run: just do step 6 (optimize) and finish. If the computer/browser can't be reached, still build.
 
 ## 0c. Use stories already written
@@ -63,7 +63,7 @@ Fill `post`: `youtube_title` (under 100 chars, ends with #shorts), `caption` (Ti
 - Pull 3 frames from the final video with ffmpeg and look at them before posting.
 
 ## 4. Post
-Follow `POSTING.md` exactly (YouTube Studio in the owner's built-in browser, scheduled one per day).
+Follow `POSTING.md` → "Cloud upload (default)". Scheduled runs are cloud-only: never use the owner's computer.
 
 ## 5. Record and save
 - Append to `episodes/log.json`: date, slug, title, story_type, premise (one line), creature, setting, twist, post links.

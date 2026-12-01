@@ -136,10 +136,12 @@
     "creature": "shadow, white eyes",
     "setting": "hallway mirror, grandma's bedroom (new 'mirror' scene)",
     "twist": "Grandma's uncovered mirror shows the girl alone in bed, yet the arms holding her squeeze tighter",
-    "scheduled_for": null,
-    "posted": false,
+    "scheduled_for": "2026-12-10 18:00",
+    "posted": "private-needs-publish",
     "not_posted_reason": "2026-11-30: YouTube 'Daily upload limit reached' after 2 uploads (channel needs phone verification). Upload next run into the earliest empty slot (Dec 10).",
-    "planned_for": "2026-12-10"
+    "planned_for": "2026-12-10",
+    "video_id": "k92GShdJFYE",
+    "url": "https://www.youtube.com/watch?v=k92GShdJFYE"
   },
   {
     "date": "2026-12-01",
