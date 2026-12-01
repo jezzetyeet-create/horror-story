@@ -18,7 +18,7 @@ def font(path, size): return ImageFont.truetype(path, size)
 # ---------------- palette ----------------
 SKY_TOP = (8, 7, 24); SKY_BOT = (40, 26, 64)
 TREE_FAR = (28, 22, 54); TREE_NEAR = (18, 14, 38); TREE_FRONT = (10, 8, 24)
-GLOW = (255, 214, 102); EYE = (255, 225, 90); RED_EYE = (255, 60, 50)
+GLOW = (255, 214, 102); EYE = (255, 225, 90); RED_EYE = (255, 60, 50); ORANGE_EYE = (255, 150, 40)
 WALL = (38, 30, 60); WALL2 = (50, 40, 78); FLOOR = (28, 19, 24)
 WOOD = (92, 60, 44); WOOD2 = (72, 46, 34)
 SKINS = [(236, 214, 196), (214, 172, 140), (160, 112, 84), (110, 76, 58)]
@@ -123,7 +123,22 @@ def creature(kind="tall", grin=0.0, outfit=0, eyes_on=True, eye_color="yellow", 
             R(d, s, (135, 0, 295, 100), r=18, fill=(4, 3, 8))
             E(d, s, (20, 72, 410, 128), fill=(4, 3, 8))
         base.alpha_composite(sprite(430, 1090, hfn)); return base
-    k = (8, 6, 14); ec = EYE if eye_color == "yellow" else (RED_EYE if eye_color == "red" else (240, 240, 255))
+    k = (8, 6, 14); ec = {"yellow": EYE, "red": RED_EYE, "orange": ORANGE_EYE}.get(eye_color, (240, 240, 255))
+    if kind == "demon":
+        # Dover-Demon-like: huge melon head, no mouth or nose, thin pale limbs, long fingers. Eyes at the standard spots.
+        sk = (214, 160, 140); sk2 = (176, 120, 104)
+        def fn(d, s):
+            Ln(d, s, [(195, 560), (175, 820), (180, 1075)], 16, fill=sk2); Ln(d, s, [(235, 560), (255, 820), (250, 1075)], 16, fill=sk2)
+            R(d, s, (180, 340, 250, 600), r=30, fill=sk)
+            for side in (-1, 1):
+                x0 = 215 + side*30
+                Ln(d, s, [(x0, 360), (215 + side*120, 620), (215 + side*135, 880)], 12, fill=sk)
+                for dx in (-16, -5, 6, 17): Ln(d, s, [(215 + side*135, 875), (215 + side*135 + dx*1.6, 975)], 5, fill=sk)
+            R(d, s, (200, 290, 230, 350), r=10, fill=sk)
+            E(d, s, (40, 20, 390, 320), fill=sk); E(d, s, (60, 30, 370, 180), fill=(226, 176, 156))
+            if eyes_on:
+                E(d, s, (140, 130, 205, 195), fill=ec); E(d, s, (225, 130, 290, 195), fill=ec)
+        return sprite(430, 1090, fn)
     if kind == "crawler":
         def fn(d, s):
             for x0, x1 in ((80, 40), (200, 160), (420, 470), (540, 590)):

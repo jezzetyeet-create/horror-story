@@ -1,0 +1,32 @@
+{
+  "title": "THE DOVER DEMON",
+  "slug": "dover-demon",
+  "story_type": "reported",
+  "voice": "am_echo",
+  "speed": 0.84,
+  "hero": {"age": "teen", "skin": 1, "hair": 2, "shirt": 0},
+  "scenes": [
+    {"kind": "exterior", "text": "April, 1977. Dover, Massachusetts. Late at night, a young driver says his headlights swept across a low stone wall... and something was on it.",
+     "opts": {"place": "road", "wall": true}, "sfx": ["creak@0.85"]},
+    {"kind": "exterior", "text": "It was crawling along the stones. Thin pink limbs. Long fingers gripping the rocks. A huge head, shaped like a melon. And two glowing orange eyes.",
+     "opts": {"place": "road", "wall": true, "creature": {"kind": "demon", "eye_color": "orange", "x": 300, "y": 1300, "scale": 0.34, "reveal_at": 0.05}},
+     "fx": ["flicker"], "sfx": ["sting@0.1"]},
+    {"kind": "exterior", "text": "Two hours later, a boy walking home saw it too. It ran up a hill and stopped by a tree, long fingers wrapped around the trunk. Watching him.",
+     "opts": {"place": "woods", "creature": {"kind": "demon", "eye_color": "orange", "x": 780, "y": 1250, "scale": 0.42, "reveal_at": 0.3},
+              "hero": {"x": 300, "y": 1340, "scale": 0.42, "view": "front", "eyes": "scared"}},
+     "fx": ["heartbeat"], "sfx": ["footsteps@0.05", "heartbeat@0.5"]},
+    {"kind": "window", "text": "The next night, a couple saw it again. None of them knew each other. Their drawings matched almost perfectly.",
+     "opts": {"creature": {"kind": "demon", "eye_color": "orange", "x": 610, "y": 1500, "scale": 0.8, "reveal_at": 0.2}},
+     "fx": ["dark"], "sfx": ["whisper@0.6"]},
+    {"kind": "face", "text": "It was never seen again. Skeptics said it was a baby moose. But people ask... since when does a moose stand up, and stare back?", "echo": true,
+     "opts": {"creature": {"kind": "demon", "eye_color": "orange"}}, "fx": ["red"], "sfx": ["whisper@0.8"]},
+    {"kind": "jumpscare", "opts": {"creature": {"kind": "demon", "eye_color": "orange"}}},
+    {"kind": "end", "text": "", "opts": {}}
+  ],
+  "post": {
+    "youtube_title": "The Dover Demon: 3 Strangers Drew the Same Creature in 1977 #shorts",
+    "caption": "1977. A stone wall. Two orange eyes. Four witnesses, one creature. 👁️🧡 #horror #doverdemon #cryptid #scarystories #paranormal #animation",
+    "description": "The Dover Demon of Dover, Massachusetts, told the way witnesses reported it in April 1977. An animated horror short. New scary story every night.",
+    "hashtags": ["horror", "doverdemon", "cryptid", "scarystories", "paranormal", "animation", "shorts"]
+  }
+}

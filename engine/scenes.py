@@ -29,7 +29,7 @@ def _eye_glow(img, cx, top, scale, strength, color=A.EYE):
 
 def _place_creature(img, t, sc, c, cx, by, scale, reveal):
     if reveal <= 0: return
-    eye_c = {"yellow": A.EYE, "red": A.RED_EYE}.get(c.get("eye_color", "yellow"), (240, 240, 255))
+    eye_c = {"yellow": A.EYE, "red": A.RED_EYE, "orange": A.ORANGE_EYE}.get(c.get("eye_color", "yellow"), (240, 240, 255))
     grin = A.ease(_speech_frac(t, sc) - c.get("grin_at", 2.0)) if "grin_at" in c else c.get("grin", 0.0)
     spr = _creature(c, grin)
     if c.get("kind") == "crawler":
@@ -57,6 +57,15 @@ def exterior(t, sc):
         for k in range(6):
             y0 = 1270 + k*k*22; d.rectangle([W/2-4-k*2, y0, W/2+4+k*2, y0+18+k*8], fill=(200, 190, 120))
         img.alpha_composite(A.glow([(160, 1380, 520, 1900), (560, 1380, 920, 1900)], 60, (255, 250, 210), 0.35))
+    if o.get("wall"):
+        d = ImageDraw.Draw(img); wy = o.get("wall_y", 1330); import random as _r; rr = _r.Random(5)
+        x = -20
+        while x < W:
+            w_ = rr.randint(60, 110); h_ = rr.randint(34, 52)
+            for row in range(2):
+                yy = wy - (row+1)*44
+                d.rounded_rectangle([x + row*30, yy, x + row*30 + w_, yy + h_], radius=14, fill=(58 + row*8, 56 + row*8, 66 + row*8), outline=(24, 22, 30), width=4)
+            x += w_ + 4
     c = o.get("creature")
     if c:
         _place_creature(img, t, sc, c, c.get("x", 760), c.get("y", 1420), c.get("scale", 0.45), _reveal(t, sc, c.get("reveal_at")))
@@ -247,6 +256,17 @@ def _wrap(text, fnt, maxw):
     if cur: out.append(cur)
     return out
 
+def _demon_eyes(img, boxes, color, strength=1.0):
+    """Shade a Dover-demon close-up and redraw its eyes on top as glowing slits."""
+    shade = Image.new("RGBA", img.size, (6, 2, 10, 120)); img.alpha_composite(shade)
+    pad = 60
+    img.alpha_composite(A.glow([(x0-pad, y0-pad, x1+pad, y1+pad) for x0, y0, x1, y1 in boxes], 50, color, 0.8*strength))
+    d = ImageDraw.Draw(img)
+    for x0, y0, x1, y1 in boxes:
+        d.ellipse([x0, y0, x1, y1], fill=color)
+        cx = (x0+x1)/2; w = (x1-x0)*0.11
+        d.ellipse([cx-w, y0+14, cx+w, y1-14], fill=(20, 6, 4))
+
 # ---------------- face close-up ----------------
 def face(t, sc):
     o = sc["opts"]; c = o.get("creature", {"kind": "tall"})
@@ -254,13 +274,19 @@ def face(t, sc):
     g = A.ease((t - sc["lead"] - 0.5)/2.0)
     cr = _creature(c, g)
     crawl = c.get("kind") == "crawler"
-    head = cr.crop((530, 30, 770, 300) if crawl else (90, 40, 340, 320)).resize((1000, 1120), Image.LANCZOS)
-    eye_c = {"yellow": A.EYE, "red": A.RED_EYE}.get(c.get("eye_color", "yellow"), (240, 240, 255))
+    demon = c.get("kind") == "demon"
+    head = cr.crop((530, 30, 770, 300) if crawl else ((40, 10, 390, 330) if demon else (90, 40, 340, 320))).resize((1000, 1120), Image.LANCZOS)
+    eye_c = {"yellow": A.EYE, "red": A.RED_EYE, "orange": A.ORANGE_EYE}.get(c.get("eye_color", "yellow"), (240, 240, 255))
     b = A.blink(t, 3.3, 1.0)
     if not b and c.get("kind") != "faceless":
-        boxes = [(320, 730, 510, 910), (610, 730, 800, 910)] if crawl else [(250, 620, 520, 890), (590, 620, 860, 890)]
+        boxes = [(320, 730, 510, 910), (610, 730, 800, 910)] if crawl else \
+                ([(300, 740, 520, 960), (540, 740, 760, 960)] if demon else [(250, 620, 520, 890), (590, 620, 860, 890)])
         img.alpha_composite(A.glow(boxes, 60, eye_c, 0.7))
     img.alpha_composite(head, (40, 360))
+    if demon:
+        if b: _demon_eyes(img, [], eye_c)
+        else: _demon_eyes(img, [(326, 780, 511, 1007), (569, 780, 754, 1007)], eye_c)
+        return img, (1.0 + 0.2*A.ease(t/sc["dur"]), (W/2, 900))
     if b and c.get("kind") != "faceless":
         ImageDraw.Draw(img).rectangle([180, 600, 920, 920], fill=(8, 6, 14))
     return img, (1.0 + 0.2*A.ease(t/sc["dur"]), (W/2, 900))
@@ -272,11 +298,14 @@ def jumpscare(t, sc):
     if t < 0.05: return img, (1.0, (W/2, H/2))
     cr = _creature(c, 1.0)
     crawl = c.get("kind") == "crawler"
-    head = cr.crop((530, 30, 770, 300) if crawl else (90, 40, 340, 320)).resize((1300, 1456), Image.LANCZOS)
-    eye_c = {"yellow": A.EYE, "red": A.RED_EYE}.get(c.get("eye_color", "red"), A.RED_EYE)
-    boxes = [(250, 680, 510, 950), (630, 680, 890, 950)] if crawl else [(150, 560, 520, 930), (600, 560, 970, 930)]
+    demon = c.get("kind") == "demon"
+    head = cr.crop((530, 30, 770, 300) if crawl else ((40, 10, 390, 330) if demon else (90, 40, 340, 320))).resize((1300, 1456), Image.LANCZOS)
+    eye_c = {"yellow": A.EYE, "red": A.RED_EYE, "orange": A.ORANGE_EYE}.get(c.get("eye_color", "red"), A.RED_EYE)
+    boxes = [(250, 680, 510, 950), (630, 680, 890, 950)] if crawl else \
+            ([(250, 700, 540, 990), (560, 700, 850, 990)] if demon else [(150, 560, 520, 930), (600, 560, 970, 930)])
     img.alpha_composite(A.glow(boxes, 70, eye_c, 1.0))
     img.alpha_composite(head, (-110, 220))
+    if demon: _demon_eyes(img, [(261, 766, 503, 1062), (577, 766, 818, 1062)], eye_c, 1.2)
     red = Image.new("RGBA", (W, H), (200, 0, 0, int(110*max(0, 1-t/0.4)))); img.alpha_composite(red)
     sh = 30*math.sin(t*90)*max(0, 1-t/0.7)
     return img, (1.08 + 0.1*t, (W/2 + sh, H/2 - 80 + sh*0.5))
@@ -437,7 +466,7 @@ def cab(t, sc):
     if mc:
         r = _reveal(t, sc, mc.get("reveal_at", 0.4))
         if r > 0:
-            ec = {"yellow": A.EYE, "red": A.RED_EYE}.get(mc.get("eye_color", "red"), (240, 240, 255))
+            ec = {"yellow": A.EYE, "red": A.RED_EYE, "orange": A.ORANGE_EYE}.get(mc.get("eye_color", "red"), (240, 240, 255))
             cr = _creature({"kind": "crawler"}, mc.get("grin", 0.0)).crop((540, 40, 780, 300)).resize((180, 195))
             if r < 1: a = cr.getchannel("A").point(lambda v: int(v*r)); cr.putalpha(a)
             mir.alpha_composite(cr, (int((mx1-mx0)/2 - 90 + mc.get("dx", 60)), 30))
