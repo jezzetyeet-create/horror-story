@@ -28,7 +28,8 @@ created today). Never use bulk actions or "select all" in Content. If unsure whe
 Videos go on the `media` branch (force-pushed, holds only this week's files) so they have public URLs:
 ```
 rm -rf /tmp/media && mkdir /tmp/media && cd /tmp/media && git init -q -b media
-cp <repo>/out/<slug>/video.mp4 <slug>.mp4      # for each video in this run
+# GitHub rejects files over 100 MB and the raw renders can exceed it (film grain), so re-encode an upload copy:
+ffmpeg -i <repo>/out/<slug>/video.mp4 -c:v libx264 -preset veryfast -crf 24 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -c:a copy -movflags +faststart <slug>.mp4   # for each video in this run
 git add -A && git commit -qm "This run's videos" && git remote add origin https://github.com/jezzetyeet-create/horror-story
 git push -f origin media
 ```
@@ -44,7 +45,10 @@ const dt = new DataTransfer(); dt.items.add(f);
 const tgt = document.elementFromPoint(400, 400);
 for (const t of ['dragenter','dragover','drop']) tgt.dispatchEvent(new DragEvent(t, {bubbles: true, cancelable: true, dataTransfer: dt}));
 ```
-   (Setting the hidden `input[type=file]` and firing `change` does NOT work.) Screenshot: the Details page should show
+   (Setting the hidden `input[type=file]` and firing `change` does NOT work.) If the drop does nothing (seen on 2026-11-30,
+   e.g. while the browser pane is hidden), hand the file to the picker's own handler instead; this worked for all 7 uploads:
+   `await document.querySelector('ytcp-uploads-file-picker').polymerController.onFilesSelected([f], true)`.
+   Reload Studio before each upload so the dialog starts fresh. Screenshot: the Details page should show
    "Upload complete" / "Saved as private".
 3. Title: `find` "Add a title" textbox → triple_click, ctrl+a, type `post.youtube_title`.
 4. Description: click the "Tell viewers about your video" textbox, type `post.description` + hashtags.
@@ -52,6 +56,9 @@ for (const t of ['dragenter','dragover','drop']) tgt.dispatchEvent(new DragEvent
    radio circle itself by coordinate). This is required: never mark these videos as made for kids.
 6. Click **Next** three times (Video elements → Checks → Visibility). Checks should say "No issues found".
 7. Visibility: open **Schedule**, set the date and time of the slot chosen above, then **Schedule**.
+   Time zone: Studio has no Havana entry; pick "(GMT-05:00) Local Time" (Havana is GMT-5 in winter; check this again
+   once Cuba switches to daylight time in March, when Havana is GMT-4). Typing into the time box doesn't stick: open the
+   time list, scroll it with the mouse wheel to the slot time and click it, then zoom to confirm the date, time and zone.
    For a test upload choose **Private** and **Save** instead.
 8. Confirm in Content → **Shorts** tab that the video appears once with the right visibility / scheduled time.
    Record the video URL (Studio shows it under "Video link") in `episodes/log.json`.
