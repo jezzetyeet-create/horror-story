@@ -127,7 +127,7 @@ def room(t, sc):
         if o.get("light_under_door"):
             img.alpha_composite(A.glow([(W/2-200, 1480, W/2+200, 1520)], 16, (190, 210, 255), 0.7))
     if "bed" in props:
-        A.paste(img, A.bed(), 380, 1650, 1.0)
+        A.paste(img, A.bed(), o.get("bed_x", 380), o.get("bed_y", 1650), 1.0)
     if "closet" in props:
         op = A.ease((f - o.get("closet_open_at", 9))/0.3) * o.get("closet_open", 0.35)
         A.paste(img, A.closet(round(op*20)/20), 820 if "door" not in props else 300, 1500, 1.0)
@@ -384,5 +384,110 @@ def elevator(t, sc):
         A.paste(img, _hero(sc, eyes=eyes, look=hero.get("look", 0), view=hero.get("view", "front")), hero.get("x", 760), hero.get("y", 1800), hero.get("scale", 1.0))
     return img, (1.0 + 0.08*t/sc["dur"], tuple(o.get("focus", (W/2, 1000))))
 
+# ---------------- truck cab (driver's view) ----------------
+def cab(t, sc):
+    """Driver's seat at night. Road through the windshield, dashboard radio, rear-view mirror.
+    opts: radio (display text), radio_off (bool: display dark, knob at OFF), mirror_creature {reveal_at, eye_color},
+    hands (bool)."""
+    o = sc["opts"]; f = _speech_frac(t, sc)
+    sub = dict(sc); sub["opts"] = {"place": "road"}
+    img, _ = exterior(t*0.6, sub)
+    img = img.copy(); d = ImageDraw.Draw(img)
+    # windshield frame + dash
+    d.polygon([(0, 0), (W, 0), (W, 150), (0, 150)], fill=(10, 9, 14))
+    d.polygon([(0, 0), (120, 150), (60, 1180), (0, 1180)], fill=(14, 12, 18))
+    d.polygon([(W, 0), (W-120, 150), (W-60, 1180), (W, 1180)], fill=(14, 12, 18))
+    d.polygon([(0, 1140), (W, 1100), (W, H), (0, H)], fill=(22, 20, 26))
+    d.rectangle([0, 1100, W, 1150], fill=(32, 30, 38))
+    # gauges glow
+    img.alpha_composite(A.glow([(90, 1210, 250, 1330), (290, 1210, 450, 1330)], 18, (90, 200, 255), 0.35))
+    d = ImageDraw.Draw(img)
+    for gx in (170, 370):
+        d.ellipse([gx-70, 1200, gx+70, 1340], outline=(80, 170, 220), width=6)
+        d.line([(gx, 1270), (gx+40, 1225)], fill=(255, 120, 80), width=6)
+    # radio (kept below captions at y~1440)
+    rx0, ry0, rx1, ry1 = 560, 1560, 1000, 1700
+    d.rounded_rectangle([rx0-20, ry0-20, rx1+20, ry1+20], radius=14, fill=(12, 11, 16))
+    off = o.get("radio_off", False)
+    if not off:
+        img.alpha_composite(A.glow([(rx0, ry0, rx1, ry1)], 24, (90, 255, 140), 0.25))
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle([rx0, ry0, rx1, ry1], radius=8, fill=(10, 40, 20))
+        txt = o.get("radio", "3:00 AM")
+        if not o.get("radio_blink") or int(t*3) % 2 == 0:
+            d.text(((rx0+rx1)/2, (ry0+ry1)/2), txt, font=A.font(A.FONT_CAP, 64), anchor="mm", fill=(120, 255, 160))
+    else:
+        d.rounded_rectangle([rx0, ry0, rx1, ry1], radius=8, fill=(4, 4, 6))
+    d.ellipse([rx0+30, ry1+40, rx0+130, ry1+140], fill=(40, 38, 46), outline=(90, 88, 96), width=5)
+    d.text((rx0+150, ry1+90), "OFF" if off else "ON", font=A.font(A.FONT_CAP, 44), anchor="lm", fill=(170, 170, 180))
+    # steering wheel (lower left)
+    d.ellipse([-260, 1520, 520, 2300], outline=(8, 7, 10), width=70)
+    d.rectangle([110, 1880, 150, H], fill=(8, 7, 10))
+    if o.get("hands", True):
+        sk = A.SKINS[sc["hero"].get("skin", 1) % 4]
+        d.ellipse([-30, 1600, 110, 1720], fill=sk); d.ellipse([400, 1620, 520, 1740], fill=sk)
+    # rear-view mirror: shows the dark back seat
+    mx0, my0, mx1, my1 = 330, 190, 750, 390
+    d.rectangle([W/2-12, 150, W/2+12, my0], fill=(10, 9, 14))
+    d.rounded_rectangle([mx0-14, my0-14, mx1+14, my1+14], radius=40, fill=(10, 9, 14))
+    mir = Image.new("RGBA", (mx1-mx0, my1-my0), (22, 20, 30, 255)); md = ImageDraw.Draw(mir)
+    md.rectangle([0, 120, mx1-mx0, my1-my0], fill=(34, 26, 30))             # seat back
+    md.rectangle([20, 20, mx1-mx0-20, 100], fill=(10, 10, 22))              # rear window
+    mc = o.get("mirror_creature")
+    if mc:
+        r = _reveal(t, sc, mc.get("reveal_at", 0.4))
+        if r > 0:
+            ec = {"yellow": A.EYE, "red": A.RED_EYE}.get(mc.get("eye_color", "red"), (240, 240, 255))
+            cr = _creature({"kind": "crawler"}, mc.get("grin", 0.0)).crop((540, 40, 780, 300)).resize((180, 195))
+            if r < 1: a = cr.getchannel("A").point(lambda v: int(v*r)); cr.putalpha(a)
+            mir.alpha_composite(cr, (int((mx1-mx0)/2 - 90 + mc.get("dx", 60)), 30))
+            ex = (mx1-mx0)/2 - 90 + mc.get("dx", 60)
+            mir.alpha_composite(A.glow([(ex+40, 70, ex+90, 120), (ex+100, 70, ex+150, 120)], 10, ec, 0.9*r, size=mir.size))
+    mask = Image.new("L", mir.size, 0); ImageDraw.Draw(mask).rounded_rectangle([0, 0, mir.width, mir.height], radius=34, fill=255)
+    img.paste(mir, (mx0, my0), mask)
+    if "dark" in sc["fx"]: pass
+    z0, z1 = o.get("zoom", (1.0, 1.06))
+    return img, (z0 + (z1-z0)*t/sc["dur"], tuple(o.get("focus", (W/2, 900))))
+
+# ---------------- mirror (covered mirrors) ----------------
+def mirror(t, sc):
+    """A wall mirror. Its reflection shows `reflect` room (hallway|bedroom|...) with the hero (front view) and an
+    optional creature standing behind the hero. opts: sheet (0..1 how much a sheet covers it), sheet_fall_at (0-1),
+    creature {kind, reveal_at, x, scale, eye_color, outfit}, hero {eyes, scared_at, y} or null, bed (bool)."""
+    o = sc["opts"]; f = _speech_frac(t, sc)
+    img = A.interior(o.get("room", "hallway")).copy()
+    img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 120)))
+    mx0, my0, mx1, my1 = 170, 230, 910, 1330
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([mx0-40, my0-40, mx1+40, my1+40], radius=30, fill=(70, 50, 30), outline=(120, 90, 50), width=10)
+    ref = A.interior(o.get("reflect", "hallway")).copy()
+    if o.get("bed"): A.paste(ref, A.bed(), 520, 1650, 1.0)
+    c = o.get("creature")
+    hero = o.get("hero", {})
+    if c: _place_creature(ref, t, sc, c, c.get("x", 600), c.get("y", 1620), c.get("scale", 1.25), _reveal(t, sc, c.get("reveal_at", 0.4)))
+    if hero is not None:
+        eyes = "scared" if f > hero.get("scared_at", 9) else hero.get("eyes", "open")
+        if eyes == "open" and A.blink(t, 2.9): eyes = "closed"
+        A.paste(ref, _hero(sc, eyes=eyes, look=hero.get("look", 0)), hero.get("x", 540), hero.get("y", 1900), hero.get("scale", 1.5))
+    ref = ref.transpose(Image.FLIP_LEFT_RIGHT)
+    # crop the middle of the reflected room into the mirror
+    cw, ch = mx1-mx0, my1-my0; sx = (W-cw*1.3)/2
+    ref = ref.resize((W, H), Image.BILINEAR, box=(sx, 470, sx+cw*1.3, 470+ch*1.3)).resize((cw, ch))
+    ref = Image.blend(ref, Image.new("RGBA", ref.size, (60, 70, 90, 255)), 0.12)
+    img.alpha_composite(ref, (mx0, my0))
+    img.alpha_composite(A.glow([(mx0+60, my0+40, mx0+120, my1-200)], 30, (255, 255, 255), 0.08))
+    cover = o.get("sheet", 0.0)
+    if "sheet_fall_at" in o: cover = 1.0 - A.ease((f - o["sheet_fall_at"])/0.12)
+    if cover > 0:
+        d = ImageDraw.Draw(img)
+        top = my0 - 60 + (1-cover)*(my1-my0+200)
+        if top < my1 + 60:
+            d.polygon([(mx0-70, top), (mx1+70, top), (mx1+90, my1+80), (mx0-90, my1+80)], fill=(196, 190, 182))
+            for k in range(6):
+                x = mx0 - 40 + k*(mx1-mx0+80)/5
+                d.line([(x, top+30), (x+20, my1+70)], fill=(160, 154, 148), width=6)
+    z0, z1 = o.get("zoom", (1.0, 1.08))
+    return img, (z0 + (z1-z0)*t/sc["dur"], tuple(o.get("focus", (W/2, 800))))
+
 SCENES = dict(exterior=exterior, room=room, door=door, window=window, phone=phone, face=face, jumpscare=jumpscare, end=end,
-              monitor=monitor, elevator=elevator)
+              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror)

@@ -1,0 +1,32 @@
+{
+  "title": "AFTER THREE",
+  "slug": "after-three",
+  "story_type": "original",
+  "voice": "am_fenrir",
+  "speed": 0.82,
+  "hero": {"age": "adult", "skin": 1, "hair": 4, "shirt": 3},
+  "scenes": [
+    {"kind": "exterior", "text": "Old trucker rule on Route Nine. The night station signs off at three. If anyone is still talking after three... turn it off.",
+     "opts": {"place": "road"}, "sfx": ["static@0.85"]},
+    {"kind": "cab", "text": "At three, the music cut out. Then a man's voice, soft and close. Lonely road tonight. Gray truck, heading north.",
+     "opts": {"radio": "3:00 AM", "radio_blink": true}, "fx": ["static"], "sfx": ["static@0.1", "whisper@0.6"]},
+    {"kind": "cab", "text": "My truck is gray. I'm heading north. He's tired, the voice said. He keeps checking his mirror. I checked. Empty.",
+     "opts": {"radio": "3:04 AM", "zoom": [1.0, 1.35], "focus": [540, 300]}, "fx": ["heartbeat"], "sfx": ["heartbeat"]},
+    {"kind": "cab", "text": "Don't worry, it whispered. Nobody's back there. I reached for the knob to kill the radio.",
+     "opts": {"radio": "3:07 AM", "mirror_creature": {"reveal_at": 0.35, "eye_color": "red"}, "zoom": [1.3, 1.0], "focus": [540, 300]},
+     "fx": ["flicker"], "sfx": ["sting@0.38"]},
+    {"kind": "cab", "text": "The knob was already off. It had been off all night.",
+     "opts": {"radio_off": true, "mirror_creature": {"reveal_at": 0.0, "eye_color": "red", "grin": 0.6}, "zoom": [1.0, 1.5], "focus": [780, 1650]},
+     "fx": ["dark"], "sfx": ["creak@0.5"]},
+    {"kind": "face", "text": "The voice was never coming from the radio.", "echo": true,
+     "opts": {"creature": {"kind": "crawler", "eye_color": "red"}}, "fx": ["red", "flicker"], "sfx": ["whisper@0.4"]},
+    {"kind": "jumpscare", "opts": {"creature": {"kind": "crawler", "eye_color": "red"}}},
+    {"kind": "end", "text": "", "opts": {}}
+  ],
+  "post": {
+    "youtube_title": "Trucker Rule: If the Radio Talks After 3AM, Turn It Off #shorts",
+    "caption": "The station signs off at 3. So who's still talking? 📻🚛 #horror #scarystories #trucker #creepy #horrorstory #animation",
+    "description": "An original animated horror short about a night trucker and a radio voice that knows too much. New scary story every night.",
+    "hashtags": ["horror", "scarystories", "trucker", "creepy", "horrorstory", "animation", "shorts"]
+  }
+}

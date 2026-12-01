@@ -1,0 +1,165 @@
+{
+  "title": "COVERED MIRRORS",
+  "slug": "covered-mirrors",
+  "story_type": "original",
+  "voice": "af_heart",
+  "speed": 0.82,
+  "hero": {
+    "age": "teen",
+    "skin": 3,
+    "hair": 0,
+    "shirt": 1
+  },
+  "scenes": [
+    {
+      "kind": "mirror",
+      "text": "At Grandma's house, every mirror gets covered with a sheet at night. Her one rule: if a sheet falls, don't look.",
+      "opts": {
+        "sheet": 1.0
+      },
+      "sfx": [
+        "creak@0.7"
+      ]
+    },
+    {
+      "kind": "mirror",
+      "text": "At midnight, I heard cloth slide to the floor in the hall. I looked. Just me... and the dark hallway behind me.",
+      "opts": {
+        "sheet_fall_at": 0.2
+      },
+      "sfx": [
+        "whisper@0.2"
+      ]
+    },
+    {
+      "kind": "mirror",
+      "text": "Then something tall was standing behind my reflection. I spun around. Nothing. In the mirror, it leaned closer.",
+      "opts": {
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "white",
+          "reveal_at": 0.05,
+          "x": 600,
+          "y": 1650,
+          "scale": 1.15
+        },
+        "hero": {
+          "scared_at": 0.3
+        }
+      },
+      "fx": [
+        "flicker"
+      ],
+      "sfx": [
+        "sting@0.1",
+        "heartbeat@0.5"
+      ]
+    },
+    {
+      "kind": "room",
+      "text": "I ran to Grandma's room and crawled under her blanket. She held me tight and whispered, you looked, didn't you?",
+      "opts": {
+        "room": "bedroom",
+        "props": [
+          "bed"
+        ],
+        "hero": null,
+        "people": [
+          {
+            "age": "elder",
+            "skin": 3,
+            "shirt": 4,
+            "eyes": "closed",
+            "x": 330,
+            "y": 1300,
+            "scale": 0.8
+          },
+          {
+            "age": "teen",
+            "skin": 3,
+            "hair": 0,
+            "shirt": 1,
+            "eyes": "scared",
+            "x": 540,
+            "y": 1310,
+            "scale": 0.8
+          }
+        ],
+        "bed_y": 1390,
+        "bed_x": 420
+      },
+      "fx": [
+        "dark"
+      ],
+      "sfx": [
+        "footsteps@0.1"
+      ]
+    },
+    {
+      "kind": "mirror",
+      "text": "Her mirror wasn't covered. In it, I was alone in the bed.",
+      "opts": {
+        "room": "bedroom",
+        "reflect": "bedroom",
+        "bed": true,
+        "hero": {
+          "eyes": "scared",
+          "y": 1720,
+          "scale": 1.2
+        }
+      },
+      "fx": [
+        "heartbeat"
+      ],
+      "sfx": [
+        "heartbeat"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "And the arms around me squeezed tighter.",
+      "echo": true,
+      "opts": {
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "white"
+        }
+      },
+      "fx": [
+        "red",
+        "flicker"
+      ],
+      "sfx": [
+        "whisper@0.5"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "shadow",
+          "eye_color": "white"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "Grandma's Rule: If a Mirror Sheet Falls, Don't Look #shorts",
+    "caption": "Every mirror in Grandma's house is covered at night. Now I know why. \ud83e\ude9e\ud83d\udda4 #horror #scarystories #mirror #creepy #horrorstory #animation",
+    "description": "An original animated horror short about a grandmother's rule and a mirror that shows the truth. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "scarystories",
+      "mirror",
+      "creepy",
+      "horrorstory",
+      "animation",
+      "shorts"
+    ]
+  }
+}

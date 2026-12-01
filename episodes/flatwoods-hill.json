@@ -1,0 +1,146 @@
+{
+  "title": "THE FLATWOODS HILL",
+  "slug": "flatwoods-hill",
+  "story_type": "reported",
+  "voice": "bm_lewis",
+  "speed": 0.84,
+  "hero": {
+    "age": "adult",
+    "skin": 3,
+    "hair": 3,
+    "shirt": 0
+  },
+  "scenes": [
+    {
+      "kind": "exterior",
+      "text": "September, 1952. Flatwoods, West Virginia. People reported a burning light streaking across the sky... and dropping onto a farm hill.",
+      "opts": {
+        "place": "woods",
+        "red_sky": true
+      },
+      "sfx": [
+        "thunder@0.7"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "A small group climbed the hill with a flashlight and a dog. Halfway up, the dog bolted. Then the smell hit them. Hot, like burning metal.",
+      "opts": {
+        "place": "woods",
+        "hero": {
+          "x": 470,
+          "y": 1330,
+          "scale": 0.42
+        },
+        "people": [
+          {
+            "age": "adult",
+            "skin": 0,
+            "hair": 1,
+            "shirt": 2,
+            "x": 690,
+            "y": 1320,
+            "scale": 0.4
+          }
+        ]
+      },
+      "fx": [
+        "dark"
+      ],
+      "sfx": [
+        "footsteps@0.1"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "At the top, a pulsing red light. The flashlight found a shape by a tree. Ten feet tall. A glowing face. It hissed, and glided toward them.",
+      "opts": {
+        "place": "woods",
+        "red_sky": true,
+        "creature": {
+          "kind": "tall",
+          "outfit": 0,
+          "eye_color": "yellow",
+          "x": 720,
+          "y": 1300,
+          "scale": 0.7,
+          "reveal_at": 0.3
+        },
+        "hero": {
+          "x": 300,
+          "y": 1360,
+          "scale": 0.4,
+          "eyes": "scared"
+        }
+      },
+      "fx": [
+        "flicker"
+      ],
+      "sfx": [
+        "sting@0.35",
+        "whisper@0.8"
+      ]
+    },
+    {
+      "kind": "exterior",
+      "text": "They ran. People say some of them were sick for days, their throats burning from the mist.",
+      "opts": {
+        "place": "road",
+        "red_sky": true
+      },
+      "fx": [
+        "heartbeat"
+      ],
+      "sfx": [
+        "heartbeat"
+      ]
+    },
+    {
+      "kind": "face",
+      "text": "Experts later said it was just an owl. But by morning, people reported the grass on that hill flattened... in a path wider than a car.",
+      "echo": true,
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 0,
+          "eye_color": "yellow"
+        }
+      },
+      "fx": [
+        "red"
+      ],
+      "sfx": [
+        "whisper@0.8"
+      ]
+    },
+    {
+      "kind": "jumpscare",
+      "opts": {
+        "creature": {
+          "kind": "tall",
+          "outfit": 0,
+          "eye_color": "yellow"
+        }
+      }
+    },
+    {
+      "kind": "end",
+      "text": "",
+      "opts": {}
+    }
+  ],
+  "post": {
+    "youtube_title": "The Flatwoods Monster: What They Saw on That Hill in 1952 #shorts",
+    "caption": "1952. A light fell on a West Virginia hill. Something was waiting at the top. \ud83d\udc41\ufe0f\ud83d\udd25 #horror #flatwoodsmonster #cryptid #scarystories #paranormal #animation",
+    "description": "The Flatwoods Monster of Braxton County, West Virginia, told the way people reported it in 1952. An animated horror short. New scary story every night.",
+    "hashtags": [
+      "horror",
+      "flatwoodsmonster",
+      "cryptid",
+      "scarystories",
+      "paranormal",
+      "animation",
+      "shorts"
+    ]
+  }
+}
