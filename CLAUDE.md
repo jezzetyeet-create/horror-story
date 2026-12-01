@@ -77,11 +77,18 @@ Follow `POSTING.md` exactly (YouTube Studio in the owner's built-in browser, sch
 - Lean future stories toward what gets views AND what keeps viewers (stayed %), and toward what comments ask for
   (story_type, setting, hook style, title style), still following the rules.
 - Refresh the owner's hub (Artifact "Marco Shorts Hub", URL in `config.json → hub_url`):
-  `python3 tools/hub_data.py <dir>` → shorts.json, comments.json, notes.json. Upload each to the hub with the Artifact
-  tool (`asset: true`, `url` = hub_url), then with ArtifactData `update` `datasets/shorts`, `datasets/comments`,
-  `datasets/notes`: `source.url` = the new `/_blob/<id>` and `updated: {at: <now ISO>, by: "Daily horror Shorts run"}`
-  (read each doc first and pass its version). Don't touch `files/index.html` unless the owner asks for a change.
-- Release pace (`config.json → per_day`, start 1): raise to 2 only when the backlog is at least 7 days AND the recent
+  1. In `episodes/stats.json` also append one `history` point per public Short (`{at, video_id, views, likes, comments,
+     stayed_pct}`) and update `channel` (total subscribers from Studio → Analytics, `views_48h`).
+  2. In `episodes/hub_notes.json`: append ONE `activity` line saying in plain words what this run did (made X, scheduled
+     Y for <dates>, what failed); set `next_action`; rewrite `tips` and `pace` from the latest numbers. Each tip has
+     `status`: "Doing it", "Measuring", or "Waiting for your OK". A change to how videos are made or how often they
+     are released that the owner hasn't approved stays "Waiting for your OK" and is NOT applied.
+  3. `python3 tools/hub_data.py <dir>` → `<dir>/hub.json`. Upload it to the hub (Artifact tool, `asset: true`,
+     `url` = hub_url), then ArtifactData `update` `datasets/hub` (read it first, pass its version):
+     `source.url` = the new `/_blob/<id>`, `updated: {at: <now ISO>, by: "Daily horror Shorts run"}`.
+     Don't touch `files/index.html` unless the owner asks for a page change.
+- Release pace (`config.json → per_day`, start 1): the OWNER decides. Never raise it yourself; put the advice in the
+  hub's `pace` list and the summary. Recommend 2 only when the backlog is at least 7 days AND the recent
   Shorts average is not falling; add 18:00 and 12:00 slots. Lower back to 1 if the backlog drops under 3 days.
   Note any change in STRATEGY.md and tell the owner in the summary.
 - YouTube allows only a few uploads per day on this channel until it is phone-verified: upload at most what is
