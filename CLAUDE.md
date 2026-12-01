@@ -67,10 +67,22 @@ Follow `POSTING.md` exactly (YouTube Studio in the owner's built-in browser, sch
 - Commit `episodes/` and any engine changes (never commit `out/` or `models/`). Push to the default branch.
 - Finish with a short summary: titles and the day/time each goes public (or what didn't post and why).
 
-## 6. Optimize (every run, keep it short)
-- In YouTube Studio → Content → Shorts, read views for this program's published Shorts (only ones in log.json).
-  Append one line per run to `STRATEGY.md`: date, backlog days, views of the last few Shorts, what did best.
-- Lean future stories toward what gets views (story_type, setting, hook style, title style), still following the rules.
+## 6. Optimize and refresh the hub (every run, keep it short)
+- In YouTube Studio → Content → Shorts, read views and comments for this program's Shorts (only ones in log.json).
+  For each PUBLIC one, open `studio.youtube.com/video/<id>/analytics/tab-overview/period-default` (views, likes,
+  "Stayed to watch" %, subscribers, watch hours) and `studio.youtube.com/video/<id>/comments` (new comment text).
+  Save them in `episodes/stats.json` (`videos[<id>]` and `comments`; skip empty comments). Never reply to, like or
+  delete comments.
+- Append one line per run to `STRATEGY.md`: `date | backlog days | views/stayed% of recent Shorts | what did best | changes`.
+- Lean future stories toward what gets views AND what keeps viewers (stayed %), and toward what comments ask for
+  (story_type, setting, hook style, title style), still following the rules.
+- Refresh the owner's hub (Artifact "Marco Shorts Hub", URL in `config.json → hub_url`):
+  `python3 tools/hub_data.py <dir>` → shorts.json, comments.json, notes.json. Upload each to the hub with the Artifact
+  tool (`asset: true`, `url` = hub_url), then with ArtifactData `update` `datasets/shorts`, `datasets/comments`,
+  `datasets/notes`: `source.url` = the new `/_blob/<id>` and `updated: {at: <now ISO>, by: "Daily horror Shorts run"}`
+  (read each doc first and pass its version). Don't touch `files/index.html` unless the owner asks for a change.
 - Release pace (`config.json → per_day`, start 1): raise to 2 only when the backlog is at least 7 days AND the recent
   Shorts average is not falling; add 18:00 and 12:00 slots. Lower back to 1 if the backlog drops under 3 days.
   Note any change in STRATEGY.md and tell the owner in the summary.
+- YouTube allows only a few uploads per day on this channel until it is phone-verified: upload at most what is
+  accepted, keep the rest as `"posted": false` with `planned_for`, and always tell the owner (push notification).
