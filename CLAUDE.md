@@ -1,12 +1,22 @@
 # Horror Shorts: daily run instructions
 
-This repo makes a WEEKLY BATCH of 7 complete, animated, ~1-minute horror stories and schedules them on YouTube,
-one per day (see POSTING.md). Repeat steps 1-3 for each of the 7 stories, then post them all.
+This repo runs once a DAY and makes a small batch (`config.json → batch_size`, normally 3) of complete, animated,
+~1-minute horror stories and schedules them on YouTube into the next free release slots (see POSTING.md).
+The owner's Claude usage is limited and shared with other work: be efficient, skip work that isn't needed, and never
+make more than batch_size videos in one run.
 Each scheduled run starts in a fresh session. Follow these steps in order.
 
 ## 0. Setup check
 - Run `bash setup.sh` if `models/kokoro-v1.0.onnx` is missing (the environment setup script normally does this).
 - Read `config.json` and `episodes/log.json` (every story already made: titles, premises, monsters, settings).
+
+## 0b. Check YouTube first (cheap, before making anything)
+Follow POSTING.md → "Check the schedule". If `config.json → max_backlog_days` or more days ahead are already filled,
+make NOTHING this run: just do step 6 (optimize) and finish. If the computer/browser can't be reached, still build.
+
+## 0c. Use stories already written
+Any `episodes/*.json` that has no entry in `episodes/log.json` is a story written earlier and not built yet.
+Build those first (they count toward batch_size) before writing new ones.
 
 ## 1. Write a NEW story
 Rules (from the channel owner, do not break them):
@@ -53,4 +63,12 @@ Follow `POSTING.md` exactly (YouTube Studio in the owner's built-in browser, sch
 ## 5. Record and save
 - Append to `episodes/log.json`: date, slug, title, story_type, premise (one line), creature, setting, twist, post links.
 - Commit `episodes/` and any engine changes (never commit `out/` or `models/`). Push to the default branch.
-- Finish with a short summary: the 7 titles and the day/time each goes public (or what didn't post and why).
+- Finish with a short summary: titles and the day/time each goes public (or what didn't post and why).
+
+## 6. Optimize (every run, keep it short)
+- In YouTube Studio → Content → Shorts, read views for this program's published Shorts (only ones in log.json).
+  Append one line per run to `STRATEGY.md`: date, backlog days, views of the last few Shorts, what did best.
+- Lean future stories toward what gets views (story_type, setting, hook style, title style), still following the rules.
+- Release pace (`config.json → per_day`, start 1): raise to 2 only when the backlog is at least 7 days AND the recent
+  Shorts average is not falling; add 18:00 and 12:00 slots. Lower back to 1 if the backlog drops under 3 days.
+  Note any change in STRATEGY.md and tell the owner in the summary.

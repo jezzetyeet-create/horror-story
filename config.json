@@ -1,6 +1,11 @@
 {
-  "batch_size": 7,
-  "publish_time_local": "18:00",
+  "batch_size": 3,
+  "per_day": 1,
+  "slots": [
+    "18:00",
+    "12:00"
+  ],
+  "max_backlog_days": 14,
   "timezone": "America/Havana",
   "platforms": [
     "youtube"
