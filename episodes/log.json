@@ -152,10 +152,10 @@
     "creature": "demon (new kind: melon head, thin pale limbs, orange slit eyes)",
     "setting": "country road with stone wall, wooded hill, window",
     "twist": "Never seen again; skeptics said a baby moose, but a moose doesn't stand up and stare back",
-    "scheduled_for": null,
-    "posted": false,
-    "not_posted_reason": "2026-12-01 00:20 UTC: YouTube 'Daily upload limit reached' still active (limit hit ~21:50 UTC Nov 30). Upload into the earliest empty slot.",
-    "planned_for": "2026-12-11"
+    "scheduled_for": "2026-12-11 18:00",
+    "posted": "scheduled",
+    "video_id": "PneEqXvdAMs",
+    "url": "https://www.youtube.com/watch?v=PneEqXvdAMs"
   },
   {
     "date": "2026-12-01",
