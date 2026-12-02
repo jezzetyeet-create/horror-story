@@ -180,10 +180,10 @@
     "creature": "faceless, white",
     "setting": "farmhouse, bedroom, door close-up, window",
     "twist": "It promised to return in 107 years: 1935. Nobody is sure it ever left",
-    "scheduled_for": null,
-    "planned_for": "2026-12-13",
-    "posted": false,
-    "not_posted_reason": "Built 2026-12-01; waiting for YouTube daily upload limit to lift"
+    "scheduled_for": "2026-12-13 18:00",
+    "posted": "scheduled",
+    "video_id": "lIv0eSLHhEU",
+    "url": "https://www.youtube.com/watch?v=lIv0eSLHhEU"
   },
   {
     "date": "2026-12-01",
