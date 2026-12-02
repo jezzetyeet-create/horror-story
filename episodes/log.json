@@ -166,10 +166,10 @@
     "creature": "tall, pink nightgown, yellow eyes",
     "setting": "house exterior, window, phone",
     "twist": "The old man died last spring; they'd been telling something across the street they were home alone",
-    "scheduled_for": null,
-    "planned_for": "2026-12-12",
-    "posted": false,
-    "not_posted_reason": "Built 2026-12-01; waiting for YouTube daily upload limit to lift"
+    "scheduled_for": "2026-12-12 18:00",
+    "posted": "scheduled",
+    "video_id": "4HoXW8BXLn4",
+    "url": "https://www.youtube.com/watch?v=4HoXW8BXLn4"
   },
   {
     "date": "2026-12-01",

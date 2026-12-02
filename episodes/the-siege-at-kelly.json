@@ -1,0 +1,23 @@
+{
+  "title": "THE KELLY SIEGE",
+  "slug": "the-siege-at-kelly",
+  "story_type": "reported",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "hero": {"age": "adult", "skin": 2, "hair": 1, "shirt": 2},
+  "post": {
+    "youtube_title": "They Fired at It for 3 Hours. It Never Fell. Kelly, Kentucky 1955 #shorts",
+    "caption": "1955. A farmhouse. Glowing eyes at every window. The police left... and it came back. 👀 #horror #kellykentucky #hopkinsville #scarystories #paranormal #animation",
+    "description": "The Kelly–Hopkinsville encounter, told the way the family reported it in August 1955. An animated horror short. New scary story every night.",
+    "hashtags": ["horror", "kellykentucky", "hopkinsville", "scarystories", "paranormal", "animation", "shorts"]
+  },
+  "scenes": [
+    {"kind": "exterior", "text": "August, 1955. Kelly, Kentucky. A lonely farmhouse, on a hot, quiet night. A man steps out to the well, and says a bright light dropped from the sky.", "opts": {"place": "house", "red_sky": true}, "fx": ["flicker"], "sfx": ["creak@0.85"]},
+    {"kind": "room", "text": "Soon, small glowing figures with huge eyes crept toward the house. The family says they fired at them. The things just flipped over, and floated away unharmed.", "opts": {"room": "living", "props": ["window"], "hero": {"x": 700, "y": 1640, "look": -1}, "window_creature": {"kind": "faceless", "outfit": 2, "eye_color": "yellow", "reveal_at": 0.4}}, "fx": ["flicker", "shake"], "sfx": ["thunder@0.2", "sting@0.45", "hit@0.6"]},
+    {"kind": "window", "text": "Hours of this. Terrified, the family drove to the police. Officers searched the whole farm until dawn, and found nothing at all.", "opts": {"creature": {"kind": "faceless", "outfit": 2, "eye_color": "yellow", "reveal_at": 0.9}}, "fx": ["dark"], "sfx": ["footsteps@0.3"]},
+    {"kind": "window", "text": "Then the officers drove away. And the family says... they came back. Same window. Same glowing eyes.", "opts": {"creature": {"kind": "faceless", "outfit": 2, "eye_color": "yellow", "reveal_at": 0.5}}, "fx": ["flicker", "heartbeat"], "sfx": ["sting@0.5", "heartbeat@0.6"]},
+    {"kind": "face", "text": "Skeptics blame owls. But owls don't wait... for the police to leave.", "echo": true, "opts": {"creature": {"kind": "faceless", "outfit": 2, "eye_color": "yellow"}}, "fx": ["red"], "sfx": ["whisper@0.6"]},
+    {"kind": "jumpscare", "opts": {"creature": {"kind": "faceless", "outfit": 2, "eye_color": "yellow"}}},
+    {"kind": "end", "text": "", "opts": {}}
+  ]
+}
