@@ -1,13 +1,13 @@
 {
-  "next_action": "Upload the 5 waiting Shorts into Dec 10–14 as soon as the Claude desktop app is open: ask in this chat, or tomorrow's daily run will do it.",
+  "next_action": "Nothing needed. Dec 2\u201315 is scheduled (14 days). Daily runs pause new videos at 14 days ahead. Mirrors (Dec 10) is uploaded private with no publish time: the run publishes it on Dec 10.",
   "activity": [
     {
       "at": "2026-11-30",
-      "what": "Made the first Short, “Don't Open the Door”, and published it."
+      "what": "Made the first Short, \u201cDon't Open the Door\u201d, and published it."
     },
     {
       "at": "2026-11-30",
-      "what": "Built 7 Shorts and scheduled them for Dec 1–7, one a day at 6 PM."
+      "what": "Built 7 Shorts and scheduled them for Dec 1\u20137, one a day at 6 PM."
     },
     {
       "at": "2026-11-30",
@@ -15,32 +15,36 @@
     },
     {
       "at": "2026-12-01",
-      "what": "Wrote and built “The Dover Demon”. Upload blocked by the same daily limit."
+      "what": "Wrote and built \u201cThe Dover Demon\u201d. Upload blocked by the same daily limit."
     },
     {
       "at": "2026-12-01",
-      "what": "Wrote and built Dec 12–14 (Three Flashes, The Bell Witch, Count Out Loud). Set up this hub. 5 Shorts wait for upload tonight."
+      "what": "Wrote and built Dec 12\u201314 (Three Flashes, The Bell Witch, Count Out Loud). Set up this hub. 5 Shorts wait for upload tonight."
     },
     {
       "at": "2026-12-01",
-      "what": "You approved starting the voice immediately. Re-rendering the 5 unreleased Shorts (Dec 10–14) with it before tonight's upload."
+      "what": "You approved starting the voice immediately. Re-rendering the 5 unreleased Shorts (Dec 10\u201314) with it before tonight's upload."
     },
     {
       "at": "2026-12-01",
-      "what": "5:15 PM upload attempt: couldn't reach your computer (Claude desktop app offline), so the 5 Dec 10–14 Shorts are still waiting. They're re-rendered with the voice starting immediately and ready to go."
+      "what": "5:15 PM upload attempt: couldn't reach your computer (Claude desktop app offline), so the 5 Dec 10\u201314 Shorts are still waiting. They're re-rendered with the voice starting immediately and ready to go."
+    },
+    {
+      "at": "2026-12-01",
+      "what": "Daily run: uploaded the 4 waiting Shorts (Dover Demon Dec 11, Three Flashes Dec 12, Bell Witch Dec 13, Count Out Loud Dec 14), all with the immediate-voice version. Made a new one, \u201cThe Kelly Siege\u201d, for Dec 15. Dec 2\u201315 is now filled."
     }
   ],
   "tips": [
     {
       "area": "Hook",
       "tip": "Voice starts in the first fraction of a second, with the title shown over the first line (approved Dec 1).",
-      "why": "62.6% of viewers swiped away on “Don't Open the Door”, but people who stayed watched 84% of it. The opening loses them, not the story.",
+      "why": "62.6% of viewers swiped away on \u201cDon't Open the Door\u201d, but people who stayed watched 84% of it. The opening loses them, not the story.",
       "status": "Doing it"
     },
     {
       "area": "Monetization",
       "tip": "Keep each Short clearly different: new creature looks, new scene types, researched legends, different voices.",
-      "why": "YouTube's monetization review looks at the whole channel and rules out “inauthentic” mass-produced, repetitive videos.",
+      "why": "YouTube's monetization review looks at the whole channel and rules out \u201cinauthentic\u201d mass-produced, repetitive videos.",
       "status": "Doing it"
     },
     {
@@ -51,19 +55,19 @@
     },
     {
       "area": "Story mix",
-      "tip": "Keep alternating reported legends with originals, and say “people say” / “reportedly”.",
-      "why": "A top comment asks “Pls tell me this is fiction”. Real-or-not doubt gets people talking.",
+      "tip": "Keep alternating reported legends with originals, and say \u201cpeople say\u201d / \u201creportedly\u201d.",
+      "why": "A top comment asks \u201cPls tell me this is fiction\u201d. Real-or-not doubt gets people talking.",
       "status": "Doing it"
     },
     {
       "area": "Titles",
-      "tip": "Compare “Rule:” titles with legend titles once Dec 1–9 are public.",
-      "why": "Only one Short is public, so there is nothing to compare yet.",
+      "tip": "Compare \u201cRule:\u201d titles with legend titles once Dec 1\u20139 are public.",
+      "why": "Don't Open the Door has 1,017 views; Mothman only just went public (7 views). Compare again once Dec 2\u20139 are out.",
       "status": "Measuring"
     },
     {
       "area": "Length",
-      "tip": "Keep Shorts at 45–55 seconds.",
+      "tip": "Keep Shorts at 45\u201355 seconds.",
       "why": "84% average viewed means the length isn't hurting people who stay.",
       "status": "Doing it"
     },
@@ -77,8 +81,8 @@
   "pace": [
     {
       "step": "Now: 1 a day",
-      "when": "Until 7 Shorts are public (about Dec 7)",
-      "why": "With 1 public Short we can't tell what works yet. Doubling now spends the backlog before we learn anything."
+      "when": "Until more Shorts are public",
+      "why": "Only 2 Shorts are public (Dec 1 Mothman has 7 views so far). Not enough data to justify faster releases."
     },
     {
       "step": "2 a day (12 PM + 6 PM)",
@@ -87,7 +91,7 @@
     },
     {
       "step": "3 a day",
-      "when": "After a week at 2 a day with views not dropping, and production raised to 4–5 Shorts per run",
+      "when": "After a week at 2 a day with views not dropping, and production raised to 4\u20135 Shorts per run",
       "why": "The daily run makes 3 Shorts. Releasing 3 a day uses them as fast as they're made, so one failed run empties the calendar. 14 unreleased Shorts last under 5 days at 3 a day."
     }
   ]

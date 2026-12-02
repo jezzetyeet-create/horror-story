@@ -1,14 +1,19 @@
 {
-  "checked_at": "2026-12-01T06:25:00Z",
+  "checked_at": "2026-12-02T02:20:00Z",
   "videos": {
     "JQN0ZAWckow": {
-      "views": 580,
-      "likes": 12,
+      "views": 1017,
+      "likes": 16,
       "comments": 3,
       "stayed_pct": 37.4,
       "subs": 2,
       "watch_hours": 2.2,
       "avg_pct_viewed": 84
+    },
+    "Ht5oVaQDVF0": {
+      "views": 7,
+      "likes": 0,
+      "comments": 1
     }
   },
   "comments": [
@@ -23,12 +28,24 @@
       "author": "@AndreaCuriel-j3s",
       "text": "Pls tell me this is fiction",
       "seen": "2026-12-01"
+    },
+    {
+      "video_id": "JQN0ZAWckow",
+      "author": "anon",
+      "text": "\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e",
+      "seen": "2026-12-02"
+    },
+    {
+      "video_id": "Ht5oVaQDVF0",
+      "author": "anon",
+      "text": "I freaking stuff like this!",
+      "seen": "2026-12-02"
     }
   ],
   "channel": {
     "total_subs": 15,
-    "views_48h": 580,
-    "checked_at": "2026-12-01T06:25:00Z"
+    "views_48h": 1024,
+    "checked_at": "2026-12-02T02:20:00Z"
   },
   "history": [
     {
@@ -52,6 +69,21 @@
       "likes": 12,
       "comments": 3,
       "stayed_pct": 37.4
+    },
+    {
+      "at": "2026-12-02T02:20:00Z",
+      "video_id": "JQN0ZAWckow",
+      "views": 1017,
+      "likes": 16,
+      "comments": 3,
+      "stayed_pct": 37.4
+    },
+    {
+      "at": "2026-12-02T02:20:00Z",
+      "video_id": "Ht5oVaQDVF0",
+      "views": 7,
+      "likes": 0,
+      "comments": 1
     }
   ]
 }
