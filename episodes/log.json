@@ -194,9 +194,23 @@
     "creature": "crawler, white eyes",
     "setting": "kitchen, hallway, city street",
     "twist": "You count until nobody answers; next blackout every room answers two, three, four",
-    "scheduled_for": null,
-    "planned_for": "2026-12-14",
-    "posted": false,
-    "not_posted_reason": "Built 2026-12-01; waiting for YouTube daily upload limit to lift"
+    "scheduled_for": "2026-12-14 18:00",
+    "posted": "scheduled",
+    "video_id": "IhHmok9jV7c",
+    "url": "https://www.youtube.com/watch?v=IhHmok9jV7c"
+  },
+  {
+    "date": "2026-12-01",
+    "slug": "the-siege-at-kelly",
+    "title": "THE KELLY SIEGE",
+    "story_type": "reported",
+    "premise": "1955 Kelly, Kentucky farmhouse: a family reports small glowing figures at the windows for hours; police find nothing, then the figures return (Kelly-Hopkinsville encounter)",
+    "creature": "faceless, yellow eyes",
+    "setting": "farmhouse exterior, living room, window",
+    "twist": "Skeptics say owls, but owls don't wait for the police to leave",
+    "scheduled_for": "2026-12-15 18:00",
+    "posted": "scheduled",
+    "video_id": "HUIYJvk6erc",
+    "url": "https://www.youtube.com/watch?v=HUIYJvk6erc"
   }
 ]
