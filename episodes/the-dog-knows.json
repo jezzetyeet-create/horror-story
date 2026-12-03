@@ -1,0 +1,29 @@
+{
+  "title": "THE DOG KNOWS",
+  "slug": "the-dog-knows",
+  "story_type": "original",
+  "voice": "am_adam",
+  "speed": 0.85,
+  "hero": {"age": "teen", "skin": 3, "hair": 0, "shirt": 5},
+  "post": {
+    "youtube_title": "If Your Dog Growls at an Empty Corner, Never Look at the Corner #shorts",
+    "caption": "Your dog sees what you can't. 🐕👀 #horror #scarystories #creepy #animation #dog #horrorshorts",
+    "description": "An original animated horror short about a dog who growls at the same corner every night at 3 a.m. A new scary story every night.",
+    "hashtags": ["horror", "scarystories", "creepy", "animation", "dog", "horrorshorts", "shorts"]
+  },
+  "scenes": [
+    {"kind": "room", "text": "Rule one: if your dog growls at an empty corner, never look at the corner. Look at the dog. Maya's dog, Biscuit, growled at her hallway every night at three a.m.",
+     "opts": {"room": "living", "props": ["window"], "hero": {"x": 700, "y": 1450, "scale": 0.9}}, "fx": ["flicker"], "sfx": ["buzz@0.1", "whisper@0.8"]},
+    {"kind": "room", "text": "So she filmed it. On the video, Biscuit snarled at the dark corner, hackles raised. Maya laughed, and went back to sleep.",
+     "opts": {"room": "hallway", "props": [], "hero": null}, "fx": ["dark"], "sfx": ["footsteps@0.3", "heartbeat@0.6"]},
+    {"kind": "room", "text": "In the morning, she watched it again, and froze. Something tall stood right behind her chair, leaning over her shoulder. Biscuit was never growling at the corner. He was growling at it.",
+     "opts": {"room": "living", "props": ["window"], "hero": {"x": 540, "y": 1560, "scale": 0.95, "scared_at": 0.7}, "creature": {"kind": "tall", "outfit": 3, "eye_color": "white", "reveal_at": 0.65, "x": 820, "y": 1600}},
+     "fx": ["flicker", "shake"], "sfx": ["sting@0.65", "heartbeat@0.7"]},
+    {"kind": "room", "text": "Biscuit died in March. Maya buried him herself. Every night since, something has stood between her and that thing. Guarding her.",
+     "opts": {"room": "bedroom", "props": ["bed", "door"], "light_under_door": true, "hero": {"x": 760, "y": 1380, "scale": 0.85}}, "fx": ["dark"], "sfx": ["creak@0.5"]},
+    {"kind": "face", "text": "Tonight, at three a.m., the growling stopped.", "echo": true,
+     "opts": {"creature": {"kind": "tall", "outfit": 3, "eye_color": "white"}}, "fx": ["red"], "sfx": ["whisper@0.5"]},
+    {"kind": "jumpscare", "opts": {"creature": {"kind": "tall", "outfit": 3, "eye_color": "white"}}},
+    {"kind": "end", "text": "", "opts": {}}
+  ]
+}

@@ -212,5 +212,19 @@
     "posted": "YouTube Short, scheduled public 2026-12-15 18:00: https://youtube.com/shorts/HUIYJvk6erc",
     "video_id": "HUIYJvk6erc",
     "url": "https://www.youtube.com/watch?v=HUIYJvk6erc"
+  },
+  {
+    "date": "2026-12-02",
+    "slug": "the-dog-knows",
+    "title": "THE DOG KNOWS",
+    "story_type": "original",
+    "premise": "A dog growls at the hallway corner every night at 3 a.m.; Maya's phone video shows something tall behind her chair",
+    "creature": "tall, white eyes",
+    "setting": "living room, hallway, bedroom",
+    "twist": "The dog died in March; its ghost has been guarding her, and tonight the growling stopped",
+    "planned_for": "2026-12-16 18:00",
+    "scheduled_for": null,
+    "posted": false,
+    "note": "Windsor upload rate-limited twice on 2026-12-02 (retried once). Rebuild and upload first next run into Dec 16 18:00."
   }
 ]
