@@ -225,6 +225,20 @@
     "planned_for": "2026-12-16 18:00",
     "scheduled_for": null,
     "posted": false,
-    "note": "Windsor upload rate-limited twice on 2026-12-02 (retried once). Rebuild and upload first next run into Dec 16 18:00."
+    "note": "Windsor upload rate-limited twice on 2026-12-02 (retried once). Rebuild and upload first next run into Dec 16 18:00.",
+    "upload_note": "2026-12-03 run: rate-limited twice again (Windsor daily YouTube API quota used up)"
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "the-devils-footprints",
+    "title": "DEVIL'S FOOTPRINTS",
+    "story_type": "reported",
+    "premise": "In February 1855 people in Devon reportedly woke to a single line of hoofprints in the snow running for miles, over walls and rooftops",
+    "creature": "shadow with horns (new hat option), red eyes",
+    "setting": "snowy village night (new 'tracks' scene), roof, front door, window",
+    "twist": "Prints reportedly led up to front doors: it wasn't passing through, it was visiting house by house",
+    "planned_for": "2026-12-17 18:00",
+    "posted": false,
+    "upload_note": "2026-12-03: rate-limited, Windsor daily YouTube API quota used up"
   }
 ]

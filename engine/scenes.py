@@ -13,7 +13,7 @@ def _hero(sc, **over):
     h = dict(sc["hero"]); h.update(over); return A.person(**h)
 
 def _creature(c, grin=0.0):
-    return A.creature(c.get("kind", "tall"), round(grin*10)/10, c.get("outfit", 0), True, c.get("eye_color", "yellow"), bool(c.get("hat", False)))
+    return A.creature(c.get("kind", "tall"), round(grin*10)/10, c.get("outfit", 0), True, c.get("eye_color", "yellow"), c.get("hat", False))
 
 def _reveal(t, sc, at):
     if at is None: return 1.0
@@ -518,5 +518,90 @@ def mirror(t, sc):
     z0, z1 = o.get("zoom", (1.0, 1.08))
     return img, (z0 + (z1-z0)*t/sc["dur"], tuple(o.get("focus", (W/2, 800))))
 
+# ---------------- snow tracks (hoofprints) ----------------
+def _hoof(d, x, y, r, a=255):
+    """One small cloven hoofprint, toe pointing up the screen."""
+    col = (38, 46, 84, a)
+    for side in (-1, 1):
+        d.ellipse([x + side*r*0.52 - r*0.45, y - r, x + side*r*0.52 + r*0.45, y + r*0.8], fill=col)
+
+def _falling(img, t, n=140):
+    d = ImageDraw.Draw(img); r = np.random.default_rng(4)
+    xs, ys = r.random(n)*W, r.random(n)*H; sz = r.integers(2, 6, n)
+    for x, y, k in zip(xs, ys, sz):
+        yy = (y + t*(40 + 22*k)) % H; xx = x + 14*math.sin(t*1.3 + y)
+        d.ellipse([xx, yy, xx + k, yy + k], fill=(235, 240, 255))
+
+def _along(pts, n):
+    seg = [math.dist(a, b) for a, b in zip(pts, pts[1:])]; total = sum(seg); out = []
+    for i in range(n):
+        left = total*i/max(1, n-1)
+        for (a, b), L in zip(zip(pts, pts[1:]), seg):
+            if left <= L + 1e-6:
+                k = left/L; out.append((a[0] + (b[0]-a[0])*k, a[1] + (b[1]-a[1])*k)); break
+            left -= L
+    return out
+
+def tracks(t, sc):
+    """Snowy night with a single line of hoofprints that appears step by step.
+    opts: view field|roof|door, pipe (drain pipe across the field trail), start (0-1 share of prints already there), creature (+reveal_at), hero."""
+    o = sc["opts"]; view = o.get("view", "field"); f = max(0.0, min(1.0, _speech_frac(t, sc)))
+    img = A.night_sky(sc["i"] + 2, True).copy()
+    img.alpha_composite(A.trees(A.TREE_FAR, 1080, 12, 250, 430, 9 + sc["i"]))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1060, W, H], fill=(176, 188, 220))
+    d.ellipse([-500, 1010, 700, 1200], fill=(176, 188, 220)); d.ellipse([500, 1000, 1600, 1180], fill=(166, 178, 212))
+    snow = (214, 224, 248)
+    if view == "field":
+        path = [(520, 1880), (640, 1660), (470, 1470), (570, 1300), (500, 1180), (545, 1070)]
+        n = 22; size = lambda y: 8 + 30*max(0, y - 1060)/820
+    elif view == "roof":
+        d.rectangle([330, 760, 900, 1250], fill=(58, 44, 52))                    # cottage
+        d.polygon([(270, 790), (615, 470), (960, 790)], fill=snow)
+        d.rectangle([760, 520, 830, 700], fill=(50, 38, 46)); d.rectangle([748, 505, 842, 535], fill=snow)
+        for wx in (420, 690):
+            d.rectangle([wx, 900, wx+120, 1050], fill=(240, 190, 100)); d.line([(wx+60, 900), (wx+60, 1050)], fill=(58, 44, 52), width=10)
+        d.rectangle([0, 1040, 330, 1260], fill=(64, 62, 76))                     # garden wall
+        for k in range(3): d.line([(0, 1090 + k*55), (330, 1090 + k*55)], fill=(40, 38, 50), width=5)
+        d.rounded_rectangle([-20, 990, 345, 1055], radius=24, fill=snow)
+        path = [(120, 1850), (90, 1500), (150, 1290), (60, 1030), (320, 1010), (330, 760), (615, 505), (900, 760), (1040, 720)]
+        n = 30; size = lambda y: 22
+    else:
+        d.rectangle([140, 240, 940, 1250], fill=(56, 42, 50))                    # house front
+        for yy in range(300, 1250, 70): d.line([(140, yy), (940, yy)], fill=(44, 32, 40), width=4)
+        d.polygon([(80, 270), (540, 20), (1000, 270)], fill=snow)
+        d.rectangle([410, 640, 670, 1230], fill=(30, 20, 22), outline=(96, 70, 54), width=14)
+        d.ellipse([620, 930, 646, 956], fill=(214, 170, 90))
+        img.alpha_composite(A.glow([(180, 640, 360, 860), (720, 640, 900, 860)], 40, A.GLOW, 0.45))
+        d = ImageDraw.Draw(img)
+        for wx in (190, 730):
+            d.rectangle([wx, 650, wx+160, 850], fill=(240, 190, 100)); d.line([(wx+80, 650), (wx+80, 850)], fill=(56, 42, 50), width=10)
+        d.rounded_rectangle([360, 1225, 720, 1295], radius=20, fill=snow)
+        path = [(180, 1900), (420, 1680), (360, 1500), (520, 1380), (540, 1260)]
+        n = 17; size = lambda y: 12 + 24*max(0, y - 1200)/700
+    pts = _along(path, n); st = o.get("start", 0.15)
+    shown = int(round(n*min(1.0, st + (1 - st)*f/0.85)))
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(layer)
+    for i, (x, y) in enumerate(pts[:shown]):
+        _hoof(ld, x + (7 if i % 2 else -7), y, size(y))
+    img.alpha_composite(layer)
+    if o.get("pipe"):   # narrow drain pipe lying across the trail: prints go in one side, out the other
+        d = ImageDraw.Draw(img)
+        d.rectangle([180, 1285, 860, 1375], fill=(92, 78, 82), outline=(36, 30, 40), width=6)
+        d.rounded_rectangle([170, 1270, 870, 1298], radius=14, fill=snow)
+        for px in (180, 860):
+            d.ellipse([px-30, 1285, px+30, 1375], fill=(70, 58, 64), outline=(36, 30, 40), width=6)
+            d.ellipse([px-18, 1300, px+18, 1360], fill=(8, 6, 12))
+    c = o.get("creature")
+    if c:
+        _place_creature(img, t, sc, c, c.get("x", 540), c.get("y", 1230), c.get("scale", 0.5), _reveal(t, sc, c.get("reveal_at", 0.5)))
+    hero = o.get("hero")
+    if hero is not None:
+        eyes = "scared" if f > hero.get("scared_at", 9) else hero.get("eyes", "open")
+        A.paste(img, _hero(sc, eyes=eyes, view=hero.get("view", "front"), look=hero.get("look", 0)), hero.get("x", 820), hero.get("y", 1800), hero.get("scale", 0.9))
+    _falling(img, t)
+    z0, z1 = o.get("zoom", (1.0, 1.08))
+    return img, (z0 + (z1-z0)*t/sc["dur"], tuple(o.get("focus", (W/2, 1100))))
+
 SCENES = dict(exterior=exterior, room=room, door=door, window=window, phone=phone, face=face, jumpscare=jumpscare, end=end,
-              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror)
+              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks)

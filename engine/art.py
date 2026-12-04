@@ -122,6 +122,10 @@ def creature(kind="tall", grin=0.0, outfit=0, eyes_on=True, eye_color="yellow", 
         def hfn(d, s):
             R(d, s, (135, 0, 295, 100), r=18, fill=(4, 3, 8))
             E(d, s, (20, 72, 410, 128), fill=(4, 3, 8))
+        def horns(d, s):
+            P(d, s, [(125, 120), (95, 45), (130, 48), (178, 76)], fill=(8, 6, 14))
+            P(d, s, [(305, 120), (335, 45), (300, 48), (252, 76)], fill=(8, 6, 14))
+        if hat == "horns": hfn = horns
         base.alpha_composite(sprite(430, 1090, hfn)); return base
     k = (8, 6, 14); ec = {"yellow": EYE, "red": RED_EYE, "orange": ORANGE_EYE}.get(eye_color, (240, 240, 255))
     if kind == "demon":

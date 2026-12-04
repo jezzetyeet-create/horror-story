@@ -1,0 +1,162 @@
+{
+ "title": "DEVIL'S FOOTPRINTS",
+ "slug": "the-devils-footprints",
+ "story_type": "reported",
+ "voice": "bm_fable",
+ "speed": 0.9,
+ "hero": {
+  "age": "adult",
+  "skin": 1,
+  "hair": 4,
+  "shirt": 2
+ },
+ "post": {
+  "youtube_title": "If You Find Hoofprints in Fresh Snow, Don't Follow Them #shorts",
+  "caption": "In 1855, people say something walked across Devon in one night... over the rooftops. ❄️👣 #horror #scarystories #creepy #unexplained #devon #horrorshorts",
+  "description": "An animated retelling of the Devil's Footprints, the hoof-like marks people reported across snowy Devon, England, in February 1855. Nobody has settled what made them. A new scary story every night.",
+  "hashtags": [
+   "horror",
+   "scarystories",
+   "creepy",
+   "unexplained",
+   "devilsfootprints",
+   "horrorshorts",
+   "shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "tracks",
+   "text": "If fresh snow shows prints you can't explain, don't follow them. In February, eighteen fifty-five, people in Devon, England, reportedly did.",
+   "opts": {
+    "view": "field",
+    "start": 0.35
+   },
+   "sfx": [
+    "whisper@0.4"
+   ]
+  },
+  {
+   "kind": "tracks",
+   "text": "Overnight, hoof marks had appeared. Not like a horse. One straight line, as if something walked on two legs, for miles.",
+   "opts": {
+    "view": "field",
+    "start": 0.3,
+    "hero": {
+     "x": 850,
+     "y": 1830,
+     "view": "back",
+     "scale": 0.95
+    }
+   },
+   "sfx": [
+    "footsteps@0.4"
+   ]
+  },
+  {
+   "kind": "tracks",
+   "text": "People say the prints reached a high wall, and carried on along the top. Then straight across snowy rooftops.",
+   "opts": {
+    "view": "roof",
+    "start": 0.1
+   },
+   "fx": [
+    "dark"
+   ],
+   "sfx": [
+    "creak@0.7"
+   ]
+  },
+  {
+   "kind": "tracks",
+   "text": "Some said the trail entered a narrow drain pipe, and came out the other side.",
+   "opts": {
+    "view": "field",
+    "start": 0.6,
+    "pipe": true,
+    "zoom": [
+     1.15,
+     1.35
+    ],
+    "focus": [
+     540,
+     1250
+    ]
+   },
+   "fx": [
+    "heartbeat"
+   ],
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "kind": "tracks",
+   "text": "Then came the worst part. In places, the prints reportedly led right up to front doors.",
+   "opts": {
+    "view": "door",
+    "start": 0.1
+   },
+   "fx": [
+    "dark"
+   ],
+   "sfx": [
+    "footsteps@0.2",
+    "sting@0.75"
+   ]
+  },
+  {
+   "kind": "window",
+   "text": "Which means it wasn't just passing through. It was visiting. House, by house, while everyone slept.",
+   "opts": {
+    "creature": {
+     "kind": "shadow",
+     "eye_color": "red",
+     "hat": "horns",
+     "reveal_at": 0.25,
+     "scale": 1.0
+    }
+   },
+   "fx": [
+    "flicker"
+   ],
+   "sfx": [
+    "sting@0.3",
+    "heartbeat@0.5"
+   ]
+  },
+  {
+   "kind": "face",
+   "text": "Next time it snows, check your doorstep.",
+   "echo": true,
+   "opts": {
+    "creature": {
+     "kind": "shadow",
+     "eye_color": "red",
+     "hat": "horns"
+    }
+   },
+   "fx": [
+    "red"
+   ],
+   "sfx": [
+    "whisper@0.5"
+   ]
+  },
+  {
+   "kind": "jumpscare",
+   "opts": {
+    "creature": {
+     "kind": "shadow",
+     "eye_color": "red",
+     "hat": "horns"
+    }
+   }
+  },
+  {
+   "kind": "end",
+   "text": "",
+   "opts": {}
+  }
+ ]
+}
