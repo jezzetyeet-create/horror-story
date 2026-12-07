@@ -226,7 +226,7 @@
     "scheduled_for": null,
     "posted": false,
     "note": "Windsor upload rate-limited twice on 2026-12-02 (retried once). Rebuild and upload first next run into Dec 16 18:00.",
-    "upload_note": "2026-12-03 run: rate-limited twice again (Windsor daily YouTube API quota used up)"
+    "upload_note": "2026-12-03 run: rate-limited twice again (Windsor daily YouTube API quota used up) | 2026-12-06 run: Windsor daily YouTube capacity used up again (retried once)"
   },
   {
     "date": "2026-12-03",
@@ -239,6 +239,6 @@
     "twist": "Prints reportedly led up to front doors: it wasn't passing through, it was visiting house by house",
     "planned_for": "2026-12-17 18:00",
     "posted": false,
-    "upload_note": "2026-12-03: rate-limited, Windsor daily YouTube API quota used up"
+    "upload_note": "2026-12-03: rate-limited, Windsor daily YouTube API quota used up | 2026-12-06 run: Windsor daily YouTube capacity used up again (retried once)"
   }
 ]
