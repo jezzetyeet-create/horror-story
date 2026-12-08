@@ -222,11 +222,11 @@
     "creature": "tall, white eyes",
     "setting": "living room, hallway, bedroom",
     "twist": "The dog died in March; its ghost has been guarding her, and tonight the growling stopped",
-    "planned_for": "2026-12-16 18:00",
-    "scheduled_for": null,
-    "posted": false,
-    "note": "Windsor upload rate-limited twice on 2026-12-02 (retried once). Rebuild and upload first next run into Dec 16 18:00.",
-    "upload_note": "2026-12-03 run: rate-limited twice again (Windsor daily YouTube API quota used up) | 2026-12-06 run: Windsor daily YouTube capacity used up again (retried once)"
+    "scheduled_for": "2026-12-16 18:00",
+    "posted": "YouTube Short, scheduled public 2026-12-16 18:00: https://youtube.com/shorts/aQXCGVkJLvE",
+    "upload_note": "2026-12-03 run: rate-limited twice again (Windsor daily YouTube API quota used up) | 2026-12-06 run: Windsor daily YouTube capacity used up again (retried once)",
+    "video_id": "aQXCGVkJLvE",
+    "url": "https://www.youtube.com/watch?v=aQXCGVkJLvE"
   },
   {
     "date": "2026-12-03",
@@ -239,6 +239,6 @@
     "twist": "Prints reportedly led up to front doors: it wasn't passing through, it was visiting house by house",
     "planned_for": "2026-12-17 18:00",
     "posted": false,
-    "upload_note": "2026-12-03: rate-limited, Windsor daily YouTube API quota used up | 2026-12-06 run: Windsor daily YouTube capacity used up again (retried once)"
+    "upload_note": "2026-12-03: rate-limited, Windsor daily YouTube API quota used up | 2026-12-06 run: Windsor daily YouTube capacity used up again (retried once) | 2026-12-07 run: Windsor limit is 1 upload/day for this team; Dog Knows used today's upload"
   }
 ]

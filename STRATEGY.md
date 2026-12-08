@@ -9,3 +9,4 @@ One line per run: date | backlog days | recent views | what did best | changes.
 2026-12-02 (run 2) | 13 (Dec 3-15) | not re-measured | - | built The Dog Knows (original); Windsor upload rate-limited twice, logged posted:false for Dec 16 18:00; hub not refreshed
 2026-12-03 | 12 (Dec 4-15; Dec 16-17 built, not uploaded) | not re-measured (Windsor daily YouTube quota used up) | - | built Devil's Footprints (new snow 'tracks' scene); it and The Dog Knows rate-limited; advise running after 3 AM Havana; no pace change
 2026-12-06 | backlog 9 days (to Dec 15) | no new video: Windsor YouTube upload capacity exhausted, 2 built videos still waiting | - | skipped making more until uploads work
+2026-12-07 | backlog 10 days (to Dec 16) | no stats pulled | - | Windsor allows 1 upload/day: uploaded The Dog Knows (Dec 16); Devil's Footprints still waiting for Dec 17; no new video made (1 upload/day cap, 1 already queued)
