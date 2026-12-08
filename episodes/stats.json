@@ -1,89 +1,168 @@
 {
-  "checked_at": "2026-12-02T02:20:00Z",
-  "videos": {
-    "JQN0ZAWckow": {
-      "views": 1017,
-      "likes": 16,
-      "comments": 3,
-      "stayed_pct": 37.4,
-      "subs": 2,
-      "watch_hours": 2.2,
-      "avg_pct_viewed": 84
-    },
-    "Ht5oVaQDVF0": {
-      "views": 7,
-      "likes": 0,
-      "comments": 1
-    }
+ "checked_at": "2026-12-08T19:40:00Z",
+ "videos": {
+  "JQN0ZAWckow": {
+   "views": 1157,
+   "likes": 18,
+   "comments": 3,
+   "stayed_pct": 37.4,
+   "subs": 4,
+   "watch_hours": 2.2,
+   "avg_pct_viewed": 70.8
   },
-  "comments": [
-    {
-      "video_id": "JQN0ZAWckow",
-      "author": "@JoshIsToCool",
-      "text": "omg so scary",
-      "seen": "2026-12-01"
-    },
-    {
-      "video_id": "JQN0ZAWckow",
-      "author": "@AndreaCuriel-j3s",
-      "text": "Pls tell me this is fiction",
-      "seen": "2026-12-01"
-    },
-    {
-      "video_id": "JQN0ZAWckow",
-      "author": "anon",
-      "text": "\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e",
-      "seen": "2026-12-02"
-    },
-    {
-      "video_id": "Ht5oVaQDVF0",
-      "author": "anon",
-      "text": "I freaking stuff like this!",
-      "seen": "2026-12-02"
-    }
-  ],
-  "channel": {
-    "total_subs": 15,
-    "views_48h": 1024,
-    "checked_at": "2026-12-02T02:20:00Z"
+  "Ht5oVaQDVF0": {
+   "views": 399,
+   "likes": 9,
+   "comments": 1,
+   "avg_pct_viewed": 41.3,
+   "subs": 4
   },
-  "history": [
-    {
-      "at": "2026-11-30T21:30:00Z",
-      "video_id": "JQN0ZAWckow",
-      "views": 344,
-      "comments": 2
-    },
-    {
-      "at": "2026-12-01T00:45:00Z",
-      "video_id": "JQN0ZAWckow",
-      "views": 571,
-      "likes": 12,
-      "comments": 3,
-      "stayed_pct": 37.4
-    },
-    {
-      "at": "2026-12-01T06:25:00Z",
-      "video_id": "JQN0ZAWckow",
-      "views": 580,
-      "likes": 12,
-      "comments": 3,
-      "stayed_pct": 37.4
-    },
-    {
-      "at": "2026-12-02T02:20:00Z",
-      "video_id": "JQN0ZAWckow",
-      "views": 1017,
-      "likes": 16,
-      "comments": 3,
-      "stayed_pct": 37.4
-    },
-    {
-      "at": "2026-12-02T02:20:00Z",
-      "video_id": "Ht5oVaQDVF0",
-      "views": 7,
-      "likes": 0,
-      "comments": 1
-    }
-  ]
+  "OwwrKcGYNbg": {
+   "views": 391,
+   "likes": 4,
+   "comments": 0,
+   "avg_pct_viewed": 35.9,
+   "subs": 1
+  },
+  "GDwZ6Ax-Efs": {
+   "views": 1041,
+   "likes": 17,
+   "comments": 0,
+   "avg_pct_viewed": 39.9,
+   "subs": 5
+  },
+  "XEzZZ5OgIJU": {
+   "views": 673,
+   "likes": 16,
+   "comments": 1,
+   "avg_pct_viewed": 50.4,
+   "subs": 1
+  },
+  "0OKJ387l7Z0": {
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "avg_pct_viewed": 14.9,
+   "subs": 0
+  }
+ },
+ "comments": [
+  {
+   "video_id": "JQN0ZAWckow",
+   "author": "@JoshIsToCool",
+   "text": "omg so scary",
+   "seen": "2026-12-01"
+  },
+  {
+   "video_id": "JQN0ZAWckow",
+   "author": "@AndreaCuriel-j3s",
+   "text": "Pls tell me this is fiction",
+   "seen": "2026-12-01"
+  },
+  {
+   "video_id": "JQN0ZAWckow",
+   "author": "anon",
+   "text": "😮😮😮😮😮",
+   "seen": "2026-12-02"
+  },
+  {
+   "video_id": "Ht5oVaQDVF0",
+   "author": "anon",
+   "text": "I freaking stuff like this!",
+   "seen": "2026-12-02"
+  }
+ ],
+ "channel": {
+  "total_subs": 15,
+  "views_48h": 1024,
+  "checked_at": "2026-12-08T19:40:00Z",
+  "note": "Windsor numbers (avg % viewed; 'stayed to watch' and total subs not available in cloud runs)"
+ },
+ "history": [
+  {
+   "at": "2026-11-30T21:30:00Z",
+   "video_id": "JQN0ZAWckow",
+   "views": 344,
+   "comments": 2
+  },
+  {
+   "at": "2026-12-01T00:45:00Z",
+   "video_id": "JQN0ZAWckow",
+   "views": 571,
+   "likes": 12,
+   "comments": 3,
+   "stayed_pct": 37.4
+  },
+  {
+   "at": "2026-12-01T06:25:00Z",
+   "video_id": "JQN0ZAWckow",
+   "views": 580,
+   "likes": 12,
+   "comments": 3,
+   "stayed_pct": 37.4
+  },
+  {
+   "at": "2026-12-02T02:20:00Z",
+   "video_id": "JQN0ZAWckow",
+   "views": 1017,
+   "likes": 16,
+   "comments": 3,
+   "stayed_pct": 37.4
+  },
+  {
+   "at": "2026-12-02T02:20:00Z",
+   "video_id": "Ht5oVaQDVF0",
+   "views": 7,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "at": "2026-12-08T19:40:00Z",
+   "video_id": "JQN0ZAWckow",
+   "views": 1157,
+   "likes": 18,
+   "comments": 3,
+   "avg_pct_viewed": 70.8
+  },
+  {
+   "at": "2026-12-08T19:40:00Z",
+   "video_id": "Ht5oVaQDVF0",
+   "views": 399,
+   "likes": 9,
+   "comments": 1,
+   "avg_pct_viewed": 41.3
+  },
+  {
+   "at": "2026-12-08T19:40:00Z",
+   "video_id": "OwwrKcGYNbg",
+   "views": 391,
+   "likes": 4,
+   "comments": 0,
+   "avg_pct_viewed": 35.9
+  },
+  {
+   "at": "2026-12-08T19:40:00Z",
+   "video_id": "GDwZ6Ax-Efs",
+   "views": 1041,
+   "likes": 17,
+   "comments": 0,
+   "avg_pct_viewed": 39.9
+  },
+  {
+   "at": "2026-12-08T19:40:00Z",
+   "video_id": "XEzZZ5OgIJU",
+   "views": 673,
+   "likes": 16,
+   "comments": 1,
+   "avg_pct_viewed": 50.4
+  },
+  {
+   "at": "2026-12-08T19:40:00Z",
+   "video_id": "0OKJ387l7Z0",
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "avg_pct_viewed": 14.9
+  }
+ ]
 }

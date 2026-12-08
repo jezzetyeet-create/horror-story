@@ -1,0 +1,210 @@
+{
+ "title": "THE FOURTH SCARECROW",
+ "slug": "four-scarecrows",
+ "story_type": "original",
+ "voice": "am_eric",
+ "speed": 0.86,
+ "hero": {
+  "age": "teen",
+  "skin": 4,
+  "hair": 2,
+  "shirt": 3
+ },
+ "post": {
+  "youtube_title": "Count the Scarecrows Before Dark. There Are Always Three. #shorts",
+  "caption": "Grandpa's farm has one rule: count the scarecrows before dark. 🌾👁️ #horror #scarystories #creepy #animation #scarecrow #horrorshorts",
+  "description": "An original animated horror short about a farm rule: count the scarecrows in the back field before dark. There are always three. Tonight there are four. A new scary story every night.",
+  "hashtags": [
+   "horror",
+   "scarystories",
+   "creepy",
+   "animation",
+   "scarecrow",
+   "horrorshorts",
+   "shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "exterior",
+   "text": "Grandpa's farm has one rule. Before dark, count the scarecrows in the back field, from the porch. There are always three. Grandpa never says why. He just checks that you did.",
+   "opts": {
+    "place": "field",
+    "scarecrows": [
+     {
+      "x": 200,
+      "y": 1370,
+      "scale": 0.5
+     },
+     {
+      "x": 540,
+      "y": 1330,
+      "scale": 0.42
+     },
+     {
+      "x": 880,
+      "y": 1390,
+      "scale": 0.55
+     }
+    ]
+   },
+   "fx": [
+    "flicker"
+   ],
+   "sfx": [
+    "whisper@0.7"
+   ]
+  },
+  {
+   "kind": "window",
+   "text": "Tonight, Eli counted four. The fourth stood closer to the house than the others, its head tilted, like it was listening.",
+   "opts": {
+    "scarecrows": [
+     {
+      "x": 230,
+      "y": 1360,
+      "scale": 0.3
+     },
+     {
+      "x": 470,
+      "y": 1345,
+      "scale": 0.26
+     },
+     {
+      "x": 900,
+      "y": 1365,
+      "scale": 0.3
+     },
+     {
+      "x": 810,
+      "y": 1440,
+      "scale": 0.72,
+      "reveal_at": 0.2
+     }
+    ],
+    "creature": {
+     "kind": "faceless",
+     "outfit": 0,
+     "eye_color": "red",
+     "reveal_at": 2.0
+    }
+   },
+   "fx": [
+    "flicker",
+    "heartbeat"
+   ],
+   "sfx": [
+    "sting@0.25",
+    "heartbeat@0.5"
+   ]
+  },
+  {
+   "kind": "room",
+   "text": "He ran inside and counted again from the kitchen window. Four. But now the fourth was at the fence, and the other three were closer too.",
+   "opts": {
+    "room": "kitchen",
+    "props": [
+     "window"
+    ],
+    "window_creature": {
+     "reveal_at": 0.5
+    },
+    "hero": {
+     "x": 720,
+     "y": 1620,
+     "scale": 0.95,
+     "scared_at": 0.55
+    }
+   },
+   "fx": [
+    "flicker",
+    "shake"
+   ],
+   "sfx": [
+    "creak@0.3",
+    "sting@0.55"
+   ]
+  },
+  {
+   "kind": "phone",
+   "text": "He texted Grandpa. The reply came fast. We never had scarecrows. Those are what we count. As long as someone watches, they can't move.",
+   "opts": {
+    "time": "6:41 PM",
+    "contact": "Grandpa",
+    "messages": [
+     {
+      "text": "there are 4 scarecrows tonight??",
+      "me": true,
+      "at": 0.0
+     },
+     {
+      "text": "Eli. We never had scarecrows.",
+      "at": 0.25
+     },
+     {
+      "text": "Those are what we count.",
+      "at": 0.5,
+      "creepy": true
+     },
+     {
+      "text": "As long as someone watches, they can't move.",
+      "at": 0.7,
+      "creepy": true
+     }
+    ]
+   },
+   "sfx": [
+    "buzz@0.25",
+    "buzz@0.5",
+    "buzz@0.7"
+   ]
+  },
+  {
+   "kind": "exterior",
+   "text": "Eli looked up from the screen. He had stopped watching for ten seconds. Just ten. The field was empty. All four were gone.",
+   "opts": {
+    "place": "field"
+   },
+   "fx": [
+    "dark"
+   ],
+   "sfx": [
+    "footsteps@0.6",
+    "heartbeat@0.8"
+   ]
+  },
+  {
+   "kind": "face",
+   "text": "Then, right behind him, something whispered: four.",
+   "echo": true,
+   "opts": {
+    "creature": {
+     "kind": "faceless",
+     "outfit": 0,
+     "eye_color": "red"
+    }
+   },
+   "fx": [
+    "red"
+   ],
+   "sfx": [
+    "whisper@0.4"
+   ]
+  },
+  {
+   "kind": "jumpscare",
+   "opts": {
+    "creature": {
+     "kind": "faceless",
+     "outfit": 0,
+     "eye_color": "red"
+    }
+   }
+  },
+  {
+   "kind": "end",
+   "text": "",
+   "opts": {}
+  }
+ ]
+}

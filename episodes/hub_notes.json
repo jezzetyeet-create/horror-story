@@ -1,103 +1,113 @@
 {
-  "next_action": "2 Shorts wait for upload: The Dog Knows (planned Dec 16) and Devil's Footprints (planned Dec 17). The next daily run retries them; Dec 4–15 is already filled. Mirrors (Dec 10) still needs publishing on Dec 10.",
-  "activity": [
-    {
-      "at": "2026-11-30",
-      "what": "Made the first Short, “Don't Open the Door”, and published it."
-    },
-    {
-      "at": "2026-11-30",
-      "what": "Built 7 Shorts and scheduled them for Dec 1–7, one a day at 6 PM."
-    },
-    {
-      "at": "2026-11-30",
-      "what": "Daily run: built 3 Shorts, scheduled Dec 8 and Dec 9. The third was blocked by YouTube's daily upload limit."
-    },
-    {
-      "at": "2026-12-01",
-      "what": "Wrote and built “The Dover Demon”. Upload blocked by the same daily limit."
-    },
-    {
-      "at": "2026-12-01",
-      "what": "Wrote and built Dec 12–14 (Three Flashes, The Bell Witch, Count Out Loud). Set up this hub. 5 Shorts wait for upload tonight."
-    },
-    {
-      "at": "2026-12-01",
-      "what": "You approved starting the voice immediately. Re-rendering the 5 unreleased Shorts (Dec 10–14) with it before tonight's upload."
-    },
-    {
-      "at": "2026-12-01",
-      "what": "5:15 PM upload attempt: couldn't reach your computer (Claude desktop app offline), so the 5 Dec 10–14 Shorts are still waiting. They're re-rendered with the voice starting immediately and ready to go."
-    },
-    {
-      "at": "2026-12-01",
-      "what": "Daily run: uploaded the 4 waiting Shorts (Dover Demon Dec 11, Three Flashes Dec 12, Bell Witch Dec 13, Count Out Loud Dec 14), all with the immediate-voice version. Made a new one, “The Kelly Siege”, for Dec 15. Dec 2–15 is now filled."
-    },
-    {
-      "at": "2026-12-03",
-      "what": "Made “Devil's Footprints”. It and “The Dog Knows” failed to upload (the connector's daily YouTube quota was used up), so Dec 16 and 17 are not scheduled yet. No new view numbers for the same reason."
-    }
-  ],
-  "tips": [
-    {
-      "area": "Hook",
-      "tip": "Voice starts in the first fraction of a second, with the title shown over the first line (approved Dec 1).",
-      "why": "62.6% of viewers swiped away on “Don't Open the Door”, but people who stayed watched 84% of it. The opening loses them, not the story.",
-      "status": "Doing it"
-    },
-    {
-      "area": "Monetization",
-      "tip": "Keep each Short clearly different: new creature looks, new scene types, researched legends, different voices.",
-      "why": "YouTube's monetization review looks at the whole channel and rules out “inauthentic” mass-produced, repetitive videos.",
-      "status": "Doing it"
-    },
-    {
-      "area": "First frame",
-      "tip": "Open on the creature's eyes or the rule in big text, not a dark wide shot.",
-      "why": "The first frame is what the Shorts feed shows while people decide to swipe.",
-      "status": "Waiting for your OK"
-    },
-    {
-      "area": "Story mix",
-      "tip": "Keep alternating reported legends with originals, and say “people say” / “reportedly”.",
-      "why": "A top comment asks “Pls tell me this is fiction”. Real-or-not doubt gets people talking.",
-      "status": "Doing it"
-    },
-    {
-      "area": "Titles",
-      "tip": "Compare “Rule:” titles with legend titles once Dec 1–9 are public.",
-      "why": "Don't Open the Door has 1,017 views; Mothman only just went public (7 views). Compare again once Dec 2–9 are out.",
-      "status": "Measuring"
-    },
-    {
-      "area": "Length",
-      "tip": "Keep Shorts at 45–55 seconds.",
-      "why": "84% average viewed means the length isn't hurting people who stay.",
-      "status": "Doing it"
-    },
-    {
-      "area": "Monetization",
-      "tip": "Target 500 subscribers + 3M Shorts views in 90 days first (fan funding), then 1,000 subscribers + 10M Shorts views in 90 days (ads).",
-      "why": "From Feb 1, 2027, new channels need 20M Shorts views in 90 days to join with ads. Getting in before then is easier but unlikely from 580 views. Plan for the 2027 numbers.",
-      "status": "Measuring"
-    },
-    {
-      "area": "Upload time",
-      "tip": "Run the daily task shortly after 3 AM Havana time, when the YouTube quota resets.",
-      "why": "The upload connector's daily YouTube quota was used up at 8:40 PM on Dec 3.",
-      "status": "Waiting for your OK"
-    }
-  ],
-  "pace": [
-    {
-      "step": "Now: 1 a day",
-      "when": "Until uploads work reliably and there are fresh view numbers",
-      "why": "Two Shorts are waiting to upload and views couldn't be re-read tonight."
-    },
-    {
-      "step": "2 a day (12 PM + 6 PM)",
-      "when": "At least 7 days ahead and the recent Shorts average not falling",
-      "why": "More Shorts = more chances in the feed, but only if the calendar stays filled."
-    }
-  ]
+ "next_action": "Next run uploads “The Fourth Scarecrow” for Dec 18. Covered Mirrors (Dec 10) still needs to be set public on Dec 10.",
+ "activity": [
+  {
+   "at": "2026-11-30",
+   "what": "Made the first Short, “Don't Open the Door”, and published it."
+  },
+  {
+   "at": "2026-11-30",
+   "what": "Built 7 Shorts and scheduled them for Dec 1–7, one a day at 6 PM."
+  },
+  {
+   "at": "2026-11-30",
+   "what": "Daily run: built 3 Shorts, scheduled Dec 8 and Dec 9. The third was blocked by YouTube's daily upload limit."
+  },
+  {
+   "at": "2026-12-01",
+   "what": "Wrote and built “The Dover Demon”. Upload blocked by the same daily limit."
+  },
+  {
+   "at": "2026-12-01",
+   "what": "Wrote and built Dec 12–14 (Three Flashes, The Bell Witch, Count Out Loud). Set up this hub. 5 Shorts wait for upload tonight."
+  },
+  {
+   "at": "2026-12-01",
+   "what": "You approved starting the voice immediately. Re-rendering the 5 unreleased Shorts (Dec 10–14) with it before tonight's upload."
+  },
+  {
+   "at": "2026-12-01",
+   "what": "5:15 PM upload attempt: couldn't reach your computer (Claude desktop app offline), so the 5 Dec 10–14 Shorts are still waiting. They're re-rendered with the voice starting immediately and ready to go."
+  },
+  {
+   "at": "2026-12-01",
+   "what": "Daily run: uploaded the 4 waiting Shorts (Dover Demon Dec 11, Three Flashes Dec 12, Bell Witch Dec 13, Count Out Loud Dec 14), all with the immediate-voice version. Made a new one, “The Kelly Siege”, for Dec 15. Dec 2–15 is now filled."
+  },
+  {
+   "at": "2026-12-03",
+   "what": "Made “Devil's Footprints”. It and “The Dog Knows” failed to upload (the connector's daily YouTube quota was used up), so Dec 16 and 17 are not scheduled yet. No new view numbers for the same reason."
+  },
+  {
+   "at": "2026-12-08",
+   "what": "Uploaded “Devil's Footprints” (public Dec 17, 6 PM). Made a new original, “The Fourth Scarecrow” (new farm-field scene); it hit the connector's 1-upload-a-day limit, so it uploads on the next run for Dec 18. Calendar is filled through Dec 17."
+  }
+ ],
+ "tips": [
+  {
+   "area": "Hook",
+   "tip": "Voice starts in the first fraction of a second, with the title shown over the first line (approved Dec 1).",
+   "why": "62.6% of viewers swiped away on “Don't Open the Door”, but people who stayed watched 84% of it. The opening loses them, not the story.",
+   "status": "Doing it"
+  },
+  {
+   "area": "Monetization",
+   "tip": "Keep each Short clearly different: new creature looks, new scene types, researched legends, different voices.",
+   "why": "YouTube's monetization review looks at the whole channel and rules out “inauthentic” mass-produced, repetitive videos.",
+   "status": "Doing it"
+  },
+  {
+   "area": "First frame",
+   "tip": "Open on the creature's eyes or the rule in big text, not a dark wide shot.",
+   "why": "The first frame is what the Shorts feed shows while people decide to swipe.",
+   "status": "Waiting for your OK"
+  },
+  {
+   "area": "Story mix",
+   "tip": "Keep alternating reported legends with originals, and say “people say” / “reportedly”.",
+   "why": "A top comment asks “Pls tell me this is fiction”. Real-or-not doubt gets people talking.",
+   "status": "Doing it"
+  },
+  {
+   "area": "Titles",
+   "tip": "Lean on situation titles (“He Met the Smiling Man at 2AM…”, “The Note Said…”) over question titles.",
+   "why": "Don't Open the Door 1,157 views and Smiling Man 1,041, but the question-title “Why Do Strangers All See the Same Hat Man?” has 5 views after 3 days.",
+   "status": "Measuring"
+  },
+  {
+   "area": "Length",
+   "tip": "Keep Shorts at 45–55 seconds.",
+   "why": "Viewers watch 36–71% on average; the original rule stories (Door 71%, Basement 50%) hold people best.",
+   "status": "Doing it"
+  },
+  {
+   "area": "Monetization",
+   "tip": "Target 500 subscribers + 3M Shorts views in 90 days first (fan funding), then 1,000 subscribers + 10M Shorts views in 90 days (ads).",
+   "why": "From Feb 1, 2027, new channels need 20M Shorts views in 90 days to join with ads. Getting in before then is easier but unlikely from 580 views. Plan for the 2027 numbers.",
+   "status": "Measuring"
+  },
+  {
+   "area": "Upload time",
+   "tip": "Run the daily task shortly after 3 AM Havana time, when the YouTube quota resets.",
+   "why": "The upload connector's daily YouTube quota was used up at 8:40 PM on Dec 3.",
+   "status": "Waiting for your OK"
+  },
+  {
+   "area": "Upload limit",
+   "tip": "The Windsor free plan allows only 1 YouTube upload a day, so the channel can't go faster than 1 a day; the Basic plan lifts it.",
+   "why": "Today's 2nd upload was refused by that limit.",
+   "status": "Waiting for your OK"
+  }
+ ],
+ "pace": [
+  {
+   "step": "Now: 1 a day",
+   "when": "While uploads are limited to 1 a day",
+   "why": "Backlog is 9 days (to Dec 17) and only 1 upload a day goes through."
+  },
+  {
+   "step": "2 a day (12 PM + 6 PM)",
+   "when": "Only if the upload limit is lifted and the backlog stays 7+ days",
+   "why": "Recent Shorts average is mixed (Hat Man stalled at 5 views)."
+  }
+ ]
 }

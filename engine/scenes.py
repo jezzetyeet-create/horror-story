@@ -38,6 +38,44 @@ def _place_creature(img, t, sc, c, cx, by, scale, reveal):
         _eye_glow(img, cx, by - spr.height*scale, scale, 0.85*reveal, eye_c)
     A.paste(img, spr, cx, by, scale, reveal)
 
+
+# ---------------- scarecrows (field) ----------------
+def _scarecrow(img, x, by, s=1.0, alpha=1.0, seed=0):
+    """Simple silhouette scarecrow: pole, crossbar, ragged shirt, sack head, wide hat. by = ground y."""
+    import random as _r
+    rr = _r.Random(seed); lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    a = int(255*alpha); h = 520*s
+    wood = (52, 38, 30, a); cloth = (rr.randint(60, 90), rr.randint(40, 60), rr.randint(40, 70), a); sack = (120, 100, 70, a)
+    d.rectangle([x-9*s, by-h, x+9*s, by], fill=wood)
+    cy = by - 0.72*h; arm = 0.42*h
+    d.rectangle([x-arm, cy-8*s, x+arm, cy+8*s], fill=wood)
+    pts = [(x-arm*0.95, cy-12*s), (x+arm*0.95, cy-12*s), (x+arm*0.55, cy+60*s), (x+40*s, cy+190*s)]
+    for k in range(6):
+        pts.append((x+40*s - k*16*s, cy + (175 + (k % 2)*30)*s))
+    pts += [(x-40*s, cy+190*s), (x-arm*0.55, cy+60*s)]
+    d.polygon(pts, fill=cloth)
+    hr = 52*s; hy = cy - 70*s
+    d.ellipse([x-hr, hy-hr, x+hr, hy+hr], fill=sack)
+    d.line([(x-26*s, hy+18*s), (x+26*s, hy+18*s)], fill=(30, 20, 16, a), width=max(2, int(5*s)))
+    for ex in (-20, 20):
+        d.line([(x+(ex-9)*s, hy-14*s), (x+(ex+9)*s, hy-4*s)], fill=(30, 20, 16, a), width=max(2, int(5*s)))
+        d.line([(x+(ex-9)*s, hy-4*s), (x+(ex+9)*s, hy-14*s)], fill=(30, 20, 16, a), width=max(2, int(5*s)))
+    d.ellipse([x-95*s, hy-hr-12*s, x+95*s, hy-hr+14*s], fill=(34, 26, 22, a))
+    d.polygon([(x-48*s, hy-hr), (x+48*s, hy-hr), (x+20*s, hy-hr-80*s), (x-26*s, hy-hr-74*s)], fill=(34, 26, 22, a))
+    img.alpha_composite(lay)
+
+def _field(img):
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 1250, W, H], fill=(26, 28, 22))
+    for k in range(-8, 9):
+        d.line([(W/2 + k*30, 1250), (W/2 + k*260, H)], fill=(18, 20, 16), width=6)
+
+def _fence(img, y):
+    d = ImageDraw.Draw(img)
+    for x in range(-20, W+60, 150):
+        d.rectangle([x, y-170, x+22, y], fill=(48, 40, 34))
+    d.rectangle([0, y-140, W, y-124], fill=(48, 40, 34)); d.rectangle([0, y-70, W, y-54], fill=(48, 40, 34))
+
 # ---------------- exterior ----------------
 def exterior(t, sc):
     o = sc["opts"]; place = o.get("place", "house"); red = o.get("red_sky", False)
@@ -45,12 +83,18 @@ def exterior(t, sc):
     img.alpha_composite(A.trees(A.TREE_FAR, 1250, 12, 350, 600, 3 + sc["i"]))
     if place == "street":
         img.alpha_composite(_street(sc["i"]))
+    if place == "field":
+        _field(img)
     if place == "house":
         flick = 0.6 if ("flicker" in sc["fx"] and int(t*7) % 9 == 0) else 1.0
         img.alpha_composite(A.glow([(380, 1060, 700, 1220)], 50, A.GLOW, 0.35*flick))
         A.paste(img, A.house(1.0 if flick > 0.8 else 0.5), W/2, 1300)
     A.add_fog(img, t, 1080, 30, 2, 80)
-    if place != "street": img.alpha_composite(A.trees(A.TREE_NEAR, 1450, 6, 650, 900, 4 + sc["i"], (230, 850)))
+    if place == "field": A.add_fog(img, t, 1300, 30, 2, 60)
+    for k, sq in enumerate(o.get("scarecrows", [])):
+        r = _reveal(t, sc, sq["reveal_at"]) if "reveal_at" in sq else 1.0
+        if r > 0: _scarecrow(img, sq.get("x", 540), sq.get("y", 1400), sq.get("scale", 0.5), r, k)
+    if place not in ("street", "field"): img.alpha_composite(A.trees(A.TREE_NEAR, 1450, 6, 650, 900, 4 + sc["i"], (230, 850)))
     if place == "road":
         d = ImageDraw.Draw(img)
         d.polygon([(380, 1250), (700, 1250), (1300, H), (-220, H)], fill=(30, 28, 36))
@@ -78,6 +122,7 @@ def exterior(t, sc):
     A.add_fog(img, t, 1250, 60)
     if place == "street":
         img.alpha_composite(_street_front()); return img, (1.0 + 0.12*t/sc["dur"], (W/2, 1150))
+    if place == "field": return img, (1.0 + 0.12*t/sc["dur"], (W/2, 1150))
     img.alpha_composite(A.trees(A.TREE_FRONT, 1750, 3, 1000, 1300, 5 + sc["i"], (80, 1000)))
     return img, (1.0 + 0.12*t/sc["dur"], (W/2, 1150))
 
@@ -210,6 +255,10 @@ def window(t, sc):
     img = A.night_sky(sc["i"]+3, True, o.get("red_sky", False)).copy()
     img.alpha_composite(A.trees(A.TREE_FAR, 1250, 12, 350, 600, 7))
     d = ImageDraw.Draw(img); d.rectangle([0, 1380, W, H], fill=(40, 30, 34))
+    for k, sq in enumerate(o.get("scarecrows", [])):
+        r = _reveal(t, sc, sq["reveal_at"]) if "reveal_at" in sq else 1.0
+        if r > 0: _scarecrow(img, sq.get("x", 540), sq.get("y", 1400), sq.get("scale", 0.5), r, k)
+    if o.get("fence_y"): _fence(img, o["fence_y"])
     c = o.get("creature", {"kind": "tall"})
     _place_creature(img, t, sc, c, c.get("x", 610), c.get("y", 1520), c.get("scale", 1.0), _reveal(t, sc, c.get("reveal_at", 0.4)))
     A.add_fog(img, t, 1150, 35)
