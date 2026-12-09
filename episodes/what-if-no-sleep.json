@@ -1,0 +1,190 @@
+{
+ "title": "11 DAYS AWAKE",
+ "slug": "what-if-no-sleep",
+ "story_type": "scenario",
+ "voice": "am_onyx",
+ "speed": 0.85,
+ "hero": {
+  "age": "teen",
+  "skin": 2,
+  "hair": 1,
+  "shirt": 2
+ },
+ "scenes": [
+  {
+   "kind": "timeline",
+   "text": "What would happen if you never slept for eleven days? In 1964, a teenager actually tried.",
+   "opts": {
+    "label": "DAY 0",
+    "step": 0.0,
+    "ticks": [
+     "HR 24",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7",
+     "DAY 11"
+    ],
+    "stat": "264",
+    "stat_note": "hours awake. The record."
+   },
+   "sfx": [
+    "heartbeat@0.2"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "text": "After one day awake, your thinking is as impaired as being legally drunk.",
+   "opts": {
+    "label": "24 HOURS",
+    "step": 0.0,
+    "ticks": [
+     "HR 24",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7",
+     "DAY 11"
+    ],
+    "stat": "0.10%",
+    "stat_note": "blood alcohol equivalent"
+   },
+   "sfx": [
+    "sting@0.6"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "text": "By day two, your brain starts shutting off in tiny pieces. Microsleeps. Seconds you never notice.",
+   "opts": {
+    "label": "DAY 2",
+    "step": 0.25,
+    "ticks": [
+     "HR 24",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7",
+     "DAY 11"
+    ],
+    "stat": "3 sec",
+    "stat_note": "of blackout, eyes open"
+   },
+   "fx": [
+    "flicker"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "text": "Day four. Hallucinations. He saw a street sign become a person. He believed he was a famous player.",
+   "opts": {
+    "label": "DAY 4",
+    "step": 0.5,
+    "ticks": [
+     "HR 24",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7",
+     "DAY 11"
+    ],
+    "stat": "4",
+    "stat_note": "days in: seeing things"
+   },
+   "fx": [
+    "flicker"
+   ],
+   "sfx": [
+    "whisper@0.4"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "text": "By day seven, paranoia, shaking hands, and he could not finish a simple sentence.",
+   "opts": {
+    "label": "DAY 7",
+    "step": 0.75,
+    "ticks": [
+     "HR 24",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7",
+     "DAY 11"
+    ],
+    "stat": "7",
+    "stat_note": "days in: paranoia"
+   },
+   "fx": [
+    "shake",
+    "red"
+   ],
+   "sfx": [
+    "heartbeat@0.1"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "text": "On day eleven he stopped. He slept almost fourteen hours, and recovered. Rats kept awake the same way died within weeks.",
+   "opts": {
+    "label": "DAY 11",
+    "step": 1.0,
+    "ticks": [
+     "HR 24",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7",
+     "DAY 11"
+    ],
+    "stat": "14 hrs",
+    "stat_note": "of sleep to recover"
+   },
+   "fx": [
+    "dark"
+   ]
+  },
+  {
+   "kind": "face",
+   "text": "But here is the part that should scare you. You've already done it today. Every blink you missed.",
+   "echo": true,
+   "opts": {
+    "creature": {
+     "kind": "faceless",
+     "outfit": 1,
+     "eye_color": "white"
+    }
+   },
+   "fx": [
+    "red"
+   ],
+   "sfx": [
+    "whisper@0.5"
+   ]
+  },
+  {
+   "kind": "jumpscare",
+   "opts": {
+    "creature": {
+     "kind": "faceless",
+     "outfit": 1,
+     "eye_color": "white"
+    }
+   }
+  },
+  {
+   "kind": "end",
+   "text": "",
+   "opts": {
+    "cta": "Follow for a new story every night"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "What If You Never Slept for 11 Days? #shorts",
+  "caption": "What happens to your brain after 11 days awake? \ud83d\ude33 #whatif #facts #creepy #sleep #animation #shorts",
+  "description": "What would happen if you never slept for 11 days? A real 1964 experiment, hour by hour, with a creepy twist. Animated scenario + real facts.",
+  "hashtags": [
+   "whatif",
+   "facts",
+   "creepyfacts",
+   "sleep",
+   "animation",
+   "shorts"
+  ]
+ }
+}

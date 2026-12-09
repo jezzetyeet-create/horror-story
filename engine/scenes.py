@@ -652,5 +652,30 @@ def tracks(t, sc):
     z0, z1 = o.get("zoom", (1.0, 1.08))
     return img, (z0 + (z1-z0)*t/sc["dur"], tuple(o.get("focus", (W/2, 1100))))
 
+# ---------------- timeline (what-if / fun-fact scenes) ----------------
+def timeline(t, sc):
+    """opts: label ("HOUR 6"), stat ("63%"), stat_note ("of people hallucinate"), step (0-1 progress on bar),
+    ticks ["HR 1","HR 6","DAY 2"], color [r,g,b], pulse (bool)."""
+    o = sc["opts"]; col = tuple(o.get("color", (230, 40, 50)))
+    img = Image.new("RGBA", (W, H), (5, 4, 9, 255))
+    img.alpha_composite(A.glow([(140, 520, 940, 1100)], 140, col, 0.22 + (0.1*math.sin(t*5) if o.get("pulse", True) else 0)))
+    d = ImageDraw.Draw(img); f = _speech_frac(t, sc)
+    d.text((W/2, 330), o.get("label", "HOUR 1"), font=A.font(A.FONT_TITLE, 190), anchor="mm", fill=col+(255,), stroke_width=10, stroke_fill=(0, 0, 0))
+    ticks = o.get("ticks", []); step = o.get("step", 0.5); x0, x1, y = 140, 940, 560
+    d.rounded_rectangle([x0, y-10, x1, y+10], radius=10, fill=(40, 36, 50))
+    d.rounded_rectangle([x0, y-10, x0 + (x1-x0)*step*A.ease(min(1, f*3)), y+10], radius=10, fill=col)
+    for i, tk in enumerate(ticks):
+        x = x0 + (x1-x0)*i/max(1, len(ticks)-1); on = i/max(1, len(ticks)-1) <= step + 0.001
+        d.ellipse([x-16, y-16, x+16, y+16], fill=col if on else (60, 54, 74))
+        d.text((x, y+56), tk, font=A.font(A.FONT_CAP, 38), anchor="mm", fill=(220, 220, 230) if on else (110, 104, 130))
+    if o.get("stat"):
+        k = A.ease(min(1, f*4)); sz = int(250 + 40*(1-k))
+        d.text((W/2, 900), o["stat"], font=A.font(A.FONT_TITLE, sz), anchor="mm", fill=(255, 255, 255, 255), stroke_width=12, stroke_fill=(0, 0, 0))
+        fnt = A.font(A.FONT_CAP, 60)
+        for j, ln in enumerate(_wrap(o.get("stat_note", ""), fnt, 800)):
+            d.text((W/2, 1090 + 76*j), ln, font=fnt, anchor="mm", fill=(255, 210, 120))
+    img.alpha_composite(A.vignette(200))
+    return img, (1.0 + 0.06*t/sc["dur"], (W/2, 800))
+
 SCENES = dict(exterior=exterior, room=room, door=door, window=window, phone=phone, face=face, jumpscare=jumpscare, end=end,
-              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks)
+              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline)

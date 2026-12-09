@@ -21,6 +21,14 @@ Also any log entry with `"posted": false` was built but not uploaded: rebuild it
 into the earliest empty slot, then update its log entry. Waiting uploads do NOT count toward batch_size: upload all of
 them (as many as YouTube allows today) and still make batch_size new ones.
 
+## 1a. Rotation (owner approved Dec 9: mix formats because horror-only views are low)
+Rotate the next new video through three types by looking at the last entries of `episodes/log.json`:
+`original` horror -> `reported` horror -> `scenario` ("What if you..." / "Could you survive...": a hypothetical told
+step by step with REAL, checkable facts, then a creepy twist). Never repeat the same type twice in a row.
+Scenario videos: use `timeline` scenes (opts: label, step, ticks, stat, stat_note, color), then `face` + `jumpscare` + `end`;
+web-search the facts first, don't name private individuals, title style "What If You ...? #shorts" (`story_type: "scenario"`).
+Reference: `episodes/what-if-no-sleep.json`. Compare scenario views vs horror in step 6 and tell the owner.
+
 ## 1. Write a NEW story
 Rules (from the channel owner, do not break them):
 - **Horror only.** Alternate `story_type` between `original` (made-up) and `reported` (a creepy account that people have
