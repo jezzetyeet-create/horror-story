@@ -152,10 +152,11 @@
   "creature": "demon (new kind: melon head, thin pale limbs, orange slit eyes)",
   "setting": "country road with stone wall, wooded hill, window",
   "twist": "Never seen again; skeptics said a baby moose, but a moose doesn't stand up and stare back",
-  "scheduled_for": "2026-12-11 18:00",
+  "scheduled_for": "2026-12-19 18:00",
   "posted": "YouTube Short, scheduled public 2026-12-11 18:00: https://youtube.com/shorts/PneEqXvdAMs",
   "video_id": "PneEqXvdAMs",
-  "url": "https://www.youtube.com/watch?v=PneEqXvdAMs"
+  "url": "https://www.youtube.com/watch?v=PneEqXvdAMs",
+  "upload_note": "2026-12-09: moved from Dec 11 to Dec 19 to make room for the sleep scenario video"
  },
  {
   "date": "2026-12-01",
@@ -265,8 +266,10 @@
   "creature": "faceless, white eyes",
   "setting": "new timeline scenes (stat cards)",
   "twist": "Microsleeps: you already lose seconds every day without noticing",
-  "posted": false,
-  "planned_for": "2026-12-19 18:00",
-  "youtube": "not uploaded: Windsor 1 upload/day cap; upload after Fourth Scarecrow"
+  "posted": "scheduled",
+  "youtube": "YouTube Short, scheduled public 2026-12-11 18:00: https://youtube.com/shorts/Sv_nTSwEL1I",
+  "video_id": "Sv_nTSwEL1I",
+  "scheduled_for": "2026-12-11 18:00",
+  "url": "https://www.youtube.com/watch?v=Sv_nTSwEL1I"
  }
 ]
