@@ -1,49 +1,63 @@
 {
- "checked_at": "2026-12-08T19:40:00Z",
+ "checked_at": "2026-12-10T01:55:00Z",
  "videos": {
   "JQN0ZAWckow": {
-   "views": 1157,
+   "views": 1161,
    "likes": 18,
    "comments": 3,
    "stayed_pct": 37.4,
    "subs": 4,
    "watch_hours": 2.2,
-   "avg_pct_viewed": 70.8
+   "avg_pct_viewed": 70.4
   },
   "Ht5oVaQDVF0": {
-   "views": 399,
+   "views": 400,
    "likes": 9,
    "comments": 1,
-   "avg_pct_viewed": 41.3,
+   "avg_pct_viewed": 41.1,
    "subs": 4
   },
   "OwwrKcGYNbg": {
-   "views": 391,
+   "views": 392,
    "likes": 4,
    "comments": 0,
-   "avg_pct_viewed": 35.9,
+   "avg_pct_viewed": 36.4,
    "subs": 1
   },
   "GDwZ6Ax-Efs": {
-   "views": 1041,
+   "views": 1043,
    "likes": 17,
    "comments": 0,
    "avg_pct_viewed": 39.9,
    "subs": 5
   },
   "XEzZZ5OgIJU": {
-   "views": 673,
-   "likes": 16,
+   "views": 676,
+   "likes": 15,
    "comments": 1,
    "avg_pct_viewed": 50.4,
    "subs": 1
   },
   "0OKJ387l7Z0": {
-   "views": 5,
+   "views": 12,
    "likes": 0,
    "comments": 0,
-   "avg_pct_viewed": 14.9,
+   "avg_pct_viewed": 48.9,
    "subs": 0
+  },
+  "dECTh57039M": {
+   "views": 9,
+   "likes": 0,
+   "comments": 0,
+   "avg_pct_viewed": 84.8,
+   "subs": 0
+  },
+  "SF5I18MRllo": {
+   "views": 223,
+   "likes": 5,
+   "comments": 0,
+   "avg_pct_viewed": 48.2,
+   "subs": 3
   }
  },
  "comments": [
@@ -70,13 +84,24 @@
    "author": "anon",
    "text": "I freaking stuff like this!",
    "seen": "2026-12-02"
+  },
+  {
+   "video_id": "JQN0ZAWckow",
+   "author": "@AndreaCuriel-j3s",
+   "text": "Pls tell me this is fiction😭",
+   "seen": "2026-12-09"
+  },
+  {
+   "video_id": "XEzZZ5OgIJU",
+   "author": "@emueller2008",
+   "text": "Cute",
+   "seen": "2026-12-09"
   }
  ],
  "channel": {
-  "total_subs": 15,
-  "views_48h": 1024,
-  "checked_at": "2026-12-08T19:40:00Z",
-  "note": "Windsor numbers (avg % viewed; 'stayed to watch' and total subs not available in cloud runs)"
+  "total_subs": 28,
+  "checked_at": "2026-12-10T01:55:00Z",
+  "note": "Windsor numbers (avg % viewed; 'stayed to watch' not available in cloud runs; analytics lag a few days)"
  },
  "history": [
   {
@@ -163,6 +188,70 @@
    "likes": 0,
    "comments": 0,
    "avg_pct_viewed": 14.9
+  },
+  {
+   "at": "2026-12-10T01:55:00Z",
+   "video_id": "JQN0ZAWckow",
+   "views": 1161,
+   "likes": 18,
+   "comments": 3,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-10T01:55:00Z",
+   "video_id": "Ht5oVaQDVF0",
+   "views": 400,
+   "likes": 9,
+   "comments": 1,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-10T01:55:00Z",
+   "video_id": "OwwrKcGYNbg",
+   "views": 392,
+   "likes": 4,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-10T01:55:00Z",
+   "video_id": "GDwZ6Ax-Efs",
+   "views": 1043,
+   "likes": 17,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-10T01:55:00Z",
+   "video_id": "XEzZZ5OgIJU",
+   "views": 676,
+   "likes": 15,
+   "comments": 1,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-10T01:55:00Z",
+   "video_id": "0OKJ387l7Z0",
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-10T01:55:00Z",
+   "video_id": "dECTh57039M",
+   "views": 9,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-10T01:55:00Z",
+   "video_id": "SF5I18MRllo",
+   "views": 223,
+   "likes": 5,
+   "comments": 0,
+   "stayed_pct": null
   }
  ]
 }

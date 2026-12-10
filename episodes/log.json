@@ -137,11 +137,11 @@
   "setting": "hallway mirror, grandma's bedroom (new 'mirror' scene)",
   "twist": "Grandma's uncovered mirror shows the girl alone in bed, yet the arms holding her squeeze tighter",
   "scheduled_for": "2026-12-10 18:00",
-  "posted": "private-needs-publish: https://youtube.com/shorts/k92GShdJFYE",
-  "not_posted_reason": "2026-11-30: YouTube 'Daily upload limit reached' after 2 uploads (channel needs phone verification). Upload next run into the earliest empty slot (Dec 10).",
+  "posted": "YouTube Short, scheduled public 2026-12-10 18:00: https://youtube.com/shorts/k92GShdJFYE",
   "planned_for": "2026-12-10",
   "video_id": "k92GShdJFYE",
-  "url": "https://www.youtube.com/watch?v=k92GShdJFYE"
+  "url": "https://www.youtube.com/watch?v=k92GShdJFYE",
+  "upload_note": "2026-12-09: set publish_at 2026-12-10T18:00:00-04:00 (was private-needs-publish)"
  },
  {
   "date": "2026-12-01",
@@ -255,7 +255,7 @@
   "twist": "Grandpa never had scarecrows: they're what you count, and they only move when nobody watches; Eli looked at his phone",
   "posted": false,
   "planned_for": "2026-12-18 18:00",
-  "youtube": "not uploaded: Windsor limit 1 upload/day (resets midnight Pacific); 2026-12-08 evening retry also refused"
+  "youtube": "not uploaded: Windsor limit 1 upload/day (resets midnight Pacific); 2026-12-09 evening attempt refused. Upload first next run for Dec 18 18:00"
  },
  {
   "date": "2026-12-09",
@@ -271,5 +271,18 @@
   "video_id": "Sv_nTSwEL1I",
   "scheduled_for": "2026-12-11 18:00",
   "url": "https://www.youtube.com/watch?v=Sv_nTSwEL1I"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "dont-knock-back",
+  "title": "DON'T KNOCK BACK",
+  "story_type": "original",
+  "premise": "Ice-fishing rule: if something knocks under the ice, never knock back. Walt does, and sees his own face under the ice",
+  "creature": "tall, white eyes (wears Walt's face)",
+  "setting": "frozen lake at night (new 'ice' scene), kitchen",
+  "twist": "They swap: Walt is now under the ice and the thing drove home as him; he waits for you to knock back",
+  "posted": false,
+  "planned_for": "2026-12-20 18:00",
+  "youtube": "not uploaded: Windsor limit 1 upload/day already used"
  }
 ]

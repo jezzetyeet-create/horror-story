@@ -1,5 +1,5 @@
 {
- "next_action": "Next run uploads “The Fourth Scarecrow” for Dec 18. Covered Mirrors (Dec 10) still needs to be set public on Dec 10.",
+ "next_action": "Next run uploads “The Fourth Scarecrow” for Dec 18. “Don't Knock Back” waits for Dec 20. Calendar is filled Dec 10–17 and Dec 19.",
  "activity": [
   {
    "at": "2026-11-30",
@@ -40,6 +40,10 @@
   {
    "at": "2026-12-08",
    "what": "Uploaded “Devil's Footprints” (public Dec 17, 6 PM). Made a new original, “The Fourth Scarecrow” (new farm-field scene); it hit the connector's 1-upload-a-day limit, so it uploads on the next run for Dec 18. Calendar is filled through Dec 17."
+  },
+  {
+   "at": "2026-12-09",
+   "what": "Made “Don't Knock Back” (new frozen-lake scene). It and “The Fourth Scarecrow” are waiting: the connector's 1 upload a day was already used. Scheduled “Covered Mirrors” for Dec 10, 6 PM."
   }
  ],
  "tips": [
@@ -70,13 +74,13 @@
   {
    "area": "Titles",
    "tip": "Lean on situation titles (“He Met the Smiling Man at 2AM…”, “The Note Said…”) over question titles.",
-   "why": "Don't Open the Door 1,157 views and Smiling Man 1,041, but the question-title “Why Do Strangers All See the Same Hat Man?” has 5 views after 3 days.",
+   "why": "Don't Open the Door 1,161 views and Smiling Man 1,043, but the question title about the Hat Man has 12.",
    "status": "Measuring"
   },
   {
    "area": "Length",
    "tip": "Keep Shorts at 45–55 seconds.",
-   "why": "Viewers watch 36–71% on average; the original rule stories (Door 71%, Basement 50%) hold people best.",
+   "why": "Viewers watch 36–85% on average; Don't Open the Door (70%) holds well with the most views.",
    "status": "Doing it"
   },
   {

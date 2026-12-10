@@ -176,7 +176,7 @@ def mix_audio(TL, outdir):
                 for k in (1, 2, 3): i = int(0.22*k*SR); o[i:i+len(v)] += v*(0.35**k)
                 v = o
             add(v, base + sc["lead"])
-        for kt in knock_times(sc) if sc["kind"] == "door" else []: add(knock(), base + kt, 0.9)
+        for kt in knock_times(sc) if sc["kind"] in ("door", "ice") else []: add(knock(), base + kt, 0.9)
         if sc["kind"] == "jumpscare": add(hit(), base + 0.05, 1.0)
         for s in sc["sfx"]:
             name, _, when = s.partition("@")

@@ -213,6 +213,7 @@ def room(t, sc):
 def knock_times(sc):
     n = sc["opts"].get("knocks", 0)
     b = sc["lead"] + sc["speech"] + 0.15
+    if "knock_at" in sc["opts"]: b = sc["lead"] + sc["opts"]["knock_at"]*sc["speech"]
     return [b + k*0.6 for k in range(n)]
 
 def door(t, sc):
@@ -677,5 +678,101 @@ def timeline(t, sc):
     img.alpha_composite(A.vignette(200))
     return img, (1.0 + 0.06*t/sc["dur"], (W/2, 800))
 
+# ---------------- frozen lake (ice) ----------------
+def _knock_words(img, t, sc, x, y):
+    d = ImageDraw.Draw(img)
+    for j, kt in enumerate(knock_times(sc)):
+        if 0 <= t-kt < 0.5:
+            d.text((x + (j % 2)*130 - 60, y + j*75), "KNOCK", font=A.font(A.FONT_TITLE, 120), anchor="mm",
+                   fill=(235, 245, 255), stroke_width=9, stroke_fill=(0, 0, 0))
+
+def _cracks(d, cx, cy, seed, n=9, reach=420):
+    r = np.random.default_rng(seed)
+    for k in range(n):
+        a = k*6.283/n + r.random()*0.5; x, y = cx, cy
+        for _ in range(4):
+            nx = x + math.cos(a + r.random()*0.8 - 0.4)*reach/4; ny = y + math.sin(a + r.random()*0.8 - 0.4)*reach/4
+            d.line([(x, y), (nx, ny)], fill=(190, 214, 235), width=4); x, y = nx, ny
+
+def ice(t, sc):
+    """Frozen lake. opts view: surface (hero on the ice by a fishing hole) | down (looking into the ice at a face
+    that rises, reveal_at) | under (from below the ice, someone above waves and walks off, leave_at).
+    knocks (int), knock_at (0-1), hero {x, y, scale, scared_at, view} or null."""
+    o = sc["opts"]; view = o.get("view", "surface"); f = max(0.0, min(1.0, _speech_frac(t, sc)))
+    bump = 0.0
+    for kt in knock_times(sc):
+        if 0 <= t-kt < 0.18: bump = 14*math.sin((t-kt)*120)*(1-(t-kt)/0.18)
+    if view == "surface":
+        img = A.night_sky(sc["i"] + 5, True).copy()
+        img.alpha_composite(A.trees(A.TREE_FAR, 1010, 16, 180, 360, 21))
+        d = ImageDraw.Draw(img)
+        d.rectangle([0, 1000, W, H], fill=(112, 140, 178))
+        for k in range(14):
+            y = 1040 + k*k*5; d.line([((k*317) % 700, y), ((k*317) % 700 + 260 + k*12, y)], fill=(150, 178, 210), width=5)
+        img.alpha_composite(A.glow([(660, 1170, 900, 1330)], 70, A.GLOW, 0.55))
+        d = ImageDraw.Draw(img)
+        d.ellipse([250, 1300, 560, 1400], fill=(190, 214, 236)); d.ellipse([280, 1315, 530, 1385], fill=(8, 12, 30))
+        d.line([(600, 1130), (405, 1345)], fill=(60, 40, 30), width=9)
+        d.rounded_rectangle([745, 1190, 815, 1290], radius=14, fill=(250, 200, 110), outline=(40, 30, 30), width=9)
+        d.arc([750, 1145, 810, 1215], 180, 360, fill=(40, 30, 30), width=9)
+        for kt in knock_times(sc):
+            k = (t-kt)/0.6
+            if 0 <= k < 1: d.ellipse([405-420*k, 1350-120*k, 405+420*k, 1350+120*k], outline=(225, 240, 255), width=6)
+        hero = o.get("hero", {})
+        if hero is not None:
+            eyes = "scared" if f > hero.get("scared_at", 9) else "open"
+            if eyes == "open" and A.blink(t, 2.8): eyes = "closed"
+            A.paste(img, _hero(sc, eyes=eyes, view=hero.get("view", "front")), hero.get("x", 660) + bump, hero.get("y", 1330), hero.get("scale", 0.95))
+        _knock_words(img, t, sc, 330, 720)
+        _falling(img, t, 90)
+        focus, z = (W/2, 1100), (1.0, 1.09)
+    elif view == "down":
+        img = A.gradient((26, 52, 86), (8, 16, 36)).convert("RGBA")
+        r = _reveal(t, sc, o.get("reveal_at", 0.25))
+        if r > 0:
+            rise = (1-r)*160
+            spr = _hero(sc, eyes="scared", view="front")
+            spr = Image.blend(spr, Image.new("RGBA", spr.size, (120, 165, 210, 255)), 0.45) if spr.mode == "RGBA" else spr
+            spr.putalpha(_hero(sc, eyes="scared").getchannel("A"))
+            sc_ = 1000.0/spr.height*1.9
+            A.paste(img, spr, W/2, 330 + rise + spr.height*sc_, sc_*(0.85 + 0.15*r), 0.92*r)
+            d = ImageDraw.Draw(img)
+            hit = f > o.get("pound_at", 0.4) and math.sin(t*11) > 0
+            for hx, side in ((190, 0), (890, 1)):
+                up = 26 if (hit == bool(side)) else 0
+                col = (150, 188, 222, int(235*r))
+                lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+                ld.ellipse([hx-80, 1010-up, hx+80, 1180-up], fill=col)
+                for k in range(4):
+                    fx = hx - 72 + k*38
+                    ld.rounded_rectangle([fx, 900-up+(18 if k in (0, 3) else 0), fx+32, 1070-up], radius=16, fill=col)
+                img.alpha_composite(lay)
+        img.alpha_composite(Image.new("RGBA", (W, H), (170, 210, 240, 40)))
+        d = ImageDraw.Draw(img)
+        _cracks(d, 190, 1100, 3, 7, 330); _cracks(d, 890, 1090, 8, 7, 330)
+        _knock_words(img, t, sc, W/2, 220)
+        focus, z = (W/2, 800), (1.0, 1.12)
+    else:
+        img = A.gradient((40, 74, 108), (2, 4, 14)).convert("RGBA")
+        img.alpha_composite(A.glow([(200, 200, 880, 760)], 110, (170, 215, 245), 0.7))
+        leave = A.ease((f - o.get("leave_at", 0.65))/0.35)
+        x = W/2 + leave*720
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); col = (8, 14, 28, 255)
+        d.ellipse([x-85, 270, x+85, 440], fill=col)
+        d.rounded_rectangle([x-150, 430, x+150, 810], radius=70, fill=col)
+        wave = 40*math.sin(t*6) if f > o.get("wave_at", 0.4) else 0
+        d.line([(x+110, 500), (x+250, 420), (x+270+wave, 270)], fill=col, width=58)
+        d.line([(x-120, 500), (x-190, 700)], fill=col, width=58)
+        for lx in (-70, 70): d.line([(x+lx, 780), (x+lx*1.4, 960)], fill=col, width=80)
+        img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(4)))
+        d = ImageDraw.Draw(img)
+        _cracks(d, 170, 330, 11, 6, 360); _cracks(d, 930, 900, 5, 6, 360)
+        r = np.random.default_rng(9)
+        for bx, by, sz in zip(r.random(50)*W, r.random(50)*H, r.integers(5, 20, 50)):
+            yy = (by - t*(50 + 6*sz)) % H
+            d.ellipse([bx, yy, bx+sz, yy+sz], outline=(170, 205, 235), width=3)
+        focus, z = (W/2, 700), (1.0, 1.1)
+    return img, (z[0] + (z[1]-z[0])*t/sc["dur"], focus)
+
 SCENES = dict(exterior=exterior, room=room, door=door, window=window, phone=phone, face=face, jumpscare=jumpscare, end=end,
-              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline)
+              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline, ice=ice)

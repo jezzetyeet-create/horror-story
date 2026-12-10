@@ -1,0 +1,171 @@
+{
+ "title": "DON'T KNOCK BACK",
+ "slug": "dont-knock-back",
+ "story_type": "original",
+ "voice": "am_adam",
+ "speed": 0.86,
+ "hero": {
+  "age": "adult",
+  "skin": 1,
+  "hair": 0,
+  "shirt": 1
+ },
+ "scenes": [
+  {
+   "kind": "ice",
+   "text": "If something knocks under the ice on Miller's Lake... never knock back.",
+   "opts": {
+    "view": "surface",
+    "knocks": 3,
+    "knock_at": 0.55
+   },
+   "sfx": []
+  },
+  {
+   "kind": "ice",
+   "text": "Walt had fished there for thirty winters. At midnight, three knocks came from right under his boots.",
+   "opts": {
+    "view": "surface",
+    "knocks": 3,
+    "knock_at": 0.75,
+    "hero": {
+     "scared_at": 0.8
+    }
+   },
+   "fx": [
+    "heartbeat"
+   ],
+   "sfx": [
+    "heartbeat@0.5"
+   ]
+  },
+  {
+   "kind": "ice",
+   "text": "He laughed. He knelt down. And he knocked three times back.",
+   "opts": {
+    "view": "surface",
+    "knocks": 3,
+    "knock_at": 0.7,
+    "hero": {
+     "x": 600,
+     "y": 1360,
+     "scale": 0.8
+    }
+   }
+  },
+  {
+   "kind": "ice",
+   "text": "A face rose under the ice. Pale, screaming, pounding with both fists. It was his own face.",
+   "opts": {
+    "view": "down",
+    "reveal_at": 0.05,
+    "pound_at": 0.35
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    "sting@0.05",
+    "creak@0.6"
+   ]
+  },
+  {
+   "kind": "ice",
+   "text": "Then Walt felt very cold, and very wet. He was looking up. Above him, something wearing his coat waved, and walked to his truck.",
+   "opts": {
+    "view": "under",
+    "wave_at": 0.55,
+    "leave_at": 0.82
+   },
+   "sfx": [
+    "whisper@0.1",
+    "footsteps@0.8"
+   ]
+  },
+  {
+   "kind": "room",
+   "text": "His wife says he's been quiet since that night. His hands never warm up. But he seems so happy to be home.",
+   "opts": {
+    "room": "kitchen",
+    "hero": {
+     "x": 420,
+     "y": 1370,
+     "scale": 1.15
+    },
+    "people": [
+     {
+      "age": "adult",
+      "skin": 1,
+      "hair": 3,
+      "shirt": 4,
+      "x": 780,
+      "y": 1370,
+      "scale": 1.15
+     }
+    ],
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     540,
+     1000
+    ],
+    "props": [
+     "window"
+    ]
+   },
+   "sfx": [
+    "creak@0.5"
+   ]
+  },
+  {
+   "kind": "face",
+   "text": "Walt is still under that lake. He stopped screaming. Now he just knocks... and waits for you to knock back.",
+   "opts": {
+    "creature": {
+     "kind": "tall",
+     "outfit": 3,
+     "eye_color": "white"
+    }
+   },
+   "echo": true,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": [
+    "heartbeat@0.3",
+    "whisper@0.75"
+   ]
+  },
+  {
+   "kind": "jumpscare",
+   "opts": {
+    "creature": {
+     "kind": "tall",
+     "outfit": 3,
+     "eye_color": "white"
+    }
+   }
+  },
+  {
+   "kind": "end",
+   "text": "",
+   "opts": {}
+  }
+ ],
+ "post": {
+  "youtube_title": "Something Knocked Under the Ice. He Knocked Back. #shorts",
+  "caption": "If something knocks under the ice... never knock back. \ud83e\uddca\ud83d\udc41\ufe0f #horror #scarystories #creepy #icefishing #animation #horrorshorts",
+  "description": "An original animated horror short: a man ice fishing alone hears three knocks from under his boots. A new scary story every night.",
+  "hashtags": [
+   "horror",
+   "scarystories",
+   "creepy",
+   "icefishing",
+   "animation",
+   "horrorshorts",
+   "shorts"
+  ]
+ }
+}

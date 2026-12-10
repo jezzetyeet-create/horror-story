@@ -8,8 +8,8 @@ do NOT use the owner's computer or the built-in browser in scheduled runs.
 1. Put the video at a public URL on the `media` branch (see "Step 1" below).
 2. `execute_action` `upload_video` with: `video_url`, `title` (= post.youtube_title), `description` (post.description +
    blank line + hashtags as #tags), `tags`, `category_id` "24", `made_for_kids` **false** (always),
-   `privacy_status` "private", and `publish_at` = the chosen slot as ISO 8601 with offset `-05:00`
-   (e.g. `2026-12-11T18:00:00-05:00`). YouTube keeps it private and publishes it at that time.
+   `privacy_status` "private", and `publish_at` = the chosen slot as ISO 8601 with offset `-04:00`
+   (Cuba skipped the Nov 2026 clock change and stays UTC-4 until Nov 7, 2027; e.g. `2026-12-18T18:00:00-04:00`). YouTube keeps it private and publishes it at that time.
 3. Log `video_id`, URL and `scheduled_for` in `episodes/log.json`, with `"posted": "scheduled"`.
 4. If it fails (e.g. "rate-limited"): wait 1 minute and retry ONCE. If it still fails, log `"posted": false`
    (the next run retries it first) and tell the owner. Never retry in a loop.
