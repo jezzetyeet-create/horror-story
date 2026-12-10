@@ -106,7 +106,7 @@
   {
    "step": "Now: 1 a day",
    "when": "While uploads are limited to 1 a day",
-   "why": "Backlog is 9 days (to Dec 17) and only 1 upload a day goes through."
+   "why": "Backlog is 8 days (to Dec 17) and only 1 upload a day goes through."
   },
   {
    "step": "2 a day (12 PM + 6 PM)",

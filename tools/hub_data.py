@@ -8,7 +8,7 @@ J = lambda p: json.load(open(os.path.join(root, p)))
 log, stats, notes = J("episodes/log.json"), J("episodes/stats.json"), J("episodes/hub_notes.json")
 today = stats["checked_at"][:10]
 def vid(e):
-    m = re.search(r"youtube\.com/shorts/([\w-]+)", str(e.get("posted", "")))
+    m = re.search(r"youtube\.com/shorts/([\w-]+)", str(e.get("posted", "")) + " " + str(e.get("youtube", "")))
     return m.group(1) if m else None
 shorts = []
 for e in log:
