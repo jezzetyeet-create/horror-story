@@ -653,6 +653,48 @@ def tracks(t, sc):
     z0, z1 = o.get("zoom", (1.0, 1.08))
     return img, (z0 + (z1-z0)*t/sc["dur"], tuple(o.get("focus", (W/2, 1100))))
 
+# ---------------- misty mountain summit ----------------
+def summit(t, sc):
+    """Mountain top in thick mist. opts: figure {x, y, scale, reveal_at} (huge grey shape in the mist),
+    crunch [fractions] (slow heavy steps behind), run (bool), hero {x, y, scale, scared_at, view} or null."""
+    import random as _r
+    o = sc["opts"]; f = max(0.0, min(1.0, _speech_frac(t, sc)))
+    img = A.gradient((34, 40, 56), (112, 120, 136)).convert("RGBA")
+    d = ImageDraw.Draw(img)
+    d.polygon([(0, 1060), (260, 850), (470, 1000), (760, 780), (W, 1010), (W, H), (0, H)], fill=(66, 72, 88))
+    fg = o.get("figure")
+    if fg:
+        r = _reveal(t, sc, fg.get("reveal_at"))
+        if r > 0:
+            spr = A.creature("shadow", 0.0, 0, True, "white", False)
+            grey = Image.new("RGBA", spr.size, (38, 42, 54, 255)); grey.putalpha(spr.getchannel("A"))
+            s_ = fg.get("scale", 1.05)*(1 + 0.08*f)
+            A.paste(img, grey.filter(ImageFilter.GaussianBlur(4)), fg.get("x", 620), fg.get("y", 1330), s_, 0.85*r)
+            if f > 0.5: _eye_glow(img, fg.get("x", 620), fg.get("y", 1330) - spr.height*s_, s_, 0.8*r, (240, 240, 255))
+    A.add_fog(img, t, 900, 50, 3, 120)
+    d = ImageDraw.Draw(img)
+    d.polygon([(0, 1290), (300, 1220), (640, 1300), (W, 1230), (W, H), (0, H)], fill=(38, 40, 50))
+    rr = _r.Random(11)
+    for _ in range(26):
+        x = rr.randint(0, W); y = rr.randint(1280, 1860); w_ = rr.randint(40, 130)
+        d.ellipse([x-w_, y-w_*0.4, x+w_, y+w_*0.4], fill=(52 + rr.randint(0, 24),)*2 + (74 + rr.randint(0, 20),), outline=(22, 24, 32), width=4)
+    for k, (w_, y) in enumerate(((100, 1290), (78, 1230), (60, 1180), (40, 1135), (24, 1100))):
+        d.ellipse([170-w_, y-34, 170+w_, y+34], fill=(96 + k*5, 98 + k*5, 110 + k*5), outline=(30, 30, 40), width=5)
+    hero = o.get("hero", {})
+    if hero is not None:
+        run = o.get("run", False)
+        eyes = "scared" if (run or f > hero.get("scared_at", 9)) else ("closed" if A.blink(t, 2.8) else "open")
+        x = hero.get("x", 600) + (-260*f + 130 if run else 0); y = hero.get("y", 1340) - (abs(math.sin(t*11))*34 if run else 0)
+        A.paste(img, _hero(sc, eyes=eyes, view=hero.get("view", "front")), x, y, hero.get("scale", 0.75))
+    d = ImageDraw.Draw(img)
+    for j, at in enumerate(o.get("crunch", [])):
+        kt = sc["lead"] + at*sc["speech"]
+        if 0 <= t-kt < 0.55:
+            d.text((780 - (j % 2)*160, 480 + (j % 3)*90), "CRUNCH", font=A.font(A.FONT_TITLE, 130), anchor="mm", fill=(240, 244, 250), stroke_width=10, stroke_fill=(0, 0, 0))
+    A.add_fog(img, t, 1180, 70, 2, 100)
+    img.alpha_composite(A.vignette(170))
+    return img, (1.0 + 0.1*t/sc["dur"], (W/2, 1050))
+
 # ---------------- timeline (what-if / fun-fact scenes) ----------------
 def timeline(t, sc):
     """opts: label ("HOUR 6"), stat ("63%"), stat_note ("of people hallucinate"), step (0-1 progress on bar),
@@ -775,4 +817,4 @@ def ice(t, sc):
     return img, (z[0] + (z[1]-z[0])*t/sc["dur"], focus)
 
 SCENES = dict(exterior=exterior, room=room, door=door, window=window, phone=phone, face=face, jumpscare=jumpscare, end=end,
-              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline, ice=ice)
+              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline, ice=ice, summit=summit)

@@ -1,0 +1,170 @@
+{
+ "title": "THE BIG GREY MAN",
+ "slug": "the-big-grey-man",
+ "story_type": "reported",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "hero": {
+  "age": "adult",
+  "skin": 0,
+  "hair": 2,
+  "shirt": 3
+ },
+ "scenes": [
+  {
+   "kind": "summit",
+   "text": "On this Scottish mountain, if you hear footsteps in the mist... do not wait to see who it is.",
+   "opts": {
+    "crunch": [
+     0.55,
+     0.8
+    ]
+   },
+   "sfx": [
+    "footsteps@0.5"
+   ]
+  },
+  {
+   "kind": "summit",
+   "text": "In 1891, a respected climber was reportedly walking down from the top, completely alone.",
+   "opts": {
+    "hero": {
+     "x": 460,
+     "y": 1380,
+     "scale": 0.8
+    }
+   }
+  },
+  {
+   "kind": "summit",
+   "text": "Then he heard it. Crunch. For every few steps he took, something behind him took one. A giant one.",
+   "opts": {
+    "crunch": [
+     0.12,
+     0.45,
+     0.78
+    ],
+    "hero": {
+     "scared_at": 0.4
+    }
+   },
+   "fx": [
+    "heartbeat"
+   ],
+   "sfx": [
+    "footsteps@0.12",
+    "heartbeat@0.5"
+   ]
+  },
+  {
+   "kind": "summit",
+   "text": "He ran. Blind, over boulders, for miles. He kept it secret for thirty-four years.",
+   "opts": {
+    "run": true,
+    "crunch": [
+     0.2,
+     0.5
+    ],
+    "figure": {
+     "x": 820,
+     "scale": 0.9,
+     "reveal_at": 0.5
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    "footsteps@0.05",
+    "sting@0.5"
+   ]
+  },
+  {
+   "kind": "summit",
+   "text": "Then other climbers started telling the same story. Slow footsteps. Right behind them. Some say they saw a huge grey shape.",
+   "opts": {
+    "figure": {
+     "x": 640,
+     "scale": 1.0,
+     "reveal_at": 0.65
+    },
+    "hero": {
+     "x": 330,
+     "y": 1400,
+     "view": "back",
+     "scale": 0.75
+    },
+    "crunch": [
+     0.35,
+     0.5
+    ]
+   },
+   "sfx": [
+    "whisper@0.65"
+   ]
+  },
+  {
+   "kind": "summit",
+   "text": "Skeptics say it's your own shadow, thrown onto the fog.",
+   "opts": {
+    "figure": {
+     "x": 640,
+     "scale": 0.8
+    },
+    "hero": {
+     "x": 380,
+     "y": 1400,
+     "scale": 0.75
+    }
+   }
+  },
+  {
+   "kind": "face",
+   "text": "But your shadow... doesn't keep walking... after you stop.",
+   "opts": {
+    "creature": {
+     "kind": "shadow",
+     "outfit": 0,
+     "eye_color": "white"
+    }
+   },
+   "echo": true,
+   "fx": [
+    "flicker"
+   ],
+   "sfx": [
+    "footsteps@0.55",
+    "heartbeat@0.2"
+   ]
+  },
+  {
+   "kind": "jumpscare",
+   "opts": {
+    "creature": {
+     "kind": "shadow",
+     "outfit": 0,
+     "eye_color": "white"
+    }
+   }
+  },
+  {
+   "kind": "end",
+   "text": "",
+   "opts": {}
+  }
+ ],
+ "post": {
+  "youtube_title": "If You Hear Footsteps in the Mist, Don't Look Back #shorts",
+  "caption": "Climbers say something walks behind them on Ben Macdui. 🌫️👣 #horror #scarystories #creepy #greyman #scotland #horrorshorts",
+  "description": "The Big Grey Man of Ben Macdui, a presence climbers have reported on a Scottish mountain since the 1890s. An animated horror short. A new scary story every night.",
+  "hashtags": [
+   "horror",
+   "scarystories",
+   "creepy",
+   "greyman",
+   "scotland",
+   "unexplained",
+   "shorts"
+  ]
+ }
+}

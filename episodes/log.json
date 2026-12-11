@@ -253,9 +253,12 @@
   "creature": "faceless, red eyes (new scarecrow silhouettes + open field scene)",
   "setting": "farm field at night, window, kitchen, phone",
   "twist": "Grandpa never had scarecrows: they're what you count, and they only move when nobody watches; Eli looked at his phone",
-  "posted": false,
+  "posted": "scheduled",
   "planned_for": "2026-12-18 18:00",
-  "youtube": "not uploaded: Windsor limit 1 upload/day (resets midnight Pacific); 2026-12-09 evening attempt refused. Upload first next run for Dec 18 18:00"
+  "youtube": "YouTube Short, scheduled public 2026-12-18 18:00: https://youtube.com/shorts/6Nq6AyCKHqw",
+  "video_id": "6Nq6AyCKHqw",
+  "url": "https://www.youtube.com/watch?v=6Nq6AyCKHqw",
+  "scheduled_for": "2026-12-18 18:00"
  },
  {
   "date": "2026-12-09",
@@ -284,5 +287,18 @@
   "posted": false,
   "planned_for": "2026-12-20 18:00",
   "youtube": "not uploaded: Windsor limit 1 upload/day already used"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "the-big-grey-man",
+  "title": "THE BIG GREY MAN",
+  "story_type": "reported",
+  "premise": "Climbers on Scotland's Ben Macdui report giant slow footsteps following them in the mist (Am Fear Liath Mor)",
+  "creature": "shadow, white eyes (huge grey shape in mist)",
+  "setting": "misty mountain summit with cairn (new 'summit' scene)",
+  "twist": "Skeptics say it's your own shadow on the fog, but a shadow doesn't keep walking after you stop",
+  "posted": false,
+  "planned_for": "2026-12-21 18:00",
+  "youtube": "not uploaded: Windsor limit 1 upload/day used by The Fourth Scarecrow"
  }
 ]
