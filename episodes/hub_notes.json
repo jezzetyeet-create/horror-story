@@ -1,5 +1,5 @@
 {
- "next_action": "Next run uploads “The Fourth Scarecrow” for Dec 18. “Don't Knock Back” waits for Dec 20. Calendar is filled Dec 10–17 and Dec 19.",
+ "next_action": "Next run uploads “Don't Knock Back” for Dec 20; “The Big Grey Man” follows for Dec 21. Calendar is filled Dec 11–19.",
  "activity": [
   {
    "at": "2026-11-30",
@@ -44,6 +44,10 @@
   {
    "at": "2026-12-09",
    "what": "Made “Don't Knock Back” (new frozen-lake scene). It and “The Fourth Scarecrow” are waiting: the connector's 1 upload a day was already used. Scheduled “Covered Mirrors” for Dec 10, 6 PM."
+  },
+  {
+   "at": "2026-12-10",
+   "what": "Uploaded “The Fourth Scarecrow” (public Dec 18, 6 PM). Made “The Big Grey Man” (new misty-mountain scene). It and “Don't Knock Back” wait for upload because of the 1-a-day limit."
   }
  ],
  "tips": [
@@ -74,7 +78,7 @@
   {
    "area": "Titles",
    "tip": "Lean on situation titles (“He Met the Smiling Man at 2AM…”, “The Note Said…”) over question titles.",
-   "why": "Don't Open the Door 1,161 views and Smiling Man 1,043, but the question title about the Hat Man has 12.",
+   "why": "Don't Open the Door 1,161 views and Smiling Man 1,043, but the question title about the Hat Man has 13. The first “What if” video (also a question) goes public Dec 11.",
    "status": "Measuring"
   },
   {
@@ -106,12 +110,12 @@
   {
    "step": "Now: 1 a day",
    "when": "While uploads are limited to 1 a day",
-   "why": "Backlog is 8 days (to Dec 17) and only 1 upload a day goes through."
+   "why": "Backlog is 9 days (to Dec 19) and only 1 upload a day goes through."
   },
   {
    "step": "2 a day (12 PM + 6 PM)",
    "when": "Only if the upload limit is lifted and the backlog stays 7+ days",
-   "why": "Recent Shorts average is mixed (Hat Man stalled at 5 views)."
+   "why": "Newest measured Shorts are lower (Elevator Game 252, After Three 41 so far), so don't speed up yet."
   }
  ]
 }
