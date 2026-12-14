@@ -1,0 +1,178 @@
+{
+ "title": "NO SUN. NO CLOCK.",
+ "slug": "what-if-no-clock",
+ "story_type": "scenario",
+ "voice": "am_onyx",
+ "speed": 0.88,
+ "hero": {
+  "age": "adult",
+  "skin": 1,
+  "hair": 2,
+  "shirt": 4
+ },
+ "scenes": [
+  {
+   "kind": "cave",
+   "text": "What if you lived two months with no sun and no clock? In 1962, a young French scientist tried it.",
+   "opts": {
+    "label": "1962"
+   },
+   "sfx": [
+    "heartbeat@0.2"
+   ]
+  },
+  {
+   "kind": "cave",
+   "text": "He camped in an icy cave, over four hundred feet down. One rule: nobody could tell him the time.",
+   "opts": {
+    "label": "430 FT",
+    "hero": {
+     "scared_at": 0.75
+    }
+   },
+   "sfx": [
+    "footsteps@0.1"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "text": "Without the sun, his days blurred together. He said it felt like one long day.",
+   "opts": {
+    "label": "DAY ?",
+    "step": 0.3,
+    "ticks": [
+     "DAY 1",
+     "DAY 16",
+     "DAY 32",
+     "DAY 48",
+     "DAY 63"
+    ],
+    "stat": "1",
+    "stat_note": "long day. That's how it felt.",
+    "color": [
+     90,
+     150,
+     230
+    ]
+   },
+   "fx": [
+    "flicker"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "text": "To test himself, he counted to a hundred and twenty, one number per second. It took him five minutes.",
+   "opts": {
+    "label": "THE TEST",
+    "step": 0.55,
+    "ticks": [
+     "DAY 1",
+     "DAY 16",
+     "DAY 32",
+     "DAY 48",
+     "DAY 63"
+    ],
+    "stat": "5 MIN",
+    "stat_note": "to count 120 'seconds'",
+    "color": [
+     90,
+     150,
+     230
+    ]
+   },
+   "sfx": [
+    "sting@0.75"
+   ]
+  },
+  {
+   "kind": "timeline",
+   "text": "When his team said it was over, he thought it was August twentieth. It was September fourteenth.",
+   "opts": {
+    "label": "THE END",
+    "step": 1.0,
+    "ticks": [
+     "DAY 1",
+     "DAY 16",
+     "DAY 32",
+     "DAY 48",
+     "DAY 63"
+    ],
+    "stat": "25",
+    "stat_note": "days he never felt pass",
+    "color": [
+     90,
+     150,
+     230
+    ]
+   },
+   "sfx": [
+    "heartbeat@0.5"
+   ]
+  },
+  {
+   "kind": "cave",
+   "text": "Now imagine it's you. You wake up, sure it's your first night. Then your lamp finds the wall.",
+   "opts": {
+    "marks": 30,
+    "marks_at": 0.68,
+    "marks_end": 1.0,
+    "eyes_at": 0.9,
+    "hero": {
+     "scared_at": 0.7
+    }
+   },
+   "sfx": [
+    "creak@0.6",
+    "sting@0.72"
+   ]
+  },
+  {
+   "kind": "face",
+   "text": "Thirty scratch marks. In your handwriting. And someone has been adding to them.",
+   "echo": true,
+   "opts": {
+    "creature": {
+     "kind": "crawler",
+     "outfit": 0,
+     "eye_color": "white"
+    }
+   },
+   "fx": [
+    "red"
+   ],
+   "sfx": [
+    "whisper@0.5"
+   ]
+  },
+  {
+   "kind": "jumpscare",
+   "opts": {
+    "creature": {
+     "kind": "crawler",
+     "outfit": 0,
+     "eye_color": "white"
+    }
+   }
+  },
+  {
+   "kind": "end",
+   "text": "",
+   "opts": {
+    "cta": "Follow for a new story every night"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "What If You Had No Sun and No Clock? #shorts",
+  "caption": "Two months underground with no clock. How long would it feel? \ud83d\ude33 #whatif #facts #creepy #cave #animation #shorts",
+  "description": "What would happen to your sense of time with no sun and no clock? A real 1962 cave experiment, then a creepy twist (the twist is fiction). Animated scenario + real facts.",
+  "hashtags": [
+   "whatif",
+   "facts",
+   "creepyfacts",
+   "cave",
+   "animation",
+   "shorts"
+  ]
+ }
+}

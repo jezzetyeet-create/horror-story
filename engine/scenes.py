@@ -816,5 +816,47 @@ def ice(t, sc):
         focus, z = (W/2, 700), (1.0, 1.1)
     return img, (z[0] + (z[1]-z[0])*t/sc["dur"], focus)
 
+# ---------------- underground ice cave (cave) ----------------
+def cave(t, sc):
+    """Lamp-lit cave. opts: label (small text on top), hero {x, y, scale, scared_at} or null,
+    marks (count of tally scratches), marks_at / marks_end (fractions of speech), eyes_at (eyes open in the dark)."""
+    import random as _r
+    o = sc["opts"]; f = max(0.0, min(1.0, _speech_frac(t, sc)))
+    img = Image.new("RGBA", (W, H), (12, 14, 22, 255))
+    img.alpha_composite(A.glow([(60, 420, 1020, 1520)], 180, (255, 186, 96), 0.34 + 0.03*math.sin(t*9)))
+    d = ImageDraw.Draw(img); rr = _r.Random(23)
+    for x in range(-40, W+80, 96):
+        h = rr.randint(120, 380); w_ = rr.randint(46, 80)
+        d.polygon([(x-w_, 0), (x+w_, 0), (x+rr.randint(-20, 20), h)], fill=(34, 42, 60), outline=(120, 150, 190))
+    d.polygon([(0, 0), (150, 0), (90, 700), (170, 1100), (60, H), (0, H)], fill=(20, 22, 32))
+    d.polygon([(W, 0), (W-130, 0), (W-70, 640), (W-190, 1150), (W-60, H), (W, H)], fill=(20, 22, 32))
+    d.polygon([(0, 1310), (330, 1270), (700, 1330), (W, 1265), (W, H), (0, H)], fill=(44, 40, 46))
+    d.polygon([(690, 1300), (850, 1060), (1010, 1300)], fill=(122, 74, 40), outline=(20, 14, 10))
+    d.polygon([(810, 1300), (850, 1130), (900, 1300)], fill=(26, 18, 16))
+    n = o.get("marks", 0)
+    if n:
+        a0, a1 = o.get("marks_at", 0.2), o.get("marks_end", 0.8)
+        shown = int(n*max(0.0, min(1.0, (_speech_frac(t, sc) - a0)/max(0.01, a1 - a0))) + 0.999)
+        for i in range(min(n, shown)):
+            g, k = divmod(i, 5); x = 190 + (g % 3)*250; y = 520 + (g // 3)*170
+            col = (236, 232, 220)
+            if k < 4: d.line([(x + k*42, y + rr.randint(-6, 6)), (x + k*42 + rr.randint(-8, 8), y + 120)], fill=col, width=11)
+            else: d.line([(x - 24, y + 92), (x + 150, y + 24)], fill=col, width=11)
+    if o.get("label"):
+        d.text((W/2, 330), o["label"], font=A.font(A.FONT_TITLE, 150), anchor="mm", fill=(250, 240, 220), stroke_width=10, stroke_fill=(0, 0, 0))
+    img.alpha_composite(A.glow([(95, 1215, 215, 1335)], 40, (255, 200, 110), 0.9))
+    d = ImageDraw.Draw(img); d.rounded_rectangle([135, 1240, 177, 1305], radius=14, fill=(255, 224, 150), outline=(30, 20, 10), width=5)
+    ea = o.get("eyes_at")
+    if ea is not None:
+        r = _reveal(t, sc, ea)
+        if r > 0 and not A.blink(t, 2.9):
+            img.alpha_composite(A.glow([(895, 800, 925, 825), (965, 800, 995, 825)], 9, (240, 240, 255), r))
+    hero = o.get("hero", {})
+    if hero is not None:
+        eyes = "scared" if f > hero.get("scared_at", 9) else ("closed" if A.blink(t, 3.1) else "open")
+        A.paste(img, _hero(sc, eyes=eyes), hero.get("x", 450), hero.get("y", 1340), hero.get("scale", 0.72))
+    img.alpha_composite(A.vignette(215))
+    return img, (1.0 + 0.09*t/sc["dur"], (W/2, 850))
+
 SCENES = dict(exterior=exterior, room=room, door=door, window=window, phone=phone, face=face, jumpscare=jumpscare, end=end,
-              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline, ice=ice, summit=summit)
+              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline, ice=ice, summit=summit, cave=cave)

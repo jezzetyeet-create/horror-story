@@ -284,9 +284,12 @@
   "creature": "tall, white eyes (wears Walt's face)",
   "setting": "frozen lake at night (new 'ice' scene), kitchen",
   "twist": "They swap: Walt is now under the ice and the thing drove home as him; he waits for you to knock back",
-  "posted": false,
+  "posted": "scheduled",
   "planned_for": "2026-12-20 18:00",
-  "youtube": "not uploaded: Windsor limit 1 upload/day already used"
+  "youtube": "YouTube Short, scheduled public 2026-12-20 18:00: https://youtube.com/shorts/-XqHiO2SNUQ",
+  "video_id": "-XqHiO2SNUQ",
+  "url": "https://www.youtube.com/watch?v=-XqHiO2SNUQ",
+  "scheduled_for": "2026-12-20 18:00"
  },
  {
   "date": "2026-12-10",
@@ -299,6 +302,20 @@
   "twist": "Skeptics say it's your own shadow on the fog, but a shadow doesn't keep walking after you stop",
   "posted": false,
   "planned_for": "2026-12-21 18:00",
-  "youtube": "not uploaded: Windsor limit 1 upload/day used by The Fourth Scarecrow"
+  "youtube": "not uploaded: Windsor limit 1 upload/day",
+  "upload_note": "2026-12-13 run: refused, daily upload used by Don't Knock Back"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "what-if-no-clock",
+  "title": "NO SUN. NO CLOCK.",
+  "story_type": "scenario",
+  "premise": "What if you had no sun and no clock for two months: the real 1962 cave experiment, then you wake underground sure it is night one",
+  "creature": "crawler, white eyes",
+  "setting": "underground ice cave (new 'cave' scene with tally marks), timeline cards",
+  "twist": "Your wall already has thirty tally marks in your handwriting, and someone has been adding to them",
+  "posted": false,
+  "planned_for": "2026-12-22 18:00",
+  "youtube": "not uploaded: Windsor limit 1 upload/day"
  }
 ]
