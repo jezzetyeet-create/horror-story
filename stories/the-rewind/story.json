@@ -1,0 +1,90 @@
+{
+ "title": "The Rewind",
+ "emoji": "\u23ea",
+ "beats": {
+  "tension": 11,
+  "ending": 17
+ },
+ "phrases": [
+  {
+   "v": "N",
+   "p": "In this world, every family gets one rewind button. Just one."
+  },
+  {
+   "v": "N",
+   "p": "It can undo anything. Any mistake. Any accident."
+  },
+  {
+   "v": "N",
+   "p": "But you only get one press. Ever."
+  },
+  {
+   "v": "N",
+   "p": "Ours sat in a glass box, already used."
+  },
+  {
+   "v": "N",
+   "p": "And nobody would tell me why."
+  },
+  {
+   "v": "N",
+   "p": "When I broke my arm, Mom said, we can't."
+  },
+  {
+   "v": "N",
+   "p": "When my hamster died, we can't."
+  },
+  {
+   "v": "N",
+   "p": "When I failed my big test, we can't."
+  },
+  {
+   "v": "N",
+   "p": "So one day, I screamed at her."
+  },
+  {
+   "v": "C",
+   "p": "You wasted it!"
+  },
+  {
+   "v": "N",
+   "p": "Mom didn't say a word. She just cried."
+  },
+  {
+   "v": "N",
+   "p": "That night, I found her old diary."
+  },
+  {
+   "v": "N",
+   "p": "The day I was born, I wasn't breathing."
+  },
+  {
+   "v": "N",
+   "p": "The doctors said I was gone."
+  },
+  {
+   "v": "N",
+   "p": "Mom held me and begged for one more chance."
+  },
+  {
+   "v": "N",
+   "p": "So Mom pressed the button, and rewound the whole day."
+  },
+  {
+   "v": "N",
+   "p": "And this time... I cried. I was alive."
+  },
+  {
+   "v": "N",
+   "p": "I ran to her room and hugged her so tight."
+  },
+  {
+   "v": "N",
+   "p": "She didn't waste it."
+  },
+  {
+   "v": "N",
+   "p": "She spent it on me."
+  }
+ ]
+}

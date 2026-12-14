@@ -8,5 +8,15 @@
   "url": "https://youtube.com/shorts/yFm6JM2EYFY",
   "posted": true,
   "how": "manual upload from Chrome"
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "the-rewind",
+  "title": "The Rewind ⏪",
+  "premise": "Every family gets one rewind button; ours was already used. Mom pressed it the day I was born because I wasn't breathing.",
+  "video_id": "2S4VpX6jIcI",
+  "url": "https://youtube.com/shorts/2S4VpX6jIcI",
+  "posted": true,
+  "how": "Windsor upload_video (cloud run)"
  }
 ]
