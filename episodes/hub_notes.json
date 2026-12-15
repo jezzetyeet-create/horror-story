@@ -1,5 +1,5 @@
 {
- "next_action": "Next run uploads “The Big Grey Man” for Dec 21; “No Sun. No Clock.” follows for Dec 22. Calendar is filled through Dec 20.",
+ "next_action": "Three Shorts wait to upload (Dec 21, 22, 23). The calendar is filled through Dec 20. A Quobble upload earlier in the day uses up the one daily slot, so decide: upgrade Windsor, or run this task first after 3 AM Havana.",
  "activity": [
   {
    "at": "2026-11-30",
@@ -52,6 +52,10 @@
   {
    "at": "2026-12-13",
    "what": "Uploaded “Don't Knock Back” (public Dec 20, 6 PM). Made a new “What if” video, “No Sun. No Clock.” (new ice-cave scene). It and “The Big Grey Man” wait for upload because of the 1-a-day limit."
+  },
+  {
+   "at": "2026-12-14",
+   "what": "Made “Don't Press Play” (new sleep-recorder scene). “The Big Grey Man” was refused: the connector's 1 upload a day, shared by the whole account, had already gone to a Quobble video. Three horror Shorts now wait to upload."
   }
  ],
  "tips": [
@@ -76,7 +80,7 @@
   {
    "area": "Story mix",
    "tip": "Keep rotating originals, reported legends and “What if” scenarios.",
-   "why": "First “What if” (11 Days Awake): 890 views, 43% watched, 2 likes, 2 subs. Close to horror on views, lower on likes. One video is too few to judge.",
+   "why": "“What if” (11 Days Awake): 1,049 views, 42% watched, 3 likes. Matches horror on views, weaker on likes. One video is too few to judge.",
    "status": "Doing it"
   },
   {
@@ -105,8 +109,8 @@
   },
   {
    "area": "Upload limit",
-   "tip": "The Windsor free plan allows only 1 YouTube upload a day, so the channel can't go faster than 1 a day; the Basic plan lifts it.",
-   "why": "Today's 2nd upload was refused by that limit.",
+   "tip": "The free Windsor plan allows 1 YouTube upload a day for your whole account, shared with Quobble. Upgrade to Basic, or decide which channel gets the daily upload.",
+   "why": "On Dec 14 a Quobble video used it, so “The Big Grey Man” was refused.",
    "status": "Waiting for your OK"
   }
  ],
@@ -114,12 +118,12 @@
   {
    "step": "Now: 1 a day",
    "when": "While uploads are limited to 1 a day",
-   "why": "Backlog is 7 days (Dec 14–20), 2 more are built, and only 1 upload a day goes through."
+   "why": "Backlog is 6 days (Dec 15–20), 3 more are built, and the daily upload is shared with Quobble."
   },
   {
    "step": "2 a day (12 PM + 6 PM)",
    "when": "Only if the upload limit is lifted and the backlog stays 7+ days",
-   "why": "Recent Shorts are mixed (Covered Mirrors 1,305, Flatwoods 18), and uploads are still capped at 1 a day."
+   "why": "Backlog is under 7 days and uploads are blocked by the daily limit."
   }
  ]
 }

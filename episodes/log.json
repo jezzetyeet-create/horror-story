@@ -303,7 +303,7 @@
   "posted": false,
   "planned_for": "2026-12-21 18:00",
   "youtube": "not uploaded: Windsor limit 1 upload/day",
-  "upload_note": "2026-12-13 run: refused, daily upload used by Don't Knock Back"
+  "upload_note": "2026-12-13 run: refused, daily upload used by Don't Knock Back | 2026-12-14 run: refused, team's 1 upload/day already used at 21:03 UTC by a Quobble video"
  },
  {
   "date": "2026-12-13",
@@ -316,6 +316,19 @@
   "twist": "Your wall already has thirty tally marks in your handwriting, and someone has been adding to them",
   "posted": false,
   "planned_for": "2026-12-22 18:00",
+  "youtube": "not uploaded: Windsor limit 1 upload/day"
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "sleep-recording",
+  "title": "DON'T PRESS PLAY",
+  "story_type": "original",
+  "premise": "Nora records herself sleeping and hears her own voice telling something under the bed that she's asleep",
+  "creature": "crawler under the bed, red eyes",
+  "setting": "locked bedroom, sleep-recorder app (new 'recorder' scene)",
+  "twist": "The thing says to wait until she plays it back: she'll be sitting on the bed with her feet on the floor",
+  "posted": false,
+  "planned_for": "2026-12-23 18:00",
   "youtube": "not uploaded: Windsor limit 1 upload/day"
  }
 ]

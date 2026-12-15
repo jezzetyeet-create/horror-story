@@ -858,5 +858,34 @@ def cave(t, sc):
     img.alpha_composite(A.vignette(215))
     return img, (1.0 + 0.09*t/sc["dur"], (W/2, 850))
 
+# ---------------- sleep recorder app ----------------
+def recorder(t, sc):
+    """Phone playing a sleep recording. opts: stamp (time on the recording), speed (stamp seconds per second),
+    speakers [{at, to, label, color}] (fractions of narration: loud waveform + who is talking), title."""
+    o = sc["opts"]; f = _speech_frac(t, sc)
+    img = Image.new("RGBA", (W, H), (6, 5, 12, 255))
+    img.alpha_composite(A.glow([(140, 220, 940, 1320)], 80, (90, 110, 200), 0.35))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([130, 180, 950, 1330], radius=70, fill=(20, 20, 26))
+    d.rounded_rectangle([155, 205, 925, 1305], radius=55, fill=(16, 16, 22))
+    d.text((W/2, 270), o.get("title", "SLEEP RECORDER"), font=A.font(A.FONT_CAP, 50), anchor="mm", fill=(170, 170, 190))
+    h, m, sec = [int(x) for x in o.get("stamp", "2:12:00").split(":")]
+    tot = h*3600 + m*60 + sec + int(t*o.get("speed", 1))
+    d.text((W/2, 390), f"{tot//3600}:{tot//60 % 60:02d}:{tot % 60:02d} AM", font=A.font(A.FONT_TITLE, 130), anchor="mm", fill=(255, 255, 255))
+    sp = next((k for k in o.get("speakers", []) if k["at"] <= f < k.get("to", 9)), None)
+    col = tuple(sp["color"]) if sp else (110, 130, 180)
+    cy = 830
+    for j in range(46):
+        x = 185 + j*16
+        if sp: a = 30 + 190*abs(math.sin(j*0.71 + t*13)*math.sin(j*0.23 - t*5))
+        else: a = 10 + 26*(0.5 + 0.5*math.sin(t*1.6))*abs(math.sin(j*0.9 + t*2))
+        d.rounded_rectangle([x, cy-a, x+9, cy+a], radius=4, fill=col)
+    d.line([(W/2, 620), (W/2, 1040)], fill=(230, 60, 60), width=5)
+    if sp:
+        d.text((W/2, 1085), sp["label"], font=A.font(A.FONT_TITLE, 90), anchor="mm", fill=col, stroke_width=4, stroke_fill=(0, 0, 0))
+    d.ellipse([W/2-70, 1150, W/2+70, 1280], fill=(235, 235, 245))
+    d.rectangle([W/2-34, 1180, W/2-10, 1250], fill=(16, 16, 22)); d.rectangle([W/2+10, 1180, W/2+34, 1250], fill=(16, 16, 22))
+    return img, (1.0 + 0.07*t/sc["dur"], (W/2, 850))
+
 SCENES = dict(exterior=exterior, room=room, door=door, window=window, phone=phone, face=face, jumpscare=jumpscare, end=end,
-              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline, ice=ice, summit=summit, cave=cave)
+              monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline, ice=ice, summit=summit, cave=cave, recorder=recorder)

@@ -1,0 +1,245 @@
+{
+ "title": "DON'T PRESS PLAY",
+ "slug": "sleep-recording",
+ "story_type": "original",
+ "voice": "af_bella",
+ "speed": 0.88,
+ "hero": {
+  "age": "adult",
+  "skin": 2,
+  "hair": 1,
+  "shirt": 5
+ },
+ "scenes": [
+  {
+   "kind": "recorder",
+   "text": "Never record yourself sleeping.",
+   "opts": {
+    "stamp": "2:12:00",
+    "speakers": [
+     {
+      "label": "HER VOICE",
+      "color": [
+       130,
+       190,
+       255
+      ],
+      "at": 0.1,
+      "to": 9
+     }
+    ]
+   },
+   "sfx": [
+    "static@0.0"
+   ]
+  },
+  {
+   "kind": "room",
+   "text": "Nora only wanted to know if she snored. So she locked her bedroom door, and left her phone recording all night.",
+   "opts": {
+    "room": "bedroom",
+    "props": [
+     "bed",
+     "window"
+    ],
+    "hero": {
+     "x": 790,
+     "y": 1350,
+     "scale": 1.05
+    },
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "bed_x": 330,
+    "bed_y": 1330,
+    "focus": [
+     540,
+     1150
+    ]
+   },
+   "sfx": [
+    "creak@0.55"
+   ]
+  },
+  {
+   "kind": "recorder",
+   "text": "In the morning she pressed play. Hours of soft breathing. Then, at two twelve, she heard her own voice.",
+   "opts": {
+    "stamp": "2:11:52",
+    "speakers": [
+     {
+      "label": "HER VOICE",
+      "color": [
+       130,
+       190,
+       255
+      ],
+      "at": 0.82,
+      "to": 9
+     }
+    ]
+   },
+   "fx": [
+    "heartbeat"
+   ],
+   "sfx": [
+    "heartbeat@0.5"
+   ]
+  },
+  {
+   "kind": "recorder",
+   "text": "She's asleep now, it said. And something under her bed answered. Good. Which side does she face?",
+   "opts": {
+    "stamp": "2:12:10",
+    "speakers": [
+     {
+      "label": "HER VOICE",
+      "color": [
+       130,
+       190,
+       255
+      ],
+      "at": 0.0,
+      "to": 0.28
+     },
+     {
+      "label": "UNDER THE BED",
+      "color": [
+       255,
+       70,
+       70
+      ],
+      "at": 0.62,
+      "to": 9
+     }
+    ]
+   },
+   "sfx": [
+    "whisper@0.65"
+   ]
+  },
+  {
+   "kind": "room",
+   "text": "The wall, said her voice. It didn't sound like she was dreaming. It sounded wide awake.",
+   "opts": {
+    "room": "bedroom",
+    "props": [
+     "bed",
+     "window"
+    ],
+    "hero": {
+     "x": 790,
+     "y": 1350,
+     "scale": 1.05,
+     "scared_at": 0.1
+    },
+    "creature": {
+     "kind": "crawler",
+     "eye_color": "red",
+     "x": 420,
+     "y": 1400,
+     "scale": 0.95,
+     "reveal_at": 0.5
+    },
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     540,
+     1150
+    ],
+    "bed_x": 330,
+    "bed_y": 1330
+   },
+   "sfx": [
+    "sting@0.55"
+   ]
+  },
+  {
+   "kind": "door",
+   "text": "Nora checked the door. Still locked. Nobody came in. Which means nobody ever left.",
+   "opts": {
+    "room": "bedroom",
+    "clock": "7:30 AM"
+   },
+   "sfx": [
+    "creak@0.6"
+   ]
+  },
+  {
+   "kind": "recorder",
+   "text": "Shaking, she skipped to the end of the recording. The thing was whispering.",
+   "opts": {
+    "stamp": "6:59:40",
+    "speakers": [
+     {
+      "label": "UNDER THE BED",
+      "color": [
+       255,
+       70,
+       70
+      ],
+      "at": 0.7,
+      "to": 9
+     }
+    ]
+   },
+   "fx": [
+    "heartbeat"
+   ],
+   "sfx": [
+    "whisper@0.75"
+   ]
+  },
+  {
+   "kind": "face",
+   "text": "Wait until she plays this back. She'll be sitting on the bed... with her feet on the floor.",
+   "echo": true,
+   "opts": {
+    "creature": {
+     "kind": "tall",
+     "outfit": 2,
+     "eye_color": "red"
+    }
+   },
+   "fx": [
+    "flicker"
+   ],
+   "sfx": [
+    "heartbeat@0.3",
+    "whisper@0.7"
+   ]
+  },
+  {
+   "kind": "jumpscare",
+   "opts": {
+    "creature": {
+     "kind": "tall",
+     "outfit": 2,
+     "eye_color": "red"
+    }
+   }
+  },
+  {
+   "kind": "end",
+   "text": "",
+   "opts": {}
+  }
+ ],
+ "post": {
+  "youtube_title": "Never Record Yourself Sleeping. She Did. #shorts",
+  "caption": "She only wanted to know if she snored. \ud83d\udecf\ufe0f\ud83c\udf99\ufe0f #horror #scarystories #creepy #sleep #animation #horrorshorts",
+  "description": "An original animated horror short: Nora records herself sleeping and hears her own voice talking to something under the bed. A new scary story every night.",
+  "hashtags": [
+   "horror",
+   "scarystories",
+   "creepy",
+   "sleeprecording",
+   "animation",
+   "horrorshorts",
+   "shorts"
+  ]
+ }
+}
