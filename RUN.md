@@ -26,8 +26,8 @@ Quobble = YouTube channel @Quobble, id UCnbEr70TFLkQG2nh9tN0Gqg, Windsor connect
 5. Upload with Windsor: `execute_action`, connector `youtube`, account `201554`, action `upload_video`, params:
    `video_url`, `title` "<Title> <emoji>" (max 100 chars), `description` (a one-line hook from the story, blank line,
    "Subscribe for a new story from another world! 🧱", blank line, "#shorts #story #animation #inthisworld"),
-   `tags` ["shorts","story","animation","in this world","kids story"], `category_id` "1", **`made_for_kids` true**
-   (the owner chose this), `privacy_status` "public". If Windsor says rate-limited or fails, wait 1 minute and retry ONCE;
+   `tags` ["shorts","story","animation","in this world","kids story"], `category_id` "1", **`made_for_kids` false**
+   (owner, Dec 15: not made for kids, so comments and reach are not limited), `privacy_status` "public". If Windsor says rate-limited or fails, wait 1 minute and retry ONCE;
    if it still fails, log `"posted": false` (the next run uploads that video first) and tell the owner.
 6. Add the entry to `stories/log.json` (date, slug, title, premise, video_id, url, posted) and commit + push to the
    `quobble` branch with `git -c push.negotiate=true push origin quobble`.
