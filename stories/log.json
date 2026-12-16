@@ -28,5 +28,15 @@
   "url": "https://youtube.com/shorts/Kdg8voWPf6c",
   "posted": true,
   "how": "Windsor upload_video (cloud run)"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "wish-cake",
+  "title": "Wish Cake 🎂",
+  "premise": "Every birthday wish comes true but eats a memory. Grandpa wished every year until he forgot Sam; his old candles show every wish was for Sam. Sam wishes for Grandpa to remember, and forgets Grandpa: 'Who are you?'",
+  "video_id": "XEFDjTF2WHc",
+  "url": "https://youtube.com/shorts/XEFDjTF2WHc",
+  "posted": true,
+  "how": "Windsor upload_video (cloud run)"
  }
 ]
