@@ -38,5 +38,15 @@
   "url": "https://youtube.com/shorts/XEFDjTF2WHc",
   "posted": true,
   "how": "Windsor upload_video (cloud run)"
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "lie-counter",
+  "title": "Lie Counter 🤥",
+  "premise": "Everyone has a lie counter over their head; at 100 you turn to stone. Mom's only lie was 'Dad's coming home soon.' A statue behind the house is Dad: every night he told his sick kid 'You'll turn eight!' until he hit 100. At midnight the kid turns eight, the lies come true, Dad's number falls to 0 and the stone cracks; then Mom's 1 turns to 0 too.",
+  "video_id": "GOQLUIyj3r4",
+  "url": "https://youtube.com/shorts/GOQLUIyj3r4",
+  "posted": true,
+  "how": "Windsor upload_video (cloud run)"
  }
 ]
