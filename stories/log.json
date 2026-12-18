@@ -58,5 +58,18 @@
   "how": "Windsor upload_video (cloud run)",
   "tone": "emotional",
   "format": "old kid style"
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "test-score",
+  "title": "Your worst test score floats over your head 📝",
+  "premise": "Your worst test score floats over your head forever; best friend 98, crush 95, me 12. Hats, hoodies and a sombrero don't help. I beg my math teacher for a retake; he takes off his hat: 3. He failed his own test. Ends on 'what number would float over your head?' looping to the start.",
+  "tone": "funny",
+  "length_s": 24.5,
+  "video_id": "pyHUofYRCnw",
+  "url": "https://youtube.com/shorts/pyHUofYRCnw",
+  "posted": true,
+  "how": "Windsor upload_video (cloud run)",
+  "format": "teen in-this-world"
  }
 ]

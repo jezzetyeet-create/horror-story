@@ -1,0 +1,62 @@
+{
+"title": "Test Score",
+"emoji": "📝",
+"beats": {
+"tension": 7,
+"ending": 9
+},
+"phrases": [
+{
+"v": "N",
+"p": "In this world, your worst test score floats over your head forever."
+},
+{
+"v": "N",
+"p": "My best friend got a ninety eight."
+},
+{
+"v": "N",
+"p": "My crush got a ninety five."
+},
+{
+"v": "N",
+"p": "And me? Twelve."
+},
+{
+"v": "C",
+"p": "Nice twelve, bro!"
+},
+{
+"v": "N",
+"p": "Everyone could see it. In class. At lunch. In my yearbook photo."
+},
+{
+"v": "N",
+"p": "I tried hats, hoodies, even a giant sombrero. Everyone still knew."
+},
+{
+"v": "N",
+"p": "So I begged my math teacher for a retake."
+},
+{
+"v": "N",
+"p": "He sighed, and took off his hat."
+},
+{
+"v": "N",
+"p": "His number was three."
+},
+{
+"v": "N",
+"p": "He'd hidden it for twenty years."
+},
+{
+"v": "C",
+"p": "I failed my own test."
+},
+{
+"v": "N",
+"p": "So, what number would float over your head?"
+}
+]
+}
