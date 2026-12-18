@@ -24,12 +24,14 @@ Quobble = YouTube channel @Quobble, id UCnbEr70TFLkQG2nh9tN0Gqg, Windsor connect
    URL: `https://raw.githubusercontent.com/jezzetyeet-create/horror-story/quobble-media/<slug>.mp4`; check it returns 200
    (`curl -sI`). If the file is over 95 MB, re-encode with `-crf 24` first (GitHub's limit is 100 MB).
 5. Upload with Windsor: `execute_action`, connector `youtube`, account `201554`, action `upload_video`, params:
-   `video_url`, `title` "<Title> <emoji>" (max 100 chars), `description` (a one-line hook from the story, blank line,
-   "Subscribe for a new story from another world! 🧱", blank line, "#shorts #story #animation #inthisworld"),
-   `tags` ["shorts","story","animation","in this world","kids story"], `category_id` "1", **`made_for_kids` false**
+   `video_url`, `title` = the hook title from STYLE.md (the rule itself + one emoji, under 60 chars, e.g. "Your screen
+   time becomes your age 📱"), `description` (the comment question from the story, blank line, a one-line hook,
+   blank line, "Follow for a new world every day 🌍", blank line, "#shorts #inthisworld #storytime"),
+   `tags` ["shorts","in this world","storytime","animation","what if","story"] plus 1-2 words from the rule (e.g.
+   "screen time"); never "kids". `category_id` "1", **`made_for_kids` false**
    (owner, Dec 15: not made for kids, so comments and reach are not limited), `privacy_status` "public". If Windsor says rate-limited or fails, wait 1 minute and retry ONCE;
    if it still fails, log `"posted": false` (the next run uploads that video first) and tell the owner.
-6. Add the entry to `stories/log.json` (date, slug, title, premise, video_id, url, posted) and commit + push to the
+6. Add the entry to `stories/log.json` (date, slug, title, premise, tone (funny|shocking|emotional), length_s, video_id, url, posted) and commit + push to the
    `quobble` branch with `git -c push.negotiate=true push origin quobble`.
 7. Message the owner (SendUserMessage): title, link, one line about the story. If anything failed, say exactly what.
 
