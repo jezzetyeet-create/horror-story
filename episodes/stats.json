@@ -1,14 +1,14 @@
 {
- "checked_at": "2026-12-15T01:47:04Z",
+ "checked_at": "2026-12-19T22:40:00Z",
  "videos": {
   "JQN0ZAWckow": {
-   "views": 1170,
+   "views": 1175,
    "likes": 18,
    "comments": 3,
    "stayed_pct": 37.4,
    "subs": 4,
    "watch_hours": 3.7,
-   "avg_pct_viewed": 70.2
+   "avg_pct_viewed": 70.0
   },
   "Ht5oVaQDVF0": {
    "views": 401,
@@ -27,7 +27,7 @@
    "watch_hours": 0.8
   },
   "GDwZ6Ax-Efs": {
-   "views": 1049,
+   "views": 1051,
    "likes": 17,
    "comments": 0,
    "avg_pct_viewed": 40.1,
@@ -36,14 +36,14 @@
   },
   "XEzZZ5OgIJU": {
    "views": 678,
-   "likes": 16,
+   "likes": 15,
    "comments": 1,
    "avg_pct_viewed": 50.5,
    "subs": 1,
    "watch_hours": 2.5
   },
   "0OKJ387l7Z0": {
-   "views": 15,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "avg_pct_viewed": 48.9,
@@ -62,7 +62,7 @@
    "views": 272,
    "likes": 5,
    "comments": 0,
-   "avg_pct_viewed": 49.1,
+   "avg_pct_viewed": 48.2,
    "subs": 3,
    "watch_hours": 0.9
   },
@@ -75,15 +75,15 @@
    "watch_hours": 0.1
   },
   "8N4iy1gSFvY": {
-   "views": 20,
+   "views": 22,
    "likes": 0,
    "comments": 0,
-   "avg_pct_viewed": 40.5,
+   "avg_pct_viewed": 37.9,
    "subs": 0,
    "watch_hours": 0.0
   },
   "k92GShdJFYE": {
-   "views": 1302,
+   "views": 1300,
    "likes": 8,
    "comments": 0,
    "avg_pct_viewed": 47.0,
@@ -91,19 +91,43 @@
    "watch_hours": 4.2
   },
   "Sv_nTSwEL1I": {
-   "views": 1049,
+   "views": 1030,
    "likes": 3,
    "comments": 0,
-   "avg_pct_viewed": 42.4,
+   "avg_pct_viewed": 42.5,
    "subs": 2,
    "watch_hours": 1.6
   },
   "4HoXW8BXLn4": {
-   "views": 937,
-   "likes": 10,
+   "views": 1346,
+   "likes": 12,
    "comments": 0,
-   "avg_pct_viewed": 42.3,
+   "avg_pct_viewed": 46.3,
    "subs": 1
+  },
+  "lIv0eSLHhEU": {
+   "views": 193,
+   "likes": 1,
+   "comments": 0,
+   "avg_pct_viewed": 22.8
+  },
+  "IhHmok9jV7c": {
+   "views": 198,
+   "likes": 0,
+   "comments": 0,
+   "avg_pct_viewed": 25.5
+  },
+  "HUIYJvk6erc": {
+   "views": 1252,
+   "likes": 5,
+   "comments": 0,
+   "avg_pct_viewed": 34.1
+  },
+  "aQXCGVkJLvE": {
+   "views": 1044,
+   "likes": 6,
+   "comments": 1,
+   "avg_pct_viewed": 39.6
   }
  },
  "comments": [
@@ -147,7 +171,8 @@
  "channel": {
   "total_subs": 33,
   "checked_at": "2026-12-14T01:46:23Z",
-  "note": "Windsor numbers (avg % viewed; 'stayed to watch' not available in cloud runs; analytics lag a few days)"
+  "note": "Windsor numbers (avg % viewed; 'stayed to watch' not available in cloud runs; analytics lag a few days)",
+  "views_48h": null
  },
  "history": [
   {
@@ -546,6 +571,142 @@
    "views": 937,
    "likes": 10,
    "comments": 0
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "JQN0ZAWckow",
+   "views": 1175,
+   "likes": 18,
+   "comments": 3,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "Ht5oVaQDVF0",
+   "views": 401,
+   "likes": 9,
+   "comments": 1,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "OwwrKcGYNbg",
+   "views": 392,
+   "likes": 4,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "GDwZ6Ax-Efs",
+   "views": 1051,
+   "likes": 17,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "XEzZZ5OgIJU",
+   "views": 678,
+   "likes": 15,
+   "comments": 1,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "0OKJ387l7Z0",
+   "views": 14,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "dECTh57039M",
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "SF5I18MRllo",
+   "views": 272,
+   "likes": 5,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "ux-2TS_bPzs",
+   "views": 48,
+   "likes": 2,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "8N4iy1gSFvY",
+   "views": 22,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "k92GShdJFYE",
+   "views": 1300,
+   "likes": 8,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "4HoXW8BXLn4",
+   "views": 1346,
+   "likes": 12,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "lIv0eSLHhEU",
+   "views": 193,
+   "likes": 1,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "IhHmok9jV7c",
+   "views": 198,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "HUIYJvk6erc",
+   "views": 1252,
+   "likes": 5,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "aQXCGVkJLvE",
+   "views": 1044,
+   "likes": 6,
+   "comments": 1,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "video_id": "Sv_nTSwEL1I",
+   "views": 1030,
+   "likes": 3,
+   "comments": 0,
+   "stayed_pct": null
   }
  ]
 }

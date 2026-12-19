@@ -1,5 +1,5 @@
 {
- "next_action": "Three Shorts wait to upload (Dec 21, 22, 23). The calendar is filled through Dec 20. A Quobble upload earlier in the day uses up the one daily slot, so decide: upgrade Windsor, or run this task first after 3 AM Havana.",
+ "next_action": "Calendar runs out after Dec 20 (6 PM). Three finished Shorts are waiting. Every day this week Quobble used the one shared Windsor upload first. Decide: upgrade Windsor, give horror the upload on some days, or move this task to just after 3 AM Havana (before Quobble runs).",
  "activity": [
   {
    "at": "2026-11-30",
@@ -56,6 +56,10 @@
   {
    "at": "2026-12-14",
    "what": "Made “Don't Press Play” (new sleep-recorder scene). “The Big Grey Man” was refused: the connector's 1 upload a day, shared by the whole account, had already gone to a Quobble video. Three horror Shorts now wait to upload."
+  },
+  {
+   "at": "2026-12-19",
+   "what": "Made nothing and uploaded nothing: a Quobble video had already used today's single Windsor upload at 2:58 PM Havana, so “The Big Grey Man” wasn't rebuilt. Only Dec 20 is scheduled; Dec 21 onward is empty while three Shorts wait. Views refreshed."
   }
  ],
  "tips": [
@@ -80,13 +84,13 @@
   {
    "area": "Story mix",
    "tip": "Keep rotating originals, reported legends and “What if” scenarios.",
-   "why": "“What if” (11 Days Awake): 1,049 views, 42% watched, 3 likes. Matches horror on views, weaker on likes. One video is too few to judge.",
+   "why": "“What if” (11 Days Awake): 1,030 views, 42% watched, 3 likes. Horror leaders: Porch Light 1,346, Covered Mirrors 1,300, Kelly Kentucky 1,252. Scenario keeps up on views, trails on likes.",
    "status": "Doing it"
   },
   {
    "area": "Titles",
    "tip": "Lean on situation titles (“He Met the Smiling Man at 2AM…”, “The Note Said…”) over question titles.",
-   "why": "Covered Mirrors (1,305 views), Don't Open the Door (1,169) and Smiling Man (1,045) lead. The first “What if” video has 890 views so far, so question titles are not a clear problem.",
+   "why": "Rule titles lead: Porch Light (1,346), Covered Mirrors (1,300), Don't Open the Door (1,175, 70% watched). The question title (Hat Man) has 14 views.",
    "status": "Measuring"
   },
   {
@@ -115,15 +119,7 @@
   }
  ],
  "pace": [
-  {
-   "step": "Now: 1 a day",
-   "when": "While uploads are limited to 1 a day",
-   "why": "Backlog is 6 days (Dec 15–20), 3 more are built, and the daily upload is shared with Quobble."
-  },
-  {
-   "step": "2 a day (12 PM + 6 PM)",
-   "when": "Only if the upload limit is lifted and the backlog stays 7+ days",
-   "why": "Backlog is under 7 days and uploads are blocked by the daily limit."
-  }
+  "Keep 1 a day. Backlog is 1 day (Dec 20), under 3, so 2 a day is not advised.",
+  "The real limit is the 1 upload a day shared with Quobble, not how many videos are made."
  ]
 }
