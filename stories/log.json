@@ -84,5 +84,18 @@
   "posted": true,
   "how": "Windsor upload_video (cloud run)",
   "format": "teen in-this-world"
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "screen-time",
+  "title": "Your screen time becomes your age 📱",
+  "premise": "Your screen time gets added to your age: I'm 15 but my number says 42, little brother 12 -> 31, best friend is 60 in ninth grade, Dad's is 999+. Mom is 40 and her number says 40: she never had time for a phone because she was busy watching us grow up. Tonight I put my phone down and watch her back; ends on 'What would your number be?' looping to the phone-in-hand opening.",
+  "tone": "emotional",
+  "length_s": 21.7,
+  "video_id": "OZ8Kf936DDw",
+  "url": "https://youtube.com/shorts/OZ8Kf936DDw",
+  "posted": true,
+  "how": "Windsor upload_video (cloud run)",
+  "format": "teen in-this-world"
  }
 ]
