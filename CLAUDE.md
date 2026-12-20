@@ -34,6 +34,18 @@ copy another channel's wording, titles or visuals. Owner shared a Zack D. Films 
   `post` filled in. Already-built horror videos in the log still get uploaded first; write no new horror.
 - Compare views/stayed % of the new format against horror in step 6 and tell the owner.
 
+### Style guide from the owner's study of Zack D. Films (Dec 20, weaver-ants Short, ~25K likes)
+Animated, captioned, one clear problem -> solution story. Beats for a "How/Why" Short:
+1. Problem with a close-up and a 2-3 word caption ("can't make silk").
+2. The mechanism step by step, one simple animated action per beat (ants line up and pull leaves together).
+3. The surprising "tool" reveal with a cutaway/diagram (a larva's silk gland).
+4. How it works in one plain image ("like glue").
+5. The result, then end. Short sentences, a fact per line, curiosity title + emoji ("How Ants Build Nests With Baby Silk").
+Also mix in "What would happen if you ate 1,000 bananas"-type scenarios and plain "stories like that".
+Engine: horror scenes (rooms, creatures) don't fit; add NEW simple scene kinds in `engine/` as needed (animals/objects
+close-ups, cutaway diagram, step-by-step timeline) and keep old ones working. No jumpscare, no horror music/sfx.
+Weight: ~50% How/Why nature facts, ~50% What-would-happen-if.
+
 ## 2. Turn it into an episode file
 Write `episodes/<slug>.json` using `episodes/example-dont-open-the-door.json` as the format reference.
 Scene kinds (see `engine/scenes.py`):
