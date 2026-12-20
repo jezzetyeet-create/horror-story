@@ -31,7 +31,7 @@ copy another channel's wording, titles or visuals. Owner shared a Zack D. Films 
 - Use `timeline` scenes (opts: label, step, ticks, stat, stat_note, color) + `face`/`end`; jumpscare only if a twist fits.
 - Reference: `episodes/what-if-no-sleep.json`. `story_type: "scenario"`, title "What Would Happen If ...? #shorts".
 - Keep the other rules: one complete video, voice at 0.15 s, 110-150 words, 45-60 s, no repeats of topics in log.json,
-  `post` filled in. Already-built horror videos in the log still get uploaded first; write no new horror.
+  `post` filled in. Today's single Windsor upload goes to the NEW-format video (earliest empty slot); if it isn't ready, upload the earliest waiting horror video instead. Waiting horror videos follow one per day after new ones. Write no new horror.
 - Compare views/stayed % of the new format against horror in step 6 and tell the owner.
 
 ### Style guide from the owner's study of Zack D. Films (Dec 20, weaver-ants Short, ~25K likes)
