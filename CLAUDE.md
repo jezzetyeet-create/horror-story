@@ -21,28 +21,18 @@ Also any log entry with `"posted": false` was built but not uploaded: rebuild it
 into the earliest empty slot, then update its log entry. Waiting uploads do NOT count toward batch_size: upload all of
 them (as many as YouTube allows today) and still make batch_size new ones.
 
-## 1a. Rotation (owner approved Dec 9: mix formats because horror-only views are low)
-Rotate the next new video through three types by looking at the last entries of `episodes/log.json`:
-`original` horror -> `reported` horror -> `scenario` ("What if you..." / "Could you survive...": a hypothetical told
-step by step with REAL, checkable facts, then a creepy twist). Never repeat the same type twice in a row.
-Scenario videos: use `timeline` scenes (opts: label, step, ticks, stat, stat_note, color), then `face` + `jumpscare` + `end`;
-web-search the facts first, don't name private individuals, title style "What If You ...? #shorts" (`story_type: "scenario"`).
-Reference: `episodes/what-if-no-sleep.json`. Compare scenario views vs horror in step 6 and tell the owner.
-
-## 1. Write a NEW story
-Rules (from the channel owner, do not break them):
-- **Horror only.** Alternate `story_type` between `original` (made-up) and `reported` (a creepy account that people have
-  reported as real: urban legends, alleged encounters, paranormal reports, famous unexplained events).
-  For `reported`: use web search to find a real, publicly documented account; tell it as "reportedly" / "people say";
-  never name private individuals or describe real victims; no real crimes against real people.
-- **One complete story per video.** It must have a clear ending. Never "Part 1", never "to be continued".
-- **Voice starts immediately** (owner, Dec 1): the build starts narration at 0.15 s with the title over it; never add a
-  silent intro.
-- **Actually scary.** Open with a hook in the first sentence (a rule, a time, a warning). Build dread with small wrong
-  details. End on a twist that recontextualizes everything, then the jumpscare. No gore, no harm to children shown on screen.
-- **Length:** 110–150 narrated words, total video 45–60 seconds. The build prints the length; if over 60s, cut words.
-- **No repeats:** the premise, monster type, setting and twist must differ from every entry in `episodes/log.json`.
-  Vary the main character (age/skin/hair/shirt), the creature kind/outfit/eye color and the scene kinds used.
+## 1. NEW FORMAT (owner, Dec 20: horror views are low; switch to educational "What would happen if...")
+Every new video is a `scenario`: "What would happen if you/a man ...?" told step by step with REAL, checkable facts
+(web-search first, cite nothing false, no named private individuals), in the style of popular "what if" explainer
+channels (e.g. Zack D. Films): big curious hook in the first sentence, escalating stages with numbers (timeline cards:
+hour 1, hour 6, day 2...), a surprising fact near the end, a clear final answer. Take the structure and pacing, never
+copy another channel's wording, titles or visuals. Topics: body/science/space/food/extreme-experiment questions
+(e.g. 1,000 hot dogs, never blinking, no gravity for a day). Creepy twist is optional, never gore.
+- Use `timeline` scenes (opts: label, step, ticks, stat, stat_note, color) + `face`/`end`; jumpscare only if a twist fits.
+- Reference: `episodes/what-if-no-sleep.json`. `story_type: "scenario"`, title "What Would Happen If ...? #shorts".
+- Keep the other rules: one complete video, voice at 0.15 s, 110-150 words, 45-60 s, no repeats of topics in log.json,
+  `post` filled in. Already-built horror videos in the log still get uploaded first; write no new horror.
+- Compare views/stayed % of the new format against horror in step 6 and tell the owner.
 
 ## 2. Turn it into an episode file
 Write `episodes/<slug>.json` using `episodes/example-dont-open-the-door.json` as the format reference.
