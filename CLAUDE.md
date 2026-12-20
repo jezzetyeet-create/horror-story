@@ -26,7 +26,7 @@ Every new video is a `scenario`: "What would happen if you/a man ...?" told step
 (web-search first, cite nothing false, no named private individuals), in the style of popular "what if" explainer
 channels (e.g. Zack D. Films): big curious hook in the first sentence, escalating stages with numbers (timeline cards:
 hour 1, hour 6, day 2...), a surprising fact near the end, a clear final answer. Take the structure and pacing, never
-copy another channel's wording, titles or visuals. Topics: body/science/space/food/extreme-experiment questions
+copy another channel's wording, titles or visuals. Owner shared a Zack D. Films Short titled "How Ants Build Nests With Baby Silk 😮": short, surprising "How/Why" nature and animal facts also fit; mix them with "What would happen if" (about 1 in 2), always real, checkable facts, emoji at the end of the title is fine. Topics: animals/nature/body/science/space/food/extreme-experiment questions
 (e.g. 1,000 hot dogs, never blinking, no gravity for a day). Creepy twist is optional, never gore.
 - Use `timeline` scenes (opts: label, step, ticks, stat, stat_note, color) + `face`/`end`; jumpscare only if a twist fits.
 - Reference: `episodes/what-if-no-sleep.json`. `story_type: "scenario"`, title "What Would Happen If ...? #shorts".
