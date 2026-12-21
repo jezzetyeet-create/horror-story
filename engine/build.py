@@ -42,7 +42,7 @@ def timeline(ep, durs):
         if kind == "end": dur = max(dur, 2.2)
         out.append(dict(i=i, kind=kind, text=sc.get("text", ""), opts=sc.get("opts", {}), fx=sc.get("fx", []),
                         sfx=sc.get("sfx", []), echo=sc.get("echo", False), start=t, lead=lead, speech=d, dur=dur,
-                        hero=ep.get("hero", {"age": "kid"}), title=ep["title"]))
+                        hero=ep.get("hero", {"age": "kid"}), title=ep["title"], music=ep.get("music")))
         t += dur
     return out
 
@@ -122,6 +122,12 @@ def mix_audio(TL, outdir):
     mix = (0.05*np.sin(2*np.pi*55*t) + 0.035*np.sin(2*np.pi*82.4*t + 0.5*np.sin(2*np.pi*0.1*t)) + 0.02*np.sin(2*np.pi*116.5*t))
     mix *= 0.7 + 0.3*np.sin(2*np.pi*0.07*t)
     mix += lp(rng.normal(0, 1, N), 500)*(0.25 + 0.2*np.sin(2*np.pi*0.13*t))*0.12
+    if TL[0].get("music") == "soft":  # light plucked loop for how/why videos, no horror drone
+        mix = np.zeros(N); tt = np.arange(int(0.6*SR))/SR
+        for k, at in enumerate(np.arange(0, total, 0.36)):
+            f0 = (262, 330, 392, 523, 440, 392, 330, 294)[k % 8]
+            note = 0.07*(np.sin(2*np.pi*f0*tt) + 0.3*np.sin(4*np.pi*f0*tt))*np.exp(-tt*9)*np.minimum(1, tt/0.005)
+            i = int(at*SR); j = min(N, i+len(note)); mix[i:j] += note[:j-i]
 
     def add(sig, at, g=1.0):
         i = int(at*SR); j = min(N, i+len(sig))

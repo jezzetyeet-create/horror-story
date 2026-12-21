@@ -1,0 +1,140 @@
+{
+ "title": "FROZEN ALIVE",
+ "slug": "how-frogs-freeze",
+ "story_type": "scenario",
+ "voice": "am_onyx",
+ "speed": 0.95,
+ "music": "soft",
+ "scenes": [
+  {
+   "kind": "frog",
+   "text": "This frog is about to freeze solid. And in spring, it will hop away.",
+   "opts": {
+    "mode": "freeze",
+    "season": "winter"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "When winter comes, the wood frog just hides under some leaves.",
+   "opts": {
+    "mode": "hide",
+    "season": "fall",
+    "note": "WOOD FROG"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "Then the ice creeps in. It forms under its skin and around its organs.",
+   "opts": {
+    "mode": "cut",
+    "ice": 1.0,
+    "label": "ICE"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "Its breathing stops. Then its heart stops.",
+   "opts": {
+    "mode": "cut",
+    "ice": 1.0,
+    "heart": "stops",
+    "label": "NO HEARTBEAT"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "So why doesn't it die? The secret is its liver.",
+   "opts": {
+    "mode": "cut",
+    "ice": 1.0,
+    "heart": "off",
+    "label": "LIVER"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "As it freezes, the liver floods the body with sugar.",
+   "opts": {
+    "mode": "cut",
+    "ice": 1.0,
+    "heart": "off",
+    "sugar": true,
+    "label": "SUGAR RUSH"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "That sugar works like antifreeze, helping keep ice out of its cells.",
+   "opts": {
+    "mode": "cell"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "In Alaska, these frogs can stay frozen for up to eight months a year.",
+   "opts": {
+    "mode": "stat",
+    "stat": "8",
+    "note": "MONTHS FROZEN",
+    "label": "ALASKA"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "In lab tests, some survived minus sixteen degrees Celsius.",
+   "opts": {
+    "mode": "stat",
+    "stat": "-16°C",
+    "note": "AND SURVIVED",
+    "label": "LAB TEST"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "Then spring arrives, and it thaws from the inside out.",
+   "opts": {
+    "mode": "thaw",
+    "season": "spring",
+    "note": "SPRING"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "First the heart starts. Then the brain. Then the legs.",
+   "opts": {
+    "mode": "cut",
+    "heart": "starts",
+    "label": "REBOOT"
+   }
+  },
+  {
+   "kind": "frog",
+   "text": "And nobody yet knows what restarts that heart.",
+   "opts": {
+    "mode": "hop",
+    "season": "spring"
+   }
+  },
+  {
+   "kind": "nature_end",
+   "text": "",
+   "opts": {
+    "cta": "Follow for more wild facts"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "How This Frog Freezes Solid And Survives 🐸 #shorts",
+  "caption": "This frog freezes solid and hops away in spring 🐸❄️ #animals #nature #frog #science #facts #shorts",
+  "description": "How does a wood frog freeze solid and survive? Its heart stops, its liver floods the body with sugar, and in spring it thaws from the inside out. Facts: US National Park Service and Costanzo et al., PLoS ONE (2015).",
+  "hashtags": [
+   "animals",
+   "nature",
+   "frog",
+   "science",
+   "facts",
+   "shorts"
+  ]
+ }
+}

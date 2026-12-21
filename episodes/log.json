@@ -301,7 +301,7 @@
   "setting": "misty mountain summit with cairn (new 'summit' scene)",
   "twist": "Skeptics say it's your own shadow on the fog, but a shadow doesn't keep walking after you stop",
   "posted": false,
-  "planned_for": "2026-12-21 18:00",
+  "planned_for": "2026-12-22 18:00",
   "youtube": "not uploaded: Windsor limit 1 upload/day",
   "upload_note": "2026-12-13 run: refused, daily upload used by Don't Knock Back | 2026-12-14 run: refused, team's 1 upload/day already used at 21:03 UTC by a Quobble video | 2026-12-15 run: refused, Windsor 1 upload/day already used today (not retried) | 2026-12-16 run: refused, Windsor 1 upload/day already used (not retried) | 2026-12-17 run: refused, Windsor 1 upload/day already used (not retried) | 2026-12-18 run: refused, Windsor 1 upload/day already used (not retried) | 2026-12-19 run (00:40 UTC Dec 20): refused, Windsor 1 upload/day already used by Quobble upload at 19:58 UTC (not retried)"
  },
@@ -315,7 +315,7 @@
   "setting": "underground ice cave (new 'cave' scene with tally marks), timeline cards",
   "twist": "Your wall already has thirty tally marks in your handwriting, and someone has been adding to them",
   "posted": false,
-  "planned_for": "2026-12-22 18:00",
+  "planned_for": "2026-12-23 18:00",
   "youtube": "not uploaded: Windsor limit 1 upload/day"
  },
  {
@@ -328,7 +328,22 @@
   "setting": "locked bedroom, sleep-recorder app (new 'recorder' scene)",
   "twist": "The thing says to wait until she plays it back: she'll be sitting on the bed with her feet on the floor",
   "posted": false,
-  "planned_for": "2026-12-23 18:00",
+  "planned_for": "2026-12-24 18:00",
   "youtube": "not uploaded: Windsor limit 1 upload/day"
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "how-frogs-freeze",
+  "title": "FROZEN ALIVE",
+  "story_type": "scenario",
+  "premise": "How a wood frog freezes solid and survives: heart stops, liver floods it with sugar, thaws heart first",
+  "creature": "wood frog",
+  "setting": "leaf litter, snow, body and cell diagrams (new 'frog' scenes), spring",
+  "twist": "Nobody yet knows what restarts its heart",
+  "posted": "scheduled",
+  "scheduled_for": "2026-12-21 18:00",
+  "video_id": "lH6QrHPyBO8",
+  "url": "https://www.youtube.com/watch?v=lH6QrHPyBO8",
+  "youtube": "YouTube Short, scheduled public 2026-12-21 18:00: https://youtube.com/shorts/lH6QrHPyBO8"
  }
 ]
