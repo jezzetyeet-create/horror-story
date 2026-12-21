@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T22:40:00Z",
+ "checked_at": "2026-12-21T08:50:00Z",
  "videos": {
   "JQN0ZAWckow": {
    "views": 1175,
@@ -51,10 +51,10 @@
    "watch_hours": 0.0
   },
   "dECTh57039M": {
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "comments": 0,
-   "avg_pct_viewed": 85.5,
+   "avg_pct_viewed": 76.4,
    "subs": 0,
    "watch_hours": 0.0
   },
@@ -103,31 +103,42 @@
    "likes": 12,
    "comments": 0,
    "avg_pct_viewed": 46.3,
-   "subs": 1
+   "subs": 3
   },
   "lIv0eSLHhEU": {
    "views": 193,
    "likes": 1,
    "comments": 0,
-   "avg_pct_viewed": 22.8
+   "avg_pct_viewed": 22.8,
+   "subs": 0
   },
   "IhHmok9jV7c": {
    "views": 198,
    "likes": 0,
    "comments": 0,
-   "avg_pct_viewed": 25.5
+   "avg_pct_viewed": 25.5,
+   "subs": 0
   },
   "HUIYJvk6erc": {
-   "views": 1252,
+   "views": 1243,
    "likes": 5,
    "comments": 0,
-   "avg_pct_viewed": 34.1
+   "avg_pct_viewed": 34.1,
+   "subs": 0
   },
   "aQXCGVkJLvE": {
-   "views": 1044,
-   "likes": 6,
+   "views": 1187,
+   "likes": 9,
    "comments": 1,
-   "avg_pct_viewed": 39.6
+   "avg_pct_viewed": 39.2,
+   "subs": 1
+  },
+  "6Nq6AyCKHqw": {
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "avg_pct_viewed": 29.3,
+   "subs": 0
   }
  },
  "comments": [
@@ -705,6 +716,150 @@
    "video_id": "Sv_nTSwEL1I",
    "views": 1030,
    "likes": 3,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "JQN0ZAWckow",
+   "views": 1175,
+   "likes": 18,
+   "comments": 3,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "Ht5oVaQDVF0",
+   "views": 401,
+   "likes": 9,
+   "comments": 1,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "OwwrKcGYNbg",
+   "views": 392,
+   "likes": 4,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "GDwZ6Ax-Efs",
+   "views": 1051,
+   "likes": 17,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "XEzZZ5OgIJU",
+   "views": 678,
+   "likes": 15,
+   "comments": 1,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "0OKJ387l7Z0",
+   "views": 14,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "dECTh57039M",
+   "views": 13,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "SF5I18MRllo",
+   "views": 272,
+   "likes": 5,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "ux-2TS_bPzs",
+   "views": 48,
+   "likes": 2,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "8N4iy1gSFvY",
+   "views": 22,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "k92GShdJFYE",
+   "views": 1300,
+   "likes": 8,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "Sv_nTSwEL1I",
+   "views": 1030,
+   "likes": 3,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "4HoXW8BXLn4",
+   "views": 1346,
+   "likes": 12,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "lIv0eSLHhEU",
+   "views": 193,
+   "likes": 1,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "IhHmok9jV7c",
+   "views": 198,
+   "likes": 0,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "HUIYJvk6erc",
+   "views": 1243,
+   "likes": 5,
+   "comments": 0,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "aQXCGVkJLvE",
+   "views": 1187,
+   "likes": 9,
+   "comments": 1,
+   "stayed_pct": null
+  },
+  {
+   "at": "2026-12-21T08:50:00Z",
+   "video_id": "6Nq6AyCKHqw",
+   "views": 5,
+   "likes": 0,
    "comments": 0,
    "stayed_pct": null
   }

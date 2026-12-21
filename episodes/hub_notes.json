@@ -1,5 +1,5 @@
 {
- "next_action": "Calendar runs out after Dec 20 (6 PM). Three finished Shorts are waiting. Every day this week Quobble used the one shared Windsor upload first. Decide: upgrade Windsor, give horror the upload on some days, or move this task to just after 3 AM Havana (before Quobble runs).",
+ "next_action": "Today (Dec 21, 6 PM) is filled. Three finished Shorts wait and only 1 upload a day is allowed, shared with Quobble. Decide whether to upgrade Windsor. Without it, the waiting three only go out if they take the daily upload instead of a new video.",
  "activity": [
   {
    "at": "2026-11-30",
@@ -60,6 +60,10 @@
   {
    "at": "2026-12-19",
    "what": "Made nothing and uploaded nothing: a Quobble video had already used today's single Windsor upload at 2:58 PM Havana, so “The Big Grey Man” wasn't rebuilt. Only Dec 20 is scheduled; Dec 21 onward is empty while three Shorts wait. Views refreshed."
+  },
+  {
+   "at": "2026-12-21",
+   "what": "Made the first nature “How” Short, “How This Frog Freezes Solid And Survives” (new frog and diagram scenes), and scheduled it for Dec 21, 6 PM. Three older Shorts still wait to upload. Views refreshed."
   }
  ],
  "tips": [
@@ -83,9 +87,9 @@
   },
   {
    "area": "Story mix",
-   "tip": "Keep rotating originals, reported legends and “What if” scenarios.",
-   "why": "“What if” (11 Days Awake): 1,030 views, 42% watched, 3 likes. Horror leaders: Porch Light 1,346, Covered Mirrors 1,300, Kelly Kentucky 1,252. Scenario keeps up on views, trails on likes.",
-   "status": "Doing it"
+   "tip": "Mix “How/Why” nature facts with “What would happen if” videos (your choice, Dec 20).",
+   "why": "Old “What if” (11 Days Awake): 1,030 views, 42% watched, 3 likes. Horror leaders: Porch Light 1,346, Covered Mirrors 1,300, Kelly Kentucky 1,243. The first video in the new style goes public Dec 21.",
+   "status": "Measuring"
   },
   {
    "area": "Titles",
@@ -108,8 +112,8 @@
   {
    "area": "Upload time",
    "tip": "Run the daily task shortly after 3 AM Havana time, when the YouTube quota resets.",
-   "why": "The upload connector's daily YouTube quota was used up at 8:40 PM on Dec 3.",
-   "status": "Waiting for your OK"
+   "why": "The 3:30 AM Havana run on Dec 21 uploaded fine: it came after the limit reset and before Quobble's upload.",
+   "status": "Doing it"
   },
   {
    "area": "Upload limit",
@@ -119,7 +123,7 @@
   }
  ],
  "pace": [
-  "Keep 1 a day. Backlog is 1 day (Dec 20), under 3, so 2 a day is not advised.",
-  "The real limit is the 1 upload a day shared with Quobble, not how many videos are made."
+  "Keep 1 a day. Only today (Dec 21) is filled, so 2 a day is not advised.",
+  "The real limit is the 1 upload a day shared with Quobble."
  ]
 }
