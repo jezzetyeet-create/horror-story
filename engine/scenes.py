@@ -891,3 +891,5 @@ SCENES = dict(exterior=exterior, room=room, door=door, window=window, phone=phon
               monitor=monitor, elevator=elevator, cab=cab, mirror=mirror, tracks=tracks, timeline=timeline, ice=ice, summit=summit, cave=cave, recorder=recorder)
 from .nature import frog_scene, nature_end
 SCENES.update(frog=frog_scene, nature_end=nature_end)
+from .pop import pop, pop_end
+SCENES.update(pop=pop, pop_end=pop_end)

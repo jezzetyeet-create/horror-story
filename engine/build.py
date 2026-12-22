@@ -36,10 +36,10 @@ def timeline(ep, durs):
     for i, (sc, d) in enumerate(zip(ep["scenes"], durs)):
         kind = sc["kind"]
         lead = sc.get("lead", 0.15 if i == 0 else 0.0)  # voice starts at once; title overlays the first line
-        gap = sc.get("gap", 0.7)
+        gap = sc.get("gap", 0.12 if kind in ("pop", "pop_end") else 0.7)
         if kind == "door": gap = max(gap, 0.4 + 0.6*sc.get("opts", {}).get("knocks", 0))
         dur = FIXED.get(kind, lead + d + gap) if not d else lead + d + gap
-        if kind == "end": dur = max(dur, 2.2)
+        if kind in ("end", "pop_end"): dur = max(dur, 2.2)
         out.append(dict(i=i, kind=kind, text=sc.get("text", ""), opts=sc.get("opts", {}), fx=sc.get("fx", []),
                         sfx=sc.get("sfx", []), echo=sc.get("echo", False), start=t, lead=lead, speech=d, dur=dur,
                         hero=ep.get("hero", {"age": "kid"}), title=ep["title"], music=ep.get("music")))
@@ -92,6 +92,14 @@ def frame(sc, t, n, total_t):
         g = np.random.default_rng(n).integers(0, 255, (H//6, W//6), dtype=np.uint8)
         st = Image.fromarray(g, "L").resize((W, H), Image.NEAREST).convert("RGBA"); st.putalpha(50)
         img.alpha_composite(st)
+    POP = sc["kind"] in ("pop", "pop_end")
+    if POP:
+        from .pop import pop_caption
+        img.alpha_composite(A.vignette(60))
+        pop_caption(img, sc, t)
+        rgb = img.convert("RGB")
+        if t < 0.1 and sc["i"] > 0: rgb = Image.blend(Image.new("RGB", (W, H), (255, 255, 255)), rgb, t/0.1)
+        return rgb
     if sc["i"] == 0 and t < sc["lead"] + 1.2:
         title_card(img, sc["title"], int(255*min(1, (sc["lead"] + 1.2 - t)/0.4)), 560)
     img.alpha_composite(A.vignette())
@@ -129,6 +137,21 @@ def mix_audio(TL, outdir):
             note = 0.07*(np.sin(2*np.pi*f0*tt) + 0.3*np.sin(4*np.pi*f0*tt))*np.exp(-tt*9)*np.minimum(1, tt/0.005)
             i = int(at*SR); j = min(N, i+len(note)); mix[i:j] += note[:j-i]
 
+    if TL[0].get("music") == "upbeat":  # bouncy bass + pluck arpeggio + hat at 124 bpm
+        mix = np.zeros(N); beat = 60/124; tt = np.arange(int(0.5*SR))/SR
+        prog = [(98, (392, 494, 587)), (110, (440, 523, 659)), (87.3, (349, 440, 523)), (98, (392, 494, 587))]
+        for bar, at0 in enumerate(np.arange(0, total, beat*4)):
+            root, ch = prog[bar % 4]
+            for q in range(8):
+                at = at0 + q*beat/2; i = int(at*SR)
+                if i >= N: break
+                if q % 2 == 0:
+                    b = 0.16*np.sin(2*np.pi*root*tt)*np.exp(-tt*6)
+                    j = min(N, i+len(b)); mix[i:j] += b[:j-i]
+                f0 = ch[q % 3]; pl = 0.045*(np.sin(2*np.pi*f0*tt) + 0.4*np.sin(4*np.pi*f0*tt))*np.exp(-tt*11)*np.minimum(1, tt/0.004)
+                j = min(N, i+len(pl)); mix[i:j] += pl[:j-i]
+                if q % 2 == 1:
+                    h = lp(rng.normal(0, 1, len(tt)), 9000)*np.exp(-tt*60)*0.05; j = min(N, i+len(h)); mix[i:j] += h[:j-i]
     def add(sig, at, g=1.0):
         i = int(at*SR); j = min(N, i+len(sig))
         if i < N: mix[i:j] += g*sig[:j-i]
@@ -170,6 +193,12 @@ def mix_audio(TL, outdir):
         return out
     def thunder():
         n = int(3*SR); e, tt = env(n, 0.02, 1.2); return lp(rng.normal(0, 1, n), 150)*e*1.2
+    def popsnd():
+        n = int(0.16*SR); tt = np.arange(n)/SR; f = 380 + 900*tt/0.16
+        return 0.35*np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-tt*28)
+    def whoosh():
+        n = int(0.3*SR); tt = np.arange(n)/SR
+        return 0.28*lp(rng.normal(0, 1, n), 3000)*np.sin(np.pi*tt/0.3)**2
     def static(d):
         return rng.normal(0, 1, int(d*SR))*0.05
 
@@ -184,6 +213,11 @@ def mix_audio(TL, outdir):
             add(v, base + sc["lead"])
         for kt in knock_times(sc) if sc["kind"] in ("door", "ice") else []: add(knock(), base + kt, 0.9)
         if sc["kind"] == "jumpscare": add(hit(), base + 0.05, 1.0)
+        if sc["kind"] in ("pop", "pop_end"):
+            if sc["i"] > 0: add(whoosh(), base - 0.05, 0.8)
+            o = sc["opts"]
+            for it in o.get("items", []): add(popsnd(), base + it.get("at", 0.0), 0.7)
+            if o.get("big"): add(popsnd(), base + o["big"].get("at", 0.0), 0.9)
         for s in sc["sfx"]:
             name, _, when = s.partition("@")
             at = base + (sc["lead"] + float(when)*sc["speech"] if when else sc["lead"])
