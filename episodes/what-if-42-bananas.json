@@ -1,0 +1,197 @@
+{
+ "title": "42 BANANAS",
+ "slug": "what-if-42-bananas",
+ "story_type": "scenario",
+ "voice": "am_onyx",
+ "speed": 0.95,
+ "music": "soft",
+ "scenes": [
+  {
+   "kind": "timeline",
+   "text": "What would happen if you ate forty-two bananas in one sitting?",
+   "opts": {
+    "label": "42 BANANAS",
+    "step": 1.0,
+    "ticks": [
+     "1",
+     "11",
+     "42"
+    ],
+    "stat": "42",
+    "stat_note": "bananas, one sitting",
+    "color": [
+     250,
+     200,
+     40
+    ],
+    "pulse": true
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "One banana has about four hundred twenty milligrams of potassium. Your heart needs it for every beat.",
+   "opts": {
+    "label": "1 BANANA",
+    "step": 0.0,
+    "ticks": [
+     "1",
+     "11",
+     "42"
+    ],
+    "stat": "420 mg",
+    "stat_note": "of potassium",
+    "color": [
+     250,
+     200,
+     40
+    ],
+    "pulse": true
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "Health authorities suggest about forty-seven hundred milligrams a day. That is eleven bananas.",
+   "opts": {
+    "label": "11 BANANAS",
+    "step": 0.5,
+    "ticks": [
+     "1",
+     "11",
+     "42"
+    ],
+    "stat": "11",
+    "stat_note": "bananas = a full day",
+    "color": [
+     250,
+     200,
+     40
+    ],
+    "pulse": true
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "Eat all eleven? Fine. Your kidneys just send the extra out.",
+   "opts": {
+    "label": "STILL FINE",
+    "step": 0.5,
+    "ticks": [
+     "1",
+     "11",
+     "42"
+    ],
+    "stat": "OK",
+    "stat_note": "kidneys filter it",
+    "color": [
+     80,
+     200,
+     120
+    ],
+    "pulse": true
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "Keep going. Some estimates put the upper safe limit around eighteen grams a day. About forty-two bananas.",
+   "opts": {
+    "label": "42 BANANAS",
+    "step": 1.0,
+    "ticks": [
+     "1",
+     "11",
+     "42"
+    ],
+    "stat": "18 g",
+    "stat_note": "estimated upper limit",
+    "color": [
+     255,
+     150,
+     40
+    ],
+    "pulse": true
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "Here is the surprise. Healthy kidneys flush out about ninety-five percent of the potassium you eat, fast.",
+   "opts": {
+    "label": "KIDNEYS",
+    "step": 1.0,
+    "ticks": [
+     "1",
+     "11",
+     "42"
+    ],
+    "stat": "95%",
+    "stat_note": "sent back out",
+    "color": [
+     80,
+     200,
+     120
+    ],
+    "pulse": true
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "Your stomach would quit first. Forty-two bananas is about five kilos of fruit.",
+   "opts": {
+    "label": "STOMACH",
+    "step": 1.0,
+    "ticks": [
+     "1",
+     "11",
+     "42"
+    ],
+    "stat": "5 kg",
+    "stat_note": "of bananas",
+    "color": [
+     255,
+     150,
+     40
+    ],
+    "pulse": true
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "The real danger is kidney failure or potassium supplements, when the extra can't leave and the heartbeat suffers.",
+   "opts": {
+    "label": "REAL RISK",
+    "step": 1.0,
+    "ticks": [
+     "1",
+     "11",
+     "42"
+    ],
+    "stat": "!",
+    "stat_note": "when potassium can't leave",
+    "color": [
+     230,
+     60,
+     60
+    ],
+    "pulse": true
+   }
+  },
+  {
+   "kind": "end",
+   "text": "",
+   "opts": {
+    "cta": "Follow for more wild facts"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "What Would Happen If You Ate 42 Bananas? 🍌 #shorts",
+  "caption": "What happens if you eat 42 bananas in one sitting? 🍌 #whatif #bananas #science #facts #shorts",
+  "description": "What would happen if you ate 42 bananas in one sitting? About 420 mg of potassium each, kidneys clear roughly 95% quickly, and the real risk is for people with kidney problems or on potassium supplements. Estimates vary with body size and health. Source: Cosmos Magazine.",
+  "hashtags": [
+   "whatif",
+   "bananas",
+   "science",
+   "facts",
+   "shorts"
+  ]
+ }
+}
