@@ -127,13 +127,14 @@ def _torso():
 @lru_cache(None)
 def _head(expr, look, blink, talk):
     w, h = 400, 400
-    base = inflate(mask(w, h, lambda d, s: d.ellipse([14*s, 14*s, 386*s, 386*s], fill=255)), SKIN, blur=70, gloss=0.45)
+    SK = (178, 226, 150) if expr == "sick" else SKIN
+    base = inflate(mask(w, h, lambda d, s: d.ellipse([14*s, 14*s, 386*s, 386*s] if expr != "stuffed" else [4*s, 14*s, 396*s, 386*s], fill=255)), SK, blur=70, gloss=0.45)
     d = ImageDraw.Draw(base, "RGBA")
     lx = {"l": -10, "c": 0, "r": 10}[look]
     for ex in (140, 262):
         d.ellipse([ex-46, 150-54, ex+46, 150+54], fill=(255, 255, 255, 255), outline=(60, 40, 40, 255), width=3)
         if blink:
-            d.rectangle([ex-48, 140, ex+48, 160], fill=SKIN + (255,)); d.line([ex-44, 152, ex+44, 152], fill=(50, 30, 30, 255), width=7)
+            d.rectangle([ex-48, 140, ex+48, 160], fill=SK + (255,)); d.line([ex-44, 152, ex+44, 152], fill=(50, 30, 30, 255), width=7)
         else:
             pr = 30 if expr in ("shock", "worry") else 26
             d.ellipse([ex+lx-pr, 156-pr, ex+lx+pr, 156+pr], fill=(32, 22, 30, 255)); d.ellipse([ex+lx-11, 144, ex+lx+3, 158], fill=(255, 255, 255, 255))
@@ -145,6 +146,13 @@ def _head(expr, look, blink, talk):
     else:
         d.line([88, by+4, 176, by-6], fill=(70, 40, 30, 255), width=12); d.line([224, by-6, 312, by+4], fill=(70, 40, 30, 255), width=12)
     my = 292
+    if expr == "stuffed":
+        d.ellipse([60, 200, 190, 330], fill=(255, 190, 120, 90)); d.ellipse([210, 200, 340, 330], fill=(255, 190, 120, 90))
+        d.line([170, my+6, 232, my+6], fill=(90, 24, 40, 255), width=10)
+        d.ellipse([84, 236, 132, 272], fill=(255, 130, 130, 70)); return base
+    if expr == "sick":
+        d.arc([150, my, 250, my+40], 200, 340, fill=(60, 90, 40, 255), width=9)
+        d.ellipse([84, 236, 132, 272], fill=(255, 130, 130, 0)); return base
     open_ = {0: 0, 1: 22, 2: 40}[talk] + (46 if expr == "shock" else 0)
     if expr == "shock" or open_ > 10:
         rw = 40 if expr == "shock" else 52
@@ -164,7 +172,7 @@ def _paste_rot(img, spr, pivot, dest, ang):
     c = c.rotate(ang, resample=Image.BICUBIC)
     img.alpha_composite(c, (int(dest[0] - r), int(dest[1] - r)))
 
-def draw_char(img, x, gy, scale, t, expr="happy", look="c", talk=False, pose="idle", flip=False):
+def draw_char(img, x, gy, scale, t, expr="happy", look="c", talk=False, pose="idle", flip=False, belly=1.0, hold=None):
     s = scale; bounce = math.sin(t*6.5)*(7 if pose == "idle" else 3)
     jump = abs(math.sin(t*7))*90*s if pose == "jump" else 0
     shake = math.sin(t*50)*9*s if pose == "shake" else 0
@@ -174,19 +182,26 @@ def draw_char(img, x, gy, scale, t, expr="happy", look="c", talk=False, pose="id
     for dx in (-60, 60):
         l = _limb(70, 150, PANTS); l = l.resize((int(70*s), int(150*s)), Image.LANCZOS); img.alpha_composite(l, (int(x + dx*s - l.width/2), int(gy - l.height)))
     tor = _torso(); ty = gy - 120*s - 300*s + bounce*0.4*s
-    torso = tor.resize((int(300*s), int(330*s*(1 + 0.012*math.sin(t*6.5)))), Image.LANCZOS); img.alpha_composite(torso, (int(x - torso.width/2), int(ty)))
+    torso = tor.resize((int(300*s*belly), int(330*s*(1 + 0.35*(belly-1))*(1 + 0.012*math.sin(t*6.5)))), Image.LANCZOS); img.alpha_composite(torso, (int(x - torso.width/2), int(ty)))
+    ax = 138*s*belly**0.85
     arm = _limb(64, 230, SKIN).resize((int(64*s), int(230*s)), Image.LANCZOS)
     wave = (-130 + 25*math.sin(t*10)) if pose == "wave" else (-35 + 8*math.sin(t*3))
     cheer = (-165 + 10*math.sin(t*9)) if pose == "jump" else None
     shp = (int(arm.width/2), int(arm.width/2))
-    _paste_rot(img, arm, shp, (x - 138*s, ty + 60*s), (cheer if cheer else 28 - 8*math.sin(t*3)))
-    _paste_rot(img, arm, shp, (x + 138*s, ty + 60*s), (-cheer if cheer else wave if pose == "wave" else -28 + 8*math.sin(t*3)))
+    _paste_rot(img, arm, shp, (x - ax, ty + 60*s), (cheer if cheer else 28 - 8*math.sin(t*3)))
+    _paste_rot(img, arm, shp, (x + ax, ty + 60*s), (-cheer if cheer else wave if pose == "wave" else -28 + 8*math.sin(t*3)))
     blink = ((t + 0.4) % 3.3) < 0.12
-    tk = (int(t*9) % 3) if talk else 0
+    tk = (int(t*9) % 3) if (talk or hold) else 0
     head = _head(expr, look, blink, tk).resize((int(400*s), int(400*s)), Image.LANCZOS)
     tilt = 3*math.sin(t*2.2)
     hr = head.rotate(tilt, resample=Image.BICUBIC)
-    img.alpha_composite(hr, (int(x - hr.width/2), int(ty - hr.height*0.82 + bounce*s)))
+    hy = int(ty - hr.height*0.82 + bounce*s)
+    img.alpha_composite(hr, (int(x - hr.width/2), hy))
+    if hold:  # snack being chomped: banana swings from the hand up to the mouth
+        ph = (t*4.2) % 1.0; k = A.ease(1 - abs(2*ph - 1))
+        mx, my_ = x + 18*s, hy + hr.height*0.74
+        hx, hy2 = x + ax + 70*s, ty + 40*s
+        _put(img, prop(hold), hx + (mx - hx)*k, hy2 + (my_ - hy2)*k, 0.5*s*(1 - 0.35*max(0, k - 0.8)/0.2), -30 + 25*k)
 
 # ---------------- backgrounds ----------------
 THEMES = {"kitchen": ((255, 226, 130), (255, 150, 90), (222, 120, 70)),
@@ -254,11 +269,23 @@ def pop(t, sc):
             bob = 14*math.sin(t*3 + j + it["x"]*0.01) if it.get("anim", "bob") == "bob" else 0
             rot = it.get("rot", 0) + (t*60 if it.get("anim") == "spin" else 7*math.sin(t*2.4 + j))
             sp = prop(it["k"])
+            gs = 1.0
+            if it.get("anim") == "pulse": gs = 1 + 0.12*math.exp(-((t*1.7) % 1.0)*7)
+            if it.get("anim") == "grow": gs = 1 + it.get("g", 0.4)*min(1, t/max(1, sc["dur"]))
             sh = shadow(int(sp.width*0.5*it.get("s", 1)), 40, 70)
             img.alpha_composite(sh, (int(xx - sh.width/2), int(it.get("ground", 1190) + j*it.get("dy", 0)*0 - sh.height/2))) if it.get("ground") else None
-            _put(img, sp, xx, yy + bob, it.get("s", 1.0)*max(0.01, pp), rot)
+            _put(img, sp, xx, yy + bob, it.get("s", 1.0)*gs*max(0.01, pp), 0 if it.get("anim") in ("pulse", "grow") else rot)
     if ch:
-        draw_char(img, ch.get("x", 540), ch.get("y", 1290), ch.get("s", 1.0), t, ch.get("expr", "happy"), ch.get("look", "c"), talking, ch.get("pose", "idle"))
+        bl = ch.get("belly", 1.0)
+        if "belly_to" in ch: bl = bl + (ch["belly_to"] - bl)*A.ease(t/max(1, sc["dur"]))
+        draw_char(img, ch.get("x", 540), ch.get("y", 1290), ch.get("s", 1.0), t, ch.get("expr", "happy"), ch.get("look", "c"), talking, ch.get("pose", "idle"), belly=bl, hold=ch.get("hold"))
+    cn = o.get("counter")
+    if cn and t >= cn.get("at", 0.0):
+        u = A.ease((t - cn.get("at", 0.0))/cn.get("dur", 1.5)); val = cn["from"] + (cn["to"] - cn["from"])*u
+        frac = val - int(val); pulse = 1 + 0.14*(1 - frac)**3 if u < 1 else 1.0
+        spr = big_text(str(int(val)), cn.get("size", 330), tuple(cn.get("color", YELLOW)))
+        _put(img, spr, 540, cn.get("y", 330), pulse, 2*math.sin(t*9))
+        if cn.get("label"): _put(img, big_text(cn["label"], 90, (255, 255, 255)), 540, cn.get("y", 330) + cn.get("ldy", 200))
     b = o.get("big")
     if b:
         p = _back((t - b.get("at", 0.0))/0.3)
@@ -268,7 +295,7 @@ def pop(t, sc):
             if b.get("sub"):
                 sp = big_text(b["sub"], b.get("sub_size", 90), (255, 255, 255))
                 _put(img, sp, 540, b.get("y", 480) + b.get("sub_dy", 190), max(0.01, _back((t - b.get("at", 0) - 0.12)/0.3)))
-    punch = 0.07*max(0, 1 - t/0.22)
+    punch = 0.07*max(0, 1 - t/0.22) + 0.025*max(0, 1 - (t % 1.2)/0.16)
     zoom = 1.0 + o.get("push", 0.07)*t/max(1, sc["dur"]) + punch
     return img, (zoom, (540 + o.get("pan", 0)*t/max(1, sc["dur"]), 960))
 

@@ -1,0 +1,491 @@
+{
+ "title": "42 BANANAS",
+ "slug": "what-if-42-bananas-v3",
+ "story_type": "scenario",
+ "voice": "am_puck",
+ "speed": 1.22,
+ "music": "upbeat",
+ "scenes": [
+  {
+   "kind": "pop",
+   "text": "What happens if you eat forty-two bananas? Let's find out!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "kitchen",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "jump"
+    },
+    "items": [
+     {
+      "k": "banana",
+      "x": 120,
+      "y": 560,
+      "s": 0.6,
+      "at": 0.1,
+      "fall": true,
+      "rot": 0
+     },
+     {
+      "k": "banana",
+      "x": 330,
+      "y": 500,
+      "s": 0.6,
+      "at": 0.18,
+      "fall": true,
+      "rot": 20
+     },
+     {
+      "k": "banana",
+      "x": 540,
+      "y": 560,
+      "s": 0.6,
+      "at": 0.26,
+      "fall": true,
+      "rot": 40
+     },
+     {
+      "k": "banana",
+      "x": 750,
+      "y": 500,
+      "s": 0.6,
+      "at": 0.33999999999999997,
+      "fall": true,
+      "rot": 60
+     },
+     {
+      "k": "banana",
+      "x": 960,
+      "y": 560,
+      "s": 0.6,
+      "at": 0.42000000000000004,
+      "fall": true,
+      "rot": 80
+     }
+    ],
+    "big": {
+     "text": "42",
+     "sub": "BANANAS?!",
+     "y": 250,
+     "at": 0.1,
+     "size": 300
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Banana after banana after banana! Nom nom nom!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "kitchen",
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.05,
+     "expr": "happy",
+     "hold": "banana",
+     "belly": 1.0,
+     "belly_to": 1.25
+    },
+    "counter": {
+     "from": 1,
+     "to": 11,
+     "at": 0.15,
+     "dur": 2.3,
+     "y": 300,
+     "label": "BANANAS",
+     "ldy": 210
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Eleven bananas is a whole day of potassium. Totally fine!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "lab",
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.95,
+     "expr": "smug",
+     "belly": 1.25,
+     "pose": "idle"
+    },
+    "items": [
+     {
+      "k": "check",
+      "x": 760,
+      "y": 900,
+      "s": 1.4,
+      "at": 0.2
+     }
+    ],
+    "big": {
+     "text": "11 = 1 DAY",
+     "y": 300,
+     "size": 190,
+     "color": [
+      120,
+      230,
+      150
+     ],
+     "at": 0.1
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Keep going! Twenty! Thirty! Forty!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.12,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "stuffed",
+     "hold": "banana",
+     "belly": 1.25,
+     "belly_to": 1.8,
+     "pose": "shake"
+    },
+    "counter": {
+     "from": 11,
+     "to": 42,
+     "at": 0.1,
+     "dur": 1.9,
+     "y": 300,
+     "label": "BANANAS",
+     "ldy": 210,
+     "color": [
+      255,
+      120,
+      60
+     ]
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Forty-two! Some estimates call that the upper safe limit.",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "sick",
+     "belly": 1.8,
+     "pose": "shake"
+    },
+    "items": [
+     {
+      "k": "warning",
+      "x": 880,
+      "y": 700,
+      "s": 0.8,
+      "at": 0.3
+     }
+    ],
+    "big": {
+     "text": "42!",
+     "sub": "UPPER LIMIT",
+     "y": 270,
+     "size": 300,
+     "at": 0.1,
+     "color": [
+      255,
+      90,
+      70
+     ]
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "So does your heart explode? Nope! Your kidneys flush out ninety-five percent, fast!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "char": {
+     "x": 270,
+     "y": 1330,
+     "s": 0.85,
+     "expr": "shock",
+     "look": "r",
+     "belly": 1.4
+    },
+    "items": [
+     {
+      "k": "kidney",
+      "x": 740,
+      "y": 880,
+      "s": 1.7,
+      "at": 0.15,
+      "anim": "pulse"
+     },
+     {
+      "k": "drop",
+      "x": 640,
+      "y": 1080,
+      "s": 0.42,
+      "at": 0.8,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 750,
+      "y": 1080,
+      "s": 0.42,
+      "at": 1.05,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 860,
+      "y": 1080,
+      "s": 0.42,
+      "at": 1.3,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 640,
+      "y": 1080,
+      "s": 0.42,
+      "at": 1.55,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 750,
+      "y": 1080,
+      "s": 0.42,
+      "at": 1.8,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 860,
+      "y": 1080,
+      "s": 0.42,
+      "at": 2.05,
+      "fall": true
+     }
+    ],
+    "big": {
+     "text": "95%",
+     "sub": "FLUSHED OUT",
+     "y": 270,
+     "size": 280,
+     "color": [
+      120,
+      230,
+      150
+     ],
+     "at": 0.3
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Your stomach gives up first! That is five kilos of banana!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "kitchen",
+    "char": {
+     "x": 270,
+     "y": 1330,
+     "s": 0.85,
+     "expr": "sick",
+     "look": "r",
+     "belly": 1.5
+    },
+    "items": [
+     {
+      "k": "stomach",
+      "x": 740,
+      "y": 980,
+      "s": 1.9,
+      "at": 0.1,
+      "anim": "grow",
+      "g": 0.35
+     },
+     {
+      "k": "banana",
+      "x": 700,
+      "y": 1000,
+      "s": 0.45,
+      "at": 0.3,
+      "fall": true,
+      "rot": 0
+     },
+     {
+      "k": "banana",
+      "x": 760,
+      "y": 1000,
+      "s": 0.45,
+      "at": 0.5,
+      "fall": true,
+      "rot": 15
+     },
+     {
+      "k": "banana",
+      "x": 820,
+      "y": 1000,
+      "s": 0.45,
+      "at": 0.7,
+      "fall": true,
+      "rot": 30
+     },
+     {
+      "k": "banana",
+      "x": 700,
+      "y": 1000,
+      "s": 0.45,
+      "at": 0.9000000000000001,
+      "fall": true,
+      "rot": 45
+     },
+     {
+      "k": "banana",
+      "x": 760,
+      "y": 1000,
+      "s": 0.45,
+      "at": 1.1,
+      "fall": true,
+      "rot": 60
+     },
+     {
+      "k": "banana",
+      "x": 820,
+      "y": 1000,
+      "s": 0.45,
+      "at": 1.3,
+      "fall": true,
+      "rot": 75
+     },
+     {
+      "k": "banana",
+      "x": 700,
+      "y": 1000,
+      "s": 0.45,
+      "at": 1.5000000000000002,
+      "fall": true,
+      "rot": 90
+     }
+    ],
+    "big": {
+     "text": "5 KG",
+     "sub": "OF BANANAS",
+     "y": 270,
+     "size": 280,
+     "at": 0.4
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "The real danger? Kidney problems or potassium pills. Then it can't leave!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "danger",
+    "char": {
+     "x": 270,
+     "y": 1330,
+     "s": 0.85,
+     "expr": "worry",
+     "look": "r"
+    },
+    "items": [
+     {
+      "k": "warning",
+      "x": 740,
+      "y": 900,
+      "s": 1.7,
+      "at": 0.15,
+      "anim": "pulse"
+     }
+    ],
+    "big": {
+     "text": "REAL RISK",
+     "y": 290,
+     "size": 200,
+     "color": [
+      255,
+      90,
+      80
+     ],
+     "at": 0.3
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "So bananas are fine. Forty-two at once? That's a lot of banana!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "kitchen",
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy",
+     "pose": "jump"
+    },
+    "items": [
+     {
+      "k": "banana",
+      "x": 150,
+      "y": 900,
+      "s": 0.9,
+      "at": 0.1
+     },
+     {
+      "k": "banana",
+      "x": 930,
+      "y": 900,
+      "s": 0.9,
+      "at": 0.2,
+      "rot": 25
+     }
+    ],
+    "big": {
+     "text": "LOL",
+     "y": 300,
+     "size": 300,
+     "at": 0.4
+    }
+   }
+  },
+  {
+   "kind": "pop_end",
+   "text": "",
+   "opts": {
+    "theme": "calm",
+    "cta": "FOLLOW!",
+    "sub": "FOR MORE WHAT IFS"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "What Would Happen If You Ate 42 Bananas? \ud83c\udf4c #shorts",
+  "caption": "What happens if you eat 42 bananas in one sitting? \ud83c\udf4c #whatif #bananas #science #facts #shorts",
+  "description": "What would happen if you ate 42 bananas in one sitting? About 420 mg of potassium each, kidneys clear roughly 95% quickly, and the real risk is for people with kidney problems or on potassium supplements. Estimates vary with body size and health. Source: Cosmos Magazine.",
+  "hashtags": [
+   "whatif",
+   "bananas",
+   "science",
+   "facts",
+   "shorts"
+  ]
+ },
+ "pitch": 1.1
+}

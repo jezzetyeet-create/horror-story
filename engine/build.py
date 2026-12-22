@@ -27,6 +27,10 @@ def synth(ep, outdir):
         s, sr = k.create(text, voice=sc.get("voice", ep.get("voice", "am_onyx")), speed=sc.get("speed", ep.get("speed", 0.8)), lang="en-us")
         idx = np.where(np.abs(s) > 0.01)[0]
         s = s[max(0, idx[0]-800): idx[-1]+2400]
+        pit = ep.get("pitch", 1.0)
+        if pit != 1.0:
+            from scipy.signal import resample
+            s = resample(s, int(len(s)/pit)).astype(np.float32)
         sf.write(os.path.join(outdir, f"line{i}.wav"), s, sr)
         durs.append(len(s)/sr)
     return durs
