@@ -51,7 +51,7 @@ Weight: ~50% How/Why nature facts, ~50% What-would-happen-if.
 Research basis: Shorts of 15-30 s retain best; cut or change visuals every 2-4 s; hook in the first 2 s with the payoff/stakes
 (never a slow intro); big word-by-word captions; end by looping back to the hook. Do NOT use `timeline` cards or `am_onyx` any more.
 - Use `pop` scenes (glossy cartoon, see `episodes/what-if-no-water.json` and `what-if-42-bananas-v3.json`) + `pop_end`.
-- Voice `am_puck`, `speed` 1.22, `pitch` 1.1, `music: "upbeat"`, every scene `gap` 0.05.
+- Voice `am_puck`, `speed` 1.22, `pitch` 1.1, `music: "groove"` (new pop-electronic track with voice ducking; owner asked for better music Dec 23), every scene `gap` 0.05.
 - 55-80 words total, 8-10 scenes, each scene ONE short line (6-12 words, ~2-3 s) with a new picture/big text/counter. Total 20-30 s.
 - Line 1 is the hook: the surprising result or big number, an exclamation. No "In this video". Energetic, exclamation marks, short words.
 - Spell numbers as words in `text`; show the digits in `big`/`counter`. Avoid words TTS says oddly; re-read each line aloud-style.

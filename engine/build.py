@@ -126,6 +126,50 @@ def render_scene(sc, outdir):
     os.replace(tmp, out); return out
 
 # ---------------- audio ----------------
+
+def groove(total, N, lp, rng):
+    """Modern pop-electronic backing (110 bpm, Am-F-C-G): four-on-floor kick, clap, hats, sub bass,
+    offbeat chord stabs and a plucky arpeggio lead with echo. Returned dry; the caller ducks it under the voice."""
+    from scipy.signal import sawtooth
+    bpm = 110; beat = 60/bpm; out = np.zeros(N)
+    def put(sig, at, g=1.0):
+        i = int(at*SR)
+        if 0 <= i < N: j = min(N, i+len(sig)); out[i:j] += g*sig[:j-i]
+    tk = np.arange(int(0.35*SR))/SR
+    kick = np.sin(2*np.pi*(45*tk + 75*(1-np.exp(-tk*28))/28))*np.exp(-tk*11)*np.minimum(1, tk/0.002)
+    clap = sum(lp(rng.normal(0, 1, len(tk)), 5500)*np.exp(-np.maximum(0, tk-d)*38)*(tk >= d) for d in (0, 0.012, 0.024))*0.12
+    hat = lp(rng.normal(0, 1, len(tk)), 11000)*np.exp(-tk*70)*0.07
+    ohat = lp(rng.normal(0, 1, len(tk)), 11000)*np.exp(-tk*14)*0.05
+    # chords: Am F C G  (root Hz low, triad Hz)
+    prog = [(55.0, (220.0, 261.6, 329.6)), (43.65, (174.6, 220.0, 261.6)), (65.4, (196.0, 261.6, 329.6)), (49.0, (196.0, 246.9, 293.7))]
+    arp = [0, 1, 2, 1, 2, 1, 0, 2]
+    for bar, at0 in enumerate(np.arange(0, total + beat*4, beat*4)):
+        root, ch = prog[bar % 4]
+        for b in range(4):
+            put(kick, at0 + b*beat, 0.55)
+            if b in (1, 3): put(clap, at0 + b*beat, 1.0)
+            put(hat, at0 + b*beat + beat/2, 1.0)
+            put(hat, at0 + b*beat + beat*0.75, 0.5)
+        put(ohat, at0 + beat*3.5, 1.0)
+        # sub bass, syncopated
+        for q, g in ((0, 1.0), (1.5, 0.8), (2.5, 0.9), (3.25, 0.7)):
+            n = np.arange(int(0.34*SR))/SR
+            put((np.sin(2*np.pi*root*n) + 0.25*np.sin(4*np.pi*root*n))*np.exp(-n*5.5)*np.minimum(1, n/0.004), at0 + q*beat, 0.2*g)
+        # offbeat chord stabs (soft detuned saws)
+        for q in (0.5, 1.5, 2.5, 3.5):
+            n = np.arange(int(0.28*SR))/SR
+            st = sum(sawtooth(2*np.pi*f*(1+dt)*n) for f in ch for dt in (-0.004, 0.004))
+            st = lp(st, 2200)*np.exp(-n*10)*np.minimum(1, n/0.004)*0.022
+            put(st, at0 + q*beat, 1.0)
+        # arpeggio lead: 8ths, up an octave on beats 3-4
+        for q in range(8):
+            f0 = ch[arp[q]]*(2 if q >= 4 else 1)
+            n = np.arange(int(0.45*SR))/SR
+            pl = (np.sin(2*np.pi*f0*n) + 0.35*np.sin(4*np.pi*f0*n) + 0.12*np.sin(6*np.pi*f0*n))*np.exp(-n*8)*np.minimum(1, n/0.003)*0.05
+            put(pl, at0 + q*beat/2, 1.0)
+            put(pl, at0 + q*beat/2 + beat*0.75, 0.3)  # dotted-8th echo
+    return out
+
 def mix_audio(TL, outdir):
     from scipy.signal import butter, lfilter
     lp = lambda x, f: lfilter(*butter(2, f/(SR/2)), x)
@@ -156,6 +200,8 @@ def mix_audio(TL, outdir):
                 j = min(N, i+len(pl)); mix[i:j] += pl[:j-i]
                 if q % 2 == 1:
                     h = lp(rng.normal(0, 1, len(tt)), 9000)*np.exp(-tt*60)*0.05; j = min(N, i+len(h)); mix[i:j] += h[:j-i]
+    mus = None; vox = np.zeros(N)
+    if TL[0].get("music") == "groove": mix = np.zeros(N); mus = groove(total, N, lp, rng)
     def add(sig, at, g=1.0):
         i = int(at*SR); j = min(N, i+len(sig))
         if i < N: mix[i:j] += g*sig[:j-i]
@@ -214,7 +260,7 @@ def mix_audio(TL, outdir):
                 o = np.concatenate([v, np.zeros(int(0.7*SR))])
                 for k in (1, 2, 3): i = int(0.22*k*SR); o[i:i+len(v)] += v*(0.35**k)
                 v = o
-            add(v, base + sc["lead"])
+            add(v, base + sc["lead"]); i0 = int((base + sc["lead"])*SR); vox[i0:i0+len(v)] += np.abs(v)[:max(0, N-i0)]
         for kt in knock_times(sc) if sc["kind"] in ("door", "ice") else []: add(knock(), base + kt, 0.9)
         if sc["kind"] == "jumpscare": add(hit(), base + 0.05, 1.0)
         if sc["kind"] in ("pop", "pop_end"):
@@ -229,6 +275,10 @@ def mix_audio(TL, outdir):
              "creak": lambda: add(creak(), at), "whisper": lambda: add(whisper(), at, 1.0), "buzz": lambda: add(buzz(), at),
              "footsteps": lambda: add(footsteps(), at), "thunder": lambda: add(thunder(), at, 0.8),
              "static": lambda: add(static(sc["dur"]), base), "hit": lambda: add(hit(), at)}[name]()
+    if mus is not None:  # sidechain: music dips under speech, pumps back in the gaps
+        from scipy.ndimage import uniform_filter1d
+        env = np.clip(uniform_filter1d(vox, int(0.12*SR))*9, 0, 1)
+        mix = mix + 0.55*mus*(1.25 - 0.8*env)
     mix = mix[:int(total*SR)]
     f = int(1.0*SR); mix[-f:] *= np.linspace(1, 0, f)
     mix = mix/np.max(np.abs(mix))*0.92
