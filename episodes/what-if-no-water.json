@@ -1,0 +1,206 @@
+{
+ "title": "NO WATER",
+ "slug": "what-if-no-water",
+ "story_type": "scenario",
+ "voice": "am_onyx",
+ "speed": 0.9,
+ "music": "soft",
+ "scenes": [
+  {
+   "kind": "timeline",
+   "text": "What would happen if you stopped drinking water? Your body is mostly water, so it notices fast.",
+   "opts": {
+    "label": "START",
+    "step": 0.0,
+    "ticks": [
+     "DAY 0",
+     "DAY 1",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7"
+    ],
+    "stat": "60-70%",
+    "stat_note": "of your body is water",
+    "color": [
+     70,
+     170,
+     235
+    ]
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "Early on, you get thirsty, tired, and dizzy. Your mouth dries out.",
+   "opts": {
+    "label": "DAY 1",
+    "step": 0.25,
+    "ticks": [
+     "DAY 0",
+     "DAY 1",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7"
+    ],
+    "stat": "1",
+    "stat_note": "day: thirst takes over",
+    "color": [
+     70,
+     170,
+     235
+    ]
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "Around five percent water loss, every symptom gets amplified. Worse headache. Foggy thinking.",
+   "opts": {
+    "label": "DAY 2",
+    "step": 0.5,
+    "ticks": [
+     "DAY 0",
+     "DAY 1",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7"
+    ],
+    "stat": "5%",
+    "stat_note": "water lost: symptoms amplified",
+    "color": [
+     70,
+     170,
+     235
+    ]
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "At ten percent, doctors call it severe dehydration. This is an emergency.",
+   "opts": {
+    "label": "DAY 4",
+    "step": 0.75,
+    "ticks": [
+     "DAY 0",
+     "DAY 1",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7"
+    ],
+    "stat": "10%",
+    "stat_note": "severe dehydration",
+    "color": [
+     70,
+     170,
+     235
+    ]
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "Most medical textbooks say losing eleven or twelve percent is incompatible with life.",
+   "opts": {
+    "label": "DAY 7",
+    "step": 1.0,
+    "ticks": [
+     "DAY 0",
+     "DAY 1",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7"
+    ],
+    "stat": "11-12%",
+    "stat_note": "incompatible with life",
+    "color": [
+     70,
+     170,
+     235
+    ]
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "How long that takes depends on heat. Estimates run from two days to a week.",
+   "opts": {
+    "label": "THE CLOCK",
+    "step": 1.0,
+    "ticks": [
+     "DAY 0",
+     "DAY 1",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7"
+    ],
+    "stat": "2-7",
+    "stat_note": "days, a rough estimate",
+    "color": [
+     70,
+     170,
+     235
+    ]
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "In 1994, a marathon runner lost in the Sahara survived ten days. He lost thirty-five pounds.",
+   "opts": {
+    "label": "SAHARA",
+    "step": 1.0,
+    "ticks": [
+     "DAY 0",
+     "DAY 1",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7"
+    ],
+    "stat": "10",
+    "stat_note": "days lost in the desert",
+    "color": [
+     70,
+     170,
+     235
+    ]
+   }
+  },
+  {
+   "kind": "timeline",
+   "text": "In a cool bed, maybe longer. In a hot desert, you can sweat a liter an hour.",
+   "opts": {
+    "label": "HEAT",
+    "step": 1.0,
+    "ticks": [
+     "DAY 0",
+     "DAY 1",
+     "DAY 2",
+     "DAY 4",
+     "DAY 7"
+    ],
+    "stat": "1 L",
+    "stat_note": "of sweat per hour in heat",
+    "color": [
+     70,
+     170,
+     235
+    ]
+   }
+  },
+  {
+   "kind": "nature_end",
+   "text": "",
+   "opts": {
+    "cta": "Follow for more wild facts"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "What If You Stopped Drinking Water? 💧 #shorts",
+  "caption": "What happens to your body without water? 💧 #whatif #facts #science #body #animation #shorts",
+  "description": "What would happen if you stopped drinking water? Day by day, from thirst to severe dehydration. Facts: Live Science (citing UK NHS guidance) and Discover Magazine. Survival time varies a lot with heat; this is not medical advice.",
+  "hashtags": [
+   "whatif",
+   "facts",
+   "science",
+   "body",
+   "animation",
+   "shorts"
+  ]
+ }
+}

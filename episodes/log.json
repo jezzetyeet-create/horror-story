@@ -314,9 +314,11 @@
   "creature": "crawler, white eyes",
   "setting": "underground ice cave (new 'cave' scene with tally marks), timeline cards",
   "twist": "Your wall already has thirty tally marks in your handwriting, and someone has been adding to them",
-  "posted": false,
-  "planned_for": "2026-12-23 18:00",
-  "youtube": "not uploaded: Windsor limit 1 upload/day"
+  "posted": "scheduled",
+  "youtube": "YouTube Short, scheduled public 2026-12-23 18:00: https://youtube.com/shorts/ECleGYqcW6Y",
+  "scheduled_for": "2026-12-23 18:00",
+  "video_id": "ECleGYqcW6Y",
+  "url": "https://www.youtube.com/watch?v=ECleGYqcW6Y"
  },
  {
   "date": "2026-12-14",
@@ -360,5 +362,18 @@
   "video_id": "g7rF_7tSNHc",
   "url": "https://www.youtube.com/watch?v=g7rF_7tSNHc",
   "youtube": "YouTube Short, scheduled public 2026-12-22 18:00: https://youtube.com/shorts/g7rF_7tSNHc"
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "what-if-no-water",
+  "title": "NO WATER",
+  "story_type": "scenario",
+  "premise": "What if you stopped drinking water: 60-70% body water, 5% loss amplifies symptoms, 10% severe, 11-12% incompatible with life, 2-7 day rough estimate, Sahara 1994 runner survived 10 days (Live Science/NHS, Discover)",
+  "creature": "none",
+  "setting": "timeline cards (blue), frog end card",
+  "twist": "none (survival depends on heat, not just days)",
+  "posted": false,
+  "planned_for": "2026-12-24 18:00",
+  "youtube": "not uploaded: Windsor limit 1 upload/day (what-if-no-clock used today's)"
  }
 ]
