@@ -120,7 +120,7 @@
    "thoughts",
    "crush"
   ],
-  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used on Dec 21 and again Dec 22 (retried once each run).",
+  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used on Dec 21 and again Dec 22 (retried once each run). Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC).",
   "format": "teen in-this-world"
  },
  {
@@ -145,7 +145,32 @@
    "followers",
    "social media"
   ],
-  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used today; retried once after 1+ min.",
+  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used today; retried once after 1+ min. Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC).",
+  "format": "teen in-this-world"
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "battery",
+  "title": "Your phone battery is your energy 🔋",
+  "premise": "Your phone battery is your energy; at 0% you fall asleep wherever you are. Zoe is always at 100, I'm always at 5: I scroll all night, fall asleep in math, the lunch line, face first in my pizza. On the bus home I hit 0 and wake up at 90 with Zoe asleep on my shoulder: her phone is plugged into mine, she gave me all her battery ('You needed it more.'). Now I charge her every night; ends 'Because in this world, your phone battery is your energy' looping to the 0% collapse opening; question 'What's your battery right now?'",
+  "tone": "emotional",
+  "length_s": 26.8,
+  "video_id": null,
+  "url": "https://raw.githubusercontent.com/jezzetyeet-create/horror-story/quobble-media/battery.mp4",
+  "posted": false,
+  "planned_for": "after thoughts and followers (one upload per day)",
+  "description": "What's your battery right now? 👇\n\nI hit 0% on the bus... and woke up at 90%. Then I saw whose battery I had.\n\nFollow for a new world every day 🌍\n\n#shorts #inthisworld #storytime",
+  "tags": [
+   "shorts",
+   "in this world",
+   "storytime",
+   "animation",
+   "what if",
+   "story",
+   "battery",
+   "phone"
+  ],
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; today's was already used by the Marco channel run at 08:36 UTC. Tried uploading the waiting 'thoughts' video twice (1 min apart): same limit error.",
   "format": "teen in-this-world"
  }
 ]
