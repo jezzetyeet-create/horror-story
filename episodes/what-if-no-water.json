@@ -2,191 +2,351 @@
  "title": "NO WATER",
  "slug": "what-if-no-water",
  "story_type": "scenario",
- "voice": "am_onyx",
- "speed": 0.9,
- "music": "soft",
+ "voice": "am_puck",
+ "speed": 1.22,
+ "music": "upbeat",
+ "pitch": 1.1,
  "scenes": [
   {
-   "kind": "timeline",
-   "text": "What would happen if you stopped drinking water? Your body is mostly water, so it notices fast.",
+   "kind": "pop",
+   "text": "No water, ever again? You'd be in serious trouble within days!",
+   "gap": 0.05,
    "opts": {
-    "label": "START",
-    "step": 0.0,
-    "ticks": [
-     "DAY 0",
-     "DAY 1",
-     "DAY 2",
-     "DAY 4",
-     "DAY 7"
-    ],
-    "stat": "60-70%",
-    "stat_note": "of your body is water",
-    "color": [
-     70,
-     170,
-     235
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "text": "NO WATER",
+     "y": 300,
+     "size": 230,
+     "color": [
+      90,
+      200,
+      255
+     ],
+     "at": 0.05
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Your body is up to seventy percent water. It notices fast!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "shock",
+     "look": "r"
+    },
+    "big": {
+     "text": "70%",
+     "sub": "WATER",
+     "y": 300,
+     "size": 300,
+     "color": [
+      90,
+      200,
+      255
+     ],
+     "at": 0.1
+    },
+    "items": [
+     {
+      "k": "drop",
+      "x": 700,
+      "y": 520,
+      "s": 0.6,
+      "at": 0.1,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 800,
+      "y": 550,
+      "s": 0.6,
+      "at": 0.22,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 900,
+      "y": 580,
+      "s": 0.6,
+      "at": 0.33999999999999997,
+      "fall": true
+     }
     ]
    }
   },
   {
-   "kind": "timeline",
-   "text": "Early on, you get thirsty, tired, and dizzy. Your mouth dries out.",
+   "kind": "pop",
+   "text": "Day one. Thirsty. Tired. Dizzy.",
+   "gap": 0.05,
    "opts": {
-    "label": "DAY 1",
-    "step": 0.25,
-    "ticks": [
-     "DAY 0",
-     "DAY 1",
-     "DAY 2",
-     "DAY 4",
-     "DAY 7"
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "sick",
+     "pose": "shake"
+    },
+    "big": {
+     "text": "DAY 1",
+     "y": 300,
+     "size": 260,
+     "color": [
+      255,
+      230,
+      90
+     ],
+     "at": 0.1
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Lose five percent, and every symptom gets way worse!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "worry",
+     "look": "r"
+    },
+    "items": [
+     {
+      "k": "warning",
+      "x": 760,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.4,
+      "anim": "pulse"
+     }
     ],
-    "stat": "1",
-    "stat_note": "day: thirst takes over",
-    "color": [
-     70,
-     170,
-     235
+    "counter": {
+     "from": 0,
+     "to": 5,
+     "at": 0.1,
+     "dur": 1.4,
+     "y": 300,
+     "label": "PERCENT LOST",
+     "ldy": 210,
+     "color": [
+      255,
+      160,
+      60
+     ]
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "At ten percent, it's severe dehydration. A real emergency!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "danger",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "sick",
+     "look": "r",
+     "pose": "shake"
+    },
+    "items": [
+     {
+      "k": "warning",
+      "x": 760,
+      "y": 900,
+      "s": 1.6,
+      "at": 0.3,
+      "anim": "pulse"
+     }
+    ],
+    "counter": {
+     "from": 5,
+     "to": 10,
+     "at": 0.1,
+     "dur": 1.2,
+     "y": 300,
+     "label": "EMERGENCY",
+     "ldy": 210,
+     "color": [
+      255,
+      90,
+      70
+     ]
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Eleven or twelve percent? Doctors say that's not survivable.",
+   "gap": 0.05,
+   "opts": {
+    "theme": "danger",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "worry"
+    },
+    "big": {
+     "text": "11-12%",
+     "sub": "NOT SURVIVABLE",
+     "y": 300,
+     "size": 240,
+     "color": [
+      255,
+      90,
+      80
+     ],
+     "at": 0.1,
+     "sub_size": 80
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "How long? Two days to a week, depending on the heat!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "worry",
+     "look": "r"
+    },
+    "big": {
+     "text": "2-7 DAYS",
+     "y": 300,
+     "size": 200,
+     "color": [
+      255,
+      230,
+      90
+     ],
+     "at": 0.1
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "In a hot desert, you can sweat a whole liter every hour!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "sick",
+     "pose": "shake"
+    },
+    "big": {
+     "text": "1 LITER",
+     "sub": "EVERY HOUR",
+     "y": 300,
+     "size": 240,
+     "color": [
+      90,
+      200,
+      255
+     ],
+     "at": 0.1
+    },
+    "items": [
+     {
+      "k": "drop",
+      "x": 160,
+      "y": 520,
+      "s": 0.6,
+      "at": 0.1,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 260,
+      "y": 550,
+      "s": 0.6,
+      "at": 0.22,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 820,
+      "y": 580,
+      "s": 0.6,
+      "at": 0.33999999999999997,
+      "fall": true
+     },
+     {
+      "k": "drop",
+      "x": 920,
+      "y": 610,
+      "s": 0.6,
+      "at": 0.45999999999999996,
+      "fall": true
+     }
     ]
    }
   },
   {
-   "kind": "timeline",
-   "text": "Around five percent water loss, every symptom gets amplified. Worse headache. Foggy thinking.",
+   "kind": "pop",
+   "text": "So drink some water. Seriously!",
+   "gap": 0.05,
    "opts": {
-    "label": "DAY 2",
-    "step": 0.5,
-    "ticks": [
-     "DAY 0",
-     "DAY 1",
-     "DAY 2",
-     "DAY 4",
-     "DAY 7"
-    ],
-    "stat": "5%",
-    "stat_note": "water lost: symptoms amplified",
-    "color": [
-     70,
-     170,
-     235
-    ]
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy",
+     "pose": "jump"
+    },
+    "big": {
+     "text": "DRINK!",
+     "y": 300,
+     "size": 280,
+     "color": [
+      90,
+      200,
+      255
+     ],
+     "at": 0.15
+    }
    }
   },
   {
-   "kind": "timeline",
-   "text": "At ten percent, doctors call it severe dehydration. This is an emergency.",
-   "opts": {
-    "label": "DAY 4",
-    "step": 0.75,
-    "ticks": [
-     "DAY 0",
-     "DAY 1",
-     "DAY 2",
-     "DAY 4",
-     "DAY 7"
-    ],
-    "stat": "10%",
-    "stat_note": "severe dehydration",
-    "color": [
-     70,
-     170,
-     235
-    ]
-   }
-  },
-  {
-   "kind": "timeline",
-   "text": "Most medical textbooks say losing eleven or twelve percent is incompatible with life.",
-   "opts": {
-    "label": "DAY 7",
-    "step": 1.0,
-    "ticks": [
-     "DAY 0",
-     "DAY 1",
-     "DAY 2",
-     "DAY 4",
-     "DAY 7"
-    ],
-    "stat": "11-12%",
-    "stat_note": "incompatible with life",
-    "color": [
-     70,
-     170,
-     235
-    ]
-   }
-  },
-  {
-   "kind": "timeline",
-   "text": "How long that takes depends on heat. Estimates run from two days to a week.",
-   "opts": {
-    "label": "THE CLOCK",
-    "step": 1.0,
-    "ticks": [
-     "DAY 0",
-     "DAY 1",
-     "DAY 2",
-     "DAY 4",
-     "DAY 7"
-    ],
-    "stat": "2-7",
-    "stat_note": "days, a rough estimate",
-    "color": [
-     70,
-     170,
-     235
-    ]
-   }
-  },
-  {
-   "kind": "timeline",
-   "text": "In 1994, a marathon runner lost in the Sahara survived ten days. He lost thirty-five pounds.",
-   "opts": {
-    "label": "SAHARA",
-    "step": 1.0,
-    "ticks": [
-     "DAY 0",
-     "DAY 1",
-     "DAY 2",
-     "DAY 4",
-     "DAY 7"
-    ],
-    "stat": "10",
-    "stat_note": "days lost in the desert",
-    "color": [
-     70,
-     170,
-     235
-    ]
-   }
-  },
-  {
-   "kind": "timeline",
-   "text": "In a cool bed, maybe longer. In a hot desert, you can sweat a liter an hour.",
-   "opts": {
-    "label": "HEAT",
-    "step": 1.0,
-    "ticks": [
-     "DAY 0",
-     "DAY 1",
-     "DAY 2",
-     "DAY 4",
-     "DAY 7"
-    ],
-    "stat": "1 L",
-    "stat_note": "of sweat per hour in heat",
-    "color": [
-     70,
-     170,
-     235
-    ]
-   }
-  },
-  {
-   "kind": "nature_end",
+   "kind": "pop_end",
    "text": "",
    "opts": {
-    "cta": "Follow for more wild facts"
+    "theme": "calm",
+    "cta": "FOLLOW!",
+    "sub": "FOR MORE WHAT IFS"
    }
   }
  ],
