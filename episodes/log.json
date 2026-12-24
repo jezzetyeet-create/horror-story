@@ -372,8 +372,23 @@
   "creature": "none",
   "setting": "timeline cards (blue), frog end card",
   "twist": "none (survival depends on heat, not just days)",
+  "posted": "scheduled",
+  "youtube": "YouTube Short, scheduled public 2026-12-24 18:00: https://youtube.com/shorts/tXJy7kkOCb8",
+  "scheduled_for": "2026-12-24 18:00",
+  "video_id": "tXJy7kkOCb8",
+  "url": "https://www.youtube.com/watch?v=tXJy7kkOCb8"
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "octopus-three-hearts",
+  "title": "OCTOPUS HEARTS",
+  "story_type": "scenario",
+  "premise": "Why octopuses have three hearts and blue blood: body heart + two gill hearts, low pressure after gills, copper hemocyanin, main heart stops when swimming (Live Science, Onthank)",
+  "creature": "octopus (explained with cartoon character)",
+  "setting": "pop scenes, groove music, 20s",
+  "twist": "Main heart stops while swimming; nobody is sure why",
   "posted": false,
-  "planned_for": "2026-12-24 18:00",
-  "youtube": "not uploaded: Windsor limit 1 upload/day (what-if-no-clock used today's)"
+  "planned_for": "2026-12-25 18:00",
+  "youtube": "not uploaded: Windsor limit 1 upload/day (what-if-no-water used today's)"
  }
 ]

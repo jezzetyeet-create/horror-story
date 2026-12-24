@@ -1,0 +1,356 @@
+{
+ "title": "OCTOPUS HEARTS",
+ "slug": "octopus-three-hearts",
+ "story_type": "scenario",
+ "voice": "am_puck",
+ "speed": 1.22,
+ "music": "groove",
+ "pitch": 1.1,
+ "scenes": [
+  {
+   "kind": "pop",
+   "text": "An octopus has three hearts and blue blood! Why?!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "3 HEARTS",
+     "size": 240,
+     "color": [
+      255,
+      90,
+      120
+     ]
+    },
+    "items": [
+     {
+      "k": "heart",
+      "x": 180,
+      "y": 560,
+      "s": 0.7,
+      "at": 0.1,
+      "anim": "pulse"
+     },
+     {
+      "k": "heart",
+      "x": 900,
+      "y": 560,
+      "s": 0.7,
+      "at": 0.2,
+      "anim": "pulse"
+     },
+     {
+      "k": "heart",
+      "x": 540,
+      "y": 700,
+      "s": 0.9,
+      "at": 0.3,
+      "anim": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "One big heart feeds the body. Simple!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "1 BIG",
+     "sub": "BODY HEART",
+     "size": 250,
+     "color": [
+      255,
+      90,
+      120
+     ],
+     "sub_size": 80
+    },
+    "items": [
+     {
+      "k": "heart",
+      "x": 800,
+      "y": 800,
+      "s": 1.3,
+      "at": 0.2,
+      "anim": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Two smaller hearts push blood through the gills!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "2 SMALL",
+     "sub": "GILL HEARTS",
+     "size": 230,
+     "color": [
+      90,
+      200,
+      255
+     ],
+     "sub_size": 80
+    },
+    "items": [
+     {
+      "k": "heart",
+      "x": 180,
+      "y": 800,
+      "s": 0.8,
+      "at": 0.15,
+      "anim": "pulse"
+     },
+     {
+      "k": "heart",
+      "x": 900,
+      "y": 800,
+      "s": 0.8,
+      "at": 0.3,
+      "anim": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Why? Blood leaving the gills has low pressure!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "worry",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "LOW PRESSURE",
+     "size": 130,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "So another heart boosts it, to reach the whole body!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "pose": "jump",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "BOOST!",
+     "size": 280,
+     "color": [
+      255,
+      160,
+      60
+     ]
+    },
+    "items": [
+     {
+      "k": "heart",
+      "x": 800,
+      "y": 800,
+      "s": 1.2,
+      "at": 0.2,
+      "anim": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "And blue blood? It uses copper, not iron!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "COPPER",
+     "sub": "NOT IRON",
+     "size": 250,
+     "color": [
+      90,
+      200,
+      255
+     ],
+     "sub_size": 90
+    },
+    "items": [
+     {
+      "k": "drop",
+      "x": 800,
+      "y": 700,
+      "s": 0.9,
+      "at": 0.2,
+      "fall": false
+     }
+    ]
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "That copper protein is called hemocyanin!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "HEMOCYANIN",
+     "size": 140,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Here's the weird part: when it swims, the main heart stops!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "danger",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "SWIM = STOP",
+     "size": 150,
+     "color": [
+      255,
+      90,
+      80
+     ]
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Scientists aren't sure why! So it mostly crawls.",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "worry",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "WHY?",
+     "size": 300,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop_end",
+   "text": "",
+   "opts": {
+    "theme": "calm",
+    "cta": "FOLLOW!",
+    "sub": "FOR MORE ANIMAL FACTS"
+   }
+  }
+ ],
+ "post": {
+  "youtube_title": "Why Octopuses Have Three Hearts 🐙 #shorts",
+  "caption": "Why does an octopus have 3 hearts and blue blood? 🐙 #octopus #facts #science #animals #animation #shorts",
+  "description": "Why does an octopus have three hearts and blue blood? One heart feeds the body, two push blood through the gills, and copper-based hemocyanin carries the oxygen. Its main heart even stops while it swims, and scientists are not sure why. Source: Live Science (Kirt Onthank, Walla Walla University).",
+  "hashtags": [
+   "octopus",
+   "facts",
+   "science",
+   "animals",
+   "animation",
+   "shorts"
+  ]
+ }
+}
