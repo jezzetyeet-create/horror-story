@@ -120,7 +120,7 @@
    "thoughts",
    "crush"
   ],
-  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used on Dec 21 and again Dec 22 (retried once each run). Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC).",
+  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used on Dec 21 and again Dec 22 (retried once each run). Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC).",
   "format": "teen in-this-world"
  },
  {
@@ -145,7 +145,7 @@
    "followers",
    "social media"
   ],
-  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used today; retried once after 1+ min. Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC).",
+  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used today; retried once after 1+ min. Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC).",
   "format": "teen in-this-world"
  },
  {
@@ -170,7 +170,32 @@
    "battery",
    "phone"
   ],
-  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; today's was already used by the Marco channel run at 08:36 UTC. Tried uploading the waiting 'thoughts' video twice (1 min apart): same limit error.",
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; today's was already used by the Marco channel run at 08:36 UTC. Tried uploading the waiting 'thoughts' video twice (1 min apart): same limit error. Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC).",
+  "format": "teen in-this-world"
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "body-swap",
+  "title": "Once a year you swap bodies with a random person 🔄",
+  "premise": "Once a year everyone swaps bodies with a random person for a day. My sister got a pop star, my best friend a pro gamer; I wake up as my bald math teacher. I cancel the test, order pizza, ban homework. Then I see my body in the back row filming dance videos: ten million views. At midnight we swap back and the whole school wants me to dance ('Do the dance!'), but I can't, so I count the days to next year; ends 'Because in this world, once a year, you swap bodies' looping to the swap opening; question 'Who would you get?'",
+  "tone": "funny",
+  "length_s": 27.4,
+  "video_id": null,
+  "url": "https://raw.githubusercontent.com/jezzetyeet-create/horror-story/quobble-media/body-swap.mp4",
+  "posted": false,
+  "planned_for": "after thoughts, followers and battery (one upload per day)",
+  "description": "Who would you get? 👇\n\nI woke up as my math teacher... and he spent the day in my body going viral.\n\nFollow for a new world every day 🌍\n\n#shorts #inthisworld #storytime",
+  "tags": [
+   "shorts",
+   "in this world",
+   "storytime",
+   "animation",
+   "what if",
+   "story",
+   "body swap",
+   "teacher"
+  ],
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 24's was used by the Marco channel run at 08:34 UTC. Tried the waiting 'thoughts' video twice (1+ min apart): same limit error.",
   "format": "teen in-this-world"
  }
 ]
