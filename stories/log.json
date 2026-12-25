@@ -120,7 +120,7 @@
    "thoughts",
    "crush"
   ],
-  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used on Dec 21 and again Dec 22 (retried once each run). Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC).",
+  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used on Dec 21 and again Dec 22 (retried once each run). Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC). Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
   "format": "teen in-this-world"
  },
  {
@@ -145,7 +145,7 @@
    "followers",
    "social media"
   ],
-  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used today; retried once after 1+ min. Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC).",
+  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used today; retried once after 1+ min. Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC). Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
   "format": "teen in-this-world"
  },
  {
@@ -170,7 +170,7 @@
    "battery",
    "phone"
   ],
-  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; today's was already used by the Marco channel run at 08:36 UTC. Tried uploading the waiting 'thoughts' video twice (1 min apart): same limit error. Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC).",
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; today's was already used by the Marco channel run at 08:36 UTC. Tried uploading the waiting 'thoughts' video twice (1 min apart): same limit error. Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC). Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
   "format": "teen in-this-world"
  },
  {
@@ -195,7 +195,32 @@
    "body swap",
    "teacher"
   ],
-  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 24's was used by the Marco channel run at 08:34 UTC. Tried the waiting 'thoughts' video twice (1+ min apart): same limit error.",
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 24's was used by the Marco channel run at 08:34 UTC. Tried the waiting 'thoughts' video twice (1+ min apart): same limit error. Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
+  "format": "teen in-this-world"
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "price-tags",
+  "title": "Your price tag shows what you'd sell your friends for 🏷️",
+  "premise": "Everyone has a price tag over their head showing what they'd sell their best friend for: popular kids $5, my little brother sold me out for one cookie. Best friend Zoe's tag says 'Not for sale!'; she turns down phones, cars, a mansion. Then I spot tiny words on every tag in school: SOLD TO ZOE, even mine. She's not for sale because she's the one buying. Ends 'So what's your price? Because in this world, everyone has a price tag over their head' looping to the courtyard-of-tags opening.",
+  "tone": "shocking",
+  "length_s": 23.9,
+  "video_id": null,
+  "url": "https://raw.githubusercontent.com/jezzetyeet-create/horror-story/quobble-media/price-tags.mp4",
+  "posted": false,
+  "planned_for": "after thoughts, followers, battery and body-swap (one upload per day)",
+  "description": "What's your price? 👇\n\nMy best friend's tag said NOT FOR SALE... then I read the tiny words on everyone else's.\n\nFollow for a new world every day 🌍\n\n#shorts #inthisworld #storytime",
+  "tags": [
+   "shorts",
+   "in this world",
+   "storytime",
+   "animation",
+   "what if",
+   "story",
+   "price tag",
+   "best friend"
+  ],
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 25's was already used before this run (0 remaining at 15:45 UTC). Tried the waiting 'thoughts' video twice (several min apart): same limit error.",
   "format": "teen in-this-world"
  }
 ]
