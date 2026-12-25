@@ -119,3 +119,8 @@ only YouTube Studio can give.
   Note any change in STRATEGY.md and tell the owner in the summary.
 - YouTube allows only a few uploads per day on this channel until it is phone-verified: upload at most what is
   accepted, keep the rest as `"posted": false` with `planned_for`, and always tell the owner (push notification).
+
+## 1d. OWNER FEEDBACK Dec 25 (applies to every future run)
+The OpenArt still-image + camera-push test was called "a slideshow" with a "monotone AI narrator with no soul". Never make that
+again. Read STYLE_RESEARCH.md before changing how videos are made. Do not spend OpenArt/vidIQ credits on new video tests unless the
+owner asks; the daily run keeps using the existing engine until the owner approves a new style.
