@@ -34,3 +34,13 @@ no music, no sound effects.
 ## Rules for future runs
 - Do NOT publish still-image + camera-push slideshows or flat plain-text TTS narration.
 - Test before scaling: one clip, one voice line, compare, then build.
+
+## "In this town / In this world..." Roblox story format (Dec 25, from Fliki blog, Virlo, Video Highlight summaries; vendor sources)
+- Formula: line 1 states an impossible rule as normal ("In this town, the day before you die, your shadow disappears"), then life under
+  the rule, then it turns personal ("except me"), then a twist that flips/echoes line 1. 4-6 lines, each under 12 words, one shot per line.
+- Delivery: lively, slightly dramatic, first-person "like a kid telling a story to friends"; 3.5-4.7 words/s, no pause over 0.8 s.
+- Visuals: blocky Roblox-style avatars, median shot 1.4-2.6 s, 10-15 shots per 30 s, hero in medium/close shot within 1.5 s.
+- Length claims conflict: 30 s parts chained into 2-4 parts vs 56-180 s hits. Test both.
+- Real animation route used by creators: build the scene in Roblox Studio (free) with Claude Code over MCP, record it, add captions + SFX.
+  Needs a desktop app, so it cannot run in the cloud scheduled session. AI route: character reference + Kling 4.0 (~128 credits per 30 s on Fliki).
+- Risks: templated repeated stories can hit YouTube's inauthentic-content policy; Roblox logo is restricted; Partner Program needs 1,000 subs + 10M Shorts views/90 days.
