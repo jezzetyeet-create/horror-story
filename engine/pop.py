@@ -98,6 +98,25 @@ def prop(kind, color=None):
         def fn(d, s):
             d.ellipse([60*s, 120*s, 240*s, 300*s], fill=255); d.polygon([(150*s, 20*s), (68*s, 190*s), (232*s, 190*s)], fill=255)
         return inflate(mask(300, 320, fn), (80, 170, 250), blur=24, gloss=0.9)
+    if kind == "calendar":
+        im = inflate(mask(380, 400, lambda d, s: d.rounded_rectangle([20*s, 30*s, 360*s, 380*s], radius=40*s, fill=255)), (248, 248, 252), blur=30, gloss=0.5)
+        d = ImageDraw.Draw(im); d.rounded_rectangle([26, 36, 354, 120], radius=34, fill=(232, 64, 70, 255))
+        d.ellipse([90, 18, 120, 48], fill=(70, 70, 90, 255)); d.ellipse([260, 18, 290, 48], fill=(70, 70, 90, 255))
+        for r in range(3):
+            for c in range(4): d.rounded_rectangle([54 + c*76, 150 + r*72, 98 + c*76, 196 + r*72], radius=10, fill=(120, 130, 160, 255) if (r, c) != (1, 2) else (232, 64, 70, 255))
+        return im
+    if kind == "clock":
+        im = inflate(mask(380, 380, lambda d, s: d.ellipse([20*s, 20*s, 360*s, 360*s], fill=255)), (250, 250, 255), blur=34, gloss=0.6)
+        d = ImageDraw.Draw(im)
+        for k in range(12):
+            a = k*math.pi/6; d.line([190 + 140*math.sin(a), 190 - 140*math.cos(a), 190 + 160*math.sin(a), 190 - 160*math.cos(a)], fill=(60, 60, 80, 255), width=9)
+        d.line([190, 190, 190, 90], fill=(40, 40, 60, 255), width=14); d.line([190, 190, 260, 215], fill=(232, 64, 70, 255), width=11)
+        d.ellipse([174, 174, 206, 206], fill=(40, 40, 60, 255)); return im
+    if kind == "sun":
+        def fn(d, s):
+            pts = [((190 + (180 if i % 2 == 0 else 120)*math.sin(i*math.pi/12))*s, (190 - (180 if i % 2 == 0 else 120)*math.cos(i*math.pi/12))*s) for i in range(24)]
+            d.polygon(pts, fill=255); d.ellipse([60*s, 60*s, 320*s, 320*s], fill=255)
+        return inflate(mask(380, 380, fn), (255, 196, 40), blur=22, gloss=0.8)
     raise KeyError(kind)
 
 @lru_cache(None)

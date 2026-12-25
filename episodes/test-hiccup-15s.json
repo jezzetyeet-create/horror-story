@@ -1,0 +1,337 @@
+{
+ "title": "HICCUP TEST",
+ "slug": "test-hiccup-15s",
+ "story_type": "scenario",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "music": "groove",
+ "pitch": 1.0,
+ "scenes": [
+  {
+   "kind": "pop",
+   "text": "One man hiccuped for sixty-eight years!",
+   "gap": 0.05,
+   "speed": 1.12,
+   "pitch": 1.05,
+   "sfx": [
+    "hic@0.1",
+    "hic@0.3",
+    "hic@0.5",
+    "hic@0.7",
+    "thud@0.05"
+   ],
+   "opts": {
+    "theme": "night",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "counter": {
+     "from": 0,
+     "to": 68,
+     "at": 0.1,
+     "dur": 1.5,
+     "y": 300,
+     "label": "YEARS OF HICCUPS",
+     "ldy": 210,
+     "color": [
+      255,
+      210,
+      60
+     ]
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Forty hiccups. Every. Single. Minute!",
+   "gap": 0.05,
+   "speed": 1.12,
+   "pitch": 1.1,
+   "sfx": [
+    "hic@0.1",
+    "hic@0.25",
+    "hic@0.4",
+    "hic@0.55",
+    "hic@0.7",
+    "hic@0.85"
+   ],
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "worry",
+     "pose": "shake",
+     "look": "r"
+    },
+    "big": {
+     "text": "40",
+     "y": 300,
+     "size": 330,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "at": 0.05,
+     "sub": "PER MINUTE"
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Day and night. No breaks!",
+   "gap": 0.05,
+   "speed": 1.25,
+   "pitch": 1.0,
+   "sfx": [
+    "pageflip@0.05",
+    "tick@0.4",
+    "tick@0.6",
+    "boing@0.8"
+   ],
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 780,
+     "y": 1330,
+     "s": 0.95,
+     "expr": "sick",
+     "pose": "shake",
+     "look": "l"
+    },
+    "items": [
+     {
+      "k": "clock",
+      "x": 320,
+      "y": 640,
+      "s": 0.75,
+      "at": 0.05
+     },
+     {
+      "k": "sun",
+      "x": 760,
+      "y": 560,
+      "s": 0.5,
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "It began when he fell while weighing a hog!",
+   "gap": 0.05,
+   "speed": 1.25,
+   "pitch": 1.12,
+   "sfx": [
+    "slip@0.05",
+    "thud@0.55",
+    "boing@0.6"
+   ],
+   "opts": {
+    "theme": "kitchen",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "jump"
+    },
+    "big": {
+     "text": "OOPS!",
+     "y": 300,
+     "size": 250,
+     "color": [
+      255,
+      90,
+      90
+     ],
+     "at": 0.05
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "A doctor's guess? A tiny blood vessel burst in his brain!",
+   "gap": 0.05,
+   "speed": 1.18,
+   "pitch": 0.97,
+   "sfx": [
+    "sting@0.05",
+    "thud@0.7"
+   ],
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "think",
+     "pose": "idle",
+     "look": "r"
+    },
+    "items": [
+     {
+      "k": "heart",
+      "x": 760,
+      "y": 600,
+      "s": 0.7,
+      "at": 0.2
+     }
+    ],
+    "big": {
+     "text": "A GUESS",
+     "y": 300,
+     "size": 210,
+     "color": [
+      255,
+      255,
+      255
+     ],
+     "at": 0.05
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Then, one February morning in nineteen ninety...",
+   "gap": 0.05,
+   "speed": 1.02,
+   "pitch": 0.93,
+   "sfx": [
+    "pageflip@0.05",
+    "swell@0.1"
+   ],
+   "opts": {
+    "theme": "night",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "worry",
+     "pose": "idle"
+    },
+    "items": [
+     {
+      "k": "calendar",
+      "x": 780,
+      "y": 640,
+      "s": 0.75,
+      "at": 0.05
+     }
+    ],
+    "big": {
+     "text": "1990",
+     "y": 250,
+     "size": 200,
+     "color": [
+      255,
+      210,
+      60
+     ],
+     "at": 0.05
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "They just... stopped!",
+   "gap": 0.05,
+   "speed": 0.92,
+   "pitch": 1.1,
+   "sfx": [
+    "scratch@0.05",
+    "thud@0.5",
+    "sparkle@0.6"
+   ],
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.05,
+     "expr": "happy",
+     "pose": "jump"
+    },
+    "big": {
+     "text": "STOPPED",
+     "y": 300,
+     "size": 230,
+     "color": [
+      120,
+      255,
+      160
+     ],
+     "at": 0.05
+    }
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Sixty-eight years. Then silence!",
+   "gap": 0.05,
+   "speed": 1.05,
+   "pitch": 1.05,
+   "sfx": [
+    "ding@0.15",
+    "sparkle@0.5"
+   ],
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy",
+     "pose": "wave"
+    },
+    "big": {
+     "text": "68 YEARS",
+     "y": 300,
+     "size": 230,
+     "color": [
+      255,
+      210,
+      60
+     ],
+     "at": 0.05,
+     "sub": "THEN SILENCE"
+    }
+   }
+  },
+  {
+   "kind": "pop_end",
+   "text": "",
+   "opts": {
+    "theme": "calm",
+    "cta": "FOLLOW!",
+    "sub": "FOR MORE BODY FACTS"
+   },
+   "sfx": [
+    "sparkle@0.1"
+   ]
+  }
+ ],
+ "post": {
+  "youtube_title": "The Man Who Hiccuped For 68 Years \ud83d\ude2e #shorts",
+  "caption": "68 years of hiccups! #shorts",
+  "description": "Test clip",
+  "hashtags": [
+   "shorts"
+  ]
+ }
+}

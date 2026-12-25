@@ -27,7 +27,7 @@ def synth(ep, outdir):
         s, sr = k.create(text, voice=sc.get("voice", ep.get("voice", "am_onyx")), speed=sc.get("speed", ep.get("speed", 0.8)), lang="en-us")
         idx = np.where(np.abs(s) > 0.01)[0]
         s = s[max(0, idx[0]-800): idx[-1]+2400]
-        pit = ep.get("pitch", 1.0)
+        pit = sc.get("pitch", ep.get("pitch", 1.0))
         if pit != 1.0:
             from scipy.signal import resample
             s = resample(s, int(len(s)/pit)).astype(np.float32)
@@ -251,6 +251,42 @@ def mix_audio(TL, outdir):
         return 0.28*lp(rng.normal(0, 1, n), 3000)*np.sin(np.pi*tt/0.3)**2
     def static(d):
         return rng.normal(0, 1, int(d*SR))*0.05
+    # ---- cartoon / explainer sfx (Dec 25) ----
+    def hic():
+        n = int(0.16*SR); tt = np.arange(n)/SR; f = 640*np.exp(-tt*5) + 180
+        return 0.5*(np.sin(2*np.pi*np.cumsum(f)/SR) + 0.3*np.sin(4*np.pi*np.cumsum(f)/SR))*np.exp(-tt*22)*np.minimum(1, tt/0.003) + 0.12*lp(rng.normal(0, 1, n), 2500)*np.exp(-tt*60)
+    def tick():
+        n = int(0.09*SR); tt = np.arange(n)/SR
+        return 0.5*np.sin(2*np.pi*1900*tt)*np.exp(-tt*140) + 0.25*lp(rng.normal(0, 1, n), 4000)*np.exp(-tt*200)
+    def pageflip():
+        n = int(0.28*SR); tt = np.arange(n)/SR
+        from scipy.signal import butter as b2
+        hp = lfilter(*b2(2, [1800/(SR/2), 9000/(SR/2)], "band"), rng.normal(0, 1, n))
+        return 0.35*hp*np.sin(np.pi*tt/0.28)**1.5*(1 + 0.6*np.sin(2*np.pi*18*tt))
+    def ding():
+        n = int(1.3*SR); tt = np.arange(n)/SR
+        return 0.22*(np.sin(2*np.pi*1318*tt) + 0.4*np.sin(2*np.pi*1975*tt) + 0.2*np.sin(2*np.pi*2637*tt))*np.exp(-tt*4.5)*np.minimum(1, tt/0.002)
+    def sparkle():
+        out = np.zeros(int(1.0*SR)); tt = np.arange(int(0.35*SR))/SR
+        for k, f in enumerate((1568, 1976, 2349, 3136, 3951)):
+            nt = 0.16*np.sin(2*np.pi*f*tt)*np.exp(-tt*9)*np.minimum(1, tt/0.002); i = int(k*0.07*SR); out[i:i+len(nt)] += nt[:len(out)-i]
+        return out
+    def thud():
+        n = int(0.4*SR); tt = np.arange(n)/SR
+        return 0.9*np.sin(2*np.pi*(55 + 40*np.exp(-tt*25))*tt)*np.exp(-tt*12) + 0.35*lp(rng.normal(0, 1, n), 500)*np.exp(-tt*40)
+    def slip():
+        n = int(0.5*SR); tt = np.arange(n)/SR; f = 1500*np.exp(-tt*3.2) + 250 + 40*np.sin(2*np.pi*14*tt)
+        return 0.22*np.sin(2*np.pi*np.cumsum(f)/SR)*np.minimum(1, tt/0.01)*np.exp(-tt*2.2)
+    def scratch():
+        n = int(0.5*SR); tt = np.arange(n)/SR; f = 1100*np.exp(-tt*4.5) + 90
+        saw = 2*((np.cumsum(f)/SR) % 1) - 1
+        return 0.3*lp(saw + 0.6*rng.normal(0, 1, n), 5000)*np.exp(-tt*3.5)*np.minimum(1, tt/0.005)
+    def boing():
+        n = int(0.5*SR); tt = np.arange(n)/SR; f = 300 + 500*np.exp(-tt*9)*(1 + 0.4*np.sin(2*np.pi*22*tt))
+        return 0.3*np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-tt*6)*np.minimum(1, tt/0.004)
+    def swell():
+        n = int(1.6*SR); tt = np.arange(n)/SR
+        return 0.08*(np.sin(2*np.pi*523*tt) + np.sin(2*np.pi*659*tt) + np.sin(2*np.pi*784*tt))*np.sin(np.pi*tt/1.6)**2
 
     for sc in TL:
         base = sc["start"]; sp = sc["lead"] + sc["speech"]
@@ -274,7 +310,11 @@ def mix_audio(TL, outdir):
             {"sting": lambda: add(sting(), at), "heartbeat": lambda: add(heartbeat(sc["dur"]), base),
              "creak": lambda: add(creak(), at), "whisper": lambda: add(whisper(), at, 1.0), "buzz": lambda: add(buzz(), at),
              "footsteps": lambda: add(footsteps(), at), "thunder": lambda: add(thunder(), at, 0.8),
-             "static": lambda: add(static(sc["dur"]), base), "hit": lambda: add(hit(), at)}[name]()
+             "static": lambda: add(static(sc["dur"]), base), "hit": lambda: add(hit(), at),
+             "hic": lambda: add(hic(), at, 0.9), "tick": lambda: add(tick(), at, 0.8), "pageflip": lambda: add(pageflip(), at),
+             "ding": lambda: add(ding(), at), "sparkle": lambda: add(sparkle(), at), "thud": lambda: add(thud(), at, 0.9),
+             "slip": lambda: add(slip(), at), "scratch": lambda: add(scratch(), at), "boing": lambda: add(boing(), at),
+             "swell": lambda: add(swell(), at)}[name]()
     if mus is not None:  # sidechain: music dips under speech, pumps back in the gaps
         from scipy.ndimage import uniform_filter1d
         env = np.clip(uniform_filter1d(vox, int(0.12*SR))*9, 0, 1)
