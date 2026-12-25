@@ -387,8 +387,23 @@
   "creature": "octopus (explained with cartoon character)",
   "setting": "pop scenes, groove music, 20s",
   "twist": "Main heart stops while swimming; nobody is sure why",
+  "posted": "scheduled",
+  "youtube": "YouTube Short, scheduled public 2026-12-25 18:00: https://youtube.com/shorts/6gTb8BFzaWA",
+  "scheduled_for": "2026-12-25 18:00",
+  "video_id": "6gTb8BFzaWA",
+  "url": "https://www.youtube.com/watch?v=6gTb8BFzaWA"
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "what-if-never-blink",
+  "title": "NEVER BLINK",
+  "story_type": "scenario",
+  "premise": "What if you never blinked: ~15 blinks/min, tears spread and debris cleared, dry/itchy/red/blurry eyes, ~1/3 as many blinks at a screen (Cleveland Clinic, All About Vision)",
+  "creature": "none",
+  "setting": "pop scenes, groove music, 24s",
+  "twist": "none (screen use already cuts blinking to about a third)",
   "posted": false,
-  "planned_for": "2026-12-25 18:00",
-  "youtube": "not uploaded: Windsor limit 1 upload/day (what-if-no-water used today's)"
+  "planned_for": "2026-12-26 18:00",
+  "youtube": "not uploaded: Windsor limit 1 upload/day (octopus-three-hearts used today's)"
  }
 ]
