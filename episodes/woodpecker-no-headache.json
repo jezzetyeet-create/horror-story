@@ -1,0 +1,314 @@
+{
+ "title": "WOODPECKER HEADS",
+ "slug": "woodpecker-no-headache",
+ "story_type": "scenario",
+ "voice": "am_puck",
+ "speed": 1.22,
+ "music": "groove",
+ "pitch": 1.1,
+ "post": {
+  "youtube_title": "Why Woodpeckers Don't Get Concussions \ud83d\udc26 #shorts",
+  "caption": "Why don't woodpeckers get brain damage? \ud83d\udc26 #woodpecker #facts #science #animals #animation #shorts",
+  "description": "Why don't woodpeckers get concussions? A 2022 high-speed video study of three woodpecker species found their skulls do not cushion the brain like a shock absorber. The head works more like a stiff hammer, and their tiny brain, about 700 times smaller than a human's, can handle very sudden stops. Source: Smithsonian Magazine / NPR on the Current Biology study (Van Wassenbergh et al., 2022).",
+  "hashtags": [
+   "woodpecker",
+   "facts",
+   "science",
+   "animals",
+   "animation",
+   "shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "pop",
+   "text": "A woodpecker bangs its head into wood all day! Why no brain damage?!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "NO HEADACHE?",
+     "size": 150,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "About twelve thousand pecks a day!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "shock",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "12,000",
+     "size": 280,
+     "color": [
+      255,
+      160,
+      60
+     ],
+     "sub": "PECKS A DAY",
+     "sub_size": 80
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "For years, people said its skull works like a shock absorber.",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "worry",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "SHOCK ABSORBER?",
+     "size": 120,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Scientists filmed three woodpecker species with high-speed cameras!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "HIGH SPEED",
+     "size": 170,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "They tracked the eye, to see how the brain moves.",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "TRACK THE EYE",
+     "size": 140,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Surprise! The brain moved just like the beak. No cushioning!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "danger",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "NO CUSHION!",
+     "size": 170,
+     "color": [
+      255,
+      90,
+      80
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "The head acts like a stiff hammer, not a spring!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "pose": "jump",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "STIFF HAMMER",
+     "size": 150,
+     "color": [
+      255,
+      160,
+      60
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "The real secret? A tiny brain! About seven hundred times smaller than ours.",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "700x SMALLER",
+     "size": 140,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Smaller animals can survive bigger sudden stops!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "TINY = TOUGH",
+     "size": 150,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Models say they'd need to peck twice as fast to get a concussion!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "2X FASTER",
+     "size": 190,
+     "color": [
+      255,
+      90,
+      80
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop_end",
+   "text": "",
+   "opts": {
+    "theme": "calm",
+    "cta": "FOLLOW!",
+    "sub": "FOR MORE ANIMAL FACTS"
+   }
+  }
+ ]
+}

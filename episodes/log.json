@@ -402,8 +402,23 @@
   "creature": "none",
   "setting": "pop scenes, groove music, 24s",
   "twist": "none (screen use already cuts blinking to about a third)",
+  "posted": "scheduled",
+  "youtube": "YouTube Short, scheduled public 2026-12-26 18:00: https://youtube.com/shorts/67g7Ku2c4bs",
+  "scheduled_for": "2026-12-26 18:00",
+  "video_id": "67g7Ku2c4bs",
+  "url": "https://www.youtube.com/watch?v=67g7Ku2c4bs"
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "woodpecker-no-headache",
+  "title": "WOODPECKER HEADS",
+  "story_type": "scenario",
+  "premise": "Why woodpeckers don't get concussions: ~12,000 pecks/day, 2022 high-speed study found skull is a stiff hammer not a shock absorber, brain ~700x smaller than human's tolerates sharper stops, would need ~2x speed to concuss (Smithsonian/NPR on Current Biology)",
+  "creature": "none",
+  "setting": "pop scenes, groove music, 26s",
+  "twist": "The shock-absorber skull idea was wrong; tiny brain size is the real reason",
   "posted": false,
-  "planned_for": "2026-12-26 18:00",
-  "youtube": "not uploaded: Windsor limit 1 upload/day (octopus-three-hearts used today's)"
+  "planned_for": "2026-12-27 18:00",
+  "youtube": "not uploaded: Windsor limit 1 upload/day (never-blink used today's)"
  }
 ]
