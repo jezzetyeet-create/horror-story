@@ -1,0 +1,282 @@
+{
+ "title": "OTTERS HOLD HANDS",
+ "slug": "otters-hold-hands",
+ "story_type": "scenario",
+ "voice": "am_puck",
+ "speed": 1.22,
+ "music": "groove",
+ "pitch": 1.1,
+ "post": {
+  "youtube_title": "Why Sea Otters Hold Hands While They Sleep 🦦 #shorts",
+  "caption": "Why do sea otters hold hands? 🦦 #seaotter #otters #facts #animals #animation #shorts",
+  "description": "Sea otters sleep floating on the water, and holding paws helps keep them from drifting apart in the currents. They may also wrap themselves in kelp to anchor, mothers hold their pups' paws while the pups sleep, and sea otters have the densest fur of any mammal. Sources: Greater Good (greatergood.com/blogs/news/otters-hold-hands), IERE (iere.org/why-do-sea-otters-hold-hands).",
+  "hashtags": [
+   "seaotter",
+   "otters",
+   "facts",
+   "animals",
+   "animation",
+   "shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "pop",
+   "text": "Sea otters hold hands while they sleep! Why?!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "HOLD HANDS?",
+     "size": 150,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "They sleep floating on the ocean, in the open water!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "FLOATING",
+     "size": 170,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Waves and currents could sweep them apart overnight!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "danger",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "DRIFT APART!",
+     "size": 140,
+     "color": [
+      255,
+      90,
+      80
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "So they link paws to stay together!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "PAW IN PAW",
+     "size": 150,
+     "color": [
+      255,
+      160,
+      60
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Some also wrap themselves in long strands of kelp!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "KELP ANCHOR",
+     "size": 140,
+     "color": [
+      120,
+      230,
+      120
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Mothers hold their pups' paws while the babies sleep on their chests!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "MOM + PUP",
+     "size": 160,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Groups of otters floating together are called rafts!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "RAFTS",
+     "size": 200,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "And their fur is the densest of any mammal, so it keeps them warm!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "shock",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "DENSEST FUR",
+     "size": 130,
+     "color": [
+      255,
+      160,
+      60
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "No blubber needed! Just fur, and friends!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "NO BLUBBER",
+     "size": 150,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop_end",
+   "text": "",
+   "opts": {
+    "theme": "calm",
+    "cta": "FOLLOW!",
+    "sub": "FOR MORE ANIMAL FACTS"
+   }
+  }
+ ]
+}

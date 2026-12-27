@@ -417,8 +417,23 @@
   "creature": "none",
   "setting": "pop scenes, groove music, 26s",
   "twist": "The shock-absorber skull idea was wrong; tiny brain size is the real reason",
+  "posted": "scheduled",
+  "youtube": "YouTube Short, scheduled public 2026-12-27 18:00: https://youtube.com/shorts/w6F-QuaIEIA",
+  "scheduled_for": "2026-12-27 18:00",
+  "video_id": "w6F-QuaIEIA",
+  "url": "https://www.youtube.com/watch?v=w6F-QuaIEIA"
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "otters-hold-hands",
+  "title": "OTTERS HOLD HANDS",
+  "story_type": "scenario",
+  "premise": "Why sea otters hold hands while sleeping: to avoid drifting apart in currents, kelp wrapping, mothers hold pups' paws, densest fur of any mammal (Greater Good, IERE)",
+  "creature": "none",
+  "setting": "pop scenes, groove music, 21s",
+  "twist": "Fur, not blubber, keeps them warm",
   "posted": false,
-  "planned_for": "2026-12-27 18:00",
-  "youtube": "not uploaded: Windsor limit 1 upload/day (never-blink used today's)"
+  "planned_for": "2026-12-28 18:00",
+  "youtube": "not uploaded: Windsor 1 upload/day cap (woodpecker used today's)"
  }
 ]
