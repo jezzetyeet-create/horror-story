@@ -120,7 +120,7 @@
    "thoughts",
    "crush"
   ],
-  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used on Dec 21 and again Dec 22 (retried once each run). Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC). Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
+  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used on Dec 21 and again Dec 22 (retried once each run). Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC). Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 27: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
   "format": "teen in-this-world"
  },
  {
@@ -145,7 +145,7 @@
    "followers",
    "social media"
   ],
-  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used today; retried once after 1+ min. Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC). Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
+  "why_not_posted": "Windsor daily YouTube upload limit for the team (1/day) already used today; retried once after 1+ min. Dec 23: still blocked (Marco run used the daily upload at 08:36 UTC). Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC). Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 27: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
   "format": "teen in-this-world"
  },
  {
@@ -170,7 +170,7 @@
    "battery",
    "phone"
   ],
-  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; today's was already used by the Marco channel run at 08:36 UTC. Tried uploading the waiting 'thoughts' video twice (1 min apart): same limit error. Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC). Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; today's was already used by the Marco channel run at 08:36 UTC. Tried uploading the waiting 'thoughts' video twice (1 min apart): same limit error. Dec 24: still blocked (Marco run used the daily upload at 08:34 UTC). Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 27: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
   "format": "teen in-this-world"
  },
  {
@@ -195,7 +195,7 @@
    "body swap",
    "teacher"
   ],
-  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 24's was used by the Marco channel run at 08:34 UTC. Tried the waiting 'thoughts' video twice (1+ min apart): same limit error. Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 24's was used by the Marco channel run at 08:34 UTC. Tried the waiting 'thoughts' video twice (1+ min apart): same limit error. Dec 25: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 27: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
   "format": "teen in-this-world"
  },
  {
@@ -220,7 +220,7 @@
    "price tag",
    "best friend"
   ],
-  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 25's was already used before this run (0 remaining at 15:45 UTC). Tried the waiting 'thoughts' video twice (several min apart): same limit error. Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 25's was already used before this run (0 remaining at 15:45 UTC). Tried the waiting 'thoughts' video twice (several min apart): same limit error. Dec 26: still blocked (daily upload already used before this run at 15:45 UTC; retried once). Dec 27: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
   "format": "teen in-this-world"
  },
  {
@@ -245,7 +245,32 @@
    "bedtime",
    "big brother"
   ],
-  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 26's was already used before this run (0 remaining at 15:45 UTC). Tried the waiting 'thoughts' video twice: same limit error.",
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 26's was already used before this run (0 remaining at 15:45 UTC). Tried the waiting 'thoughts' video twice: same limit error. Dec 27: still blocked (daily upload already used before this run at 15:45 UTC; retried once).",
+  "format": "teen in-this-world"
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "word-limit",
+  "title": "You only get 1,000 words a day 🔊",
+  "premise": "Everyone gets 1,000 words a day and a counter drops with every word: little sister is out before breakfast, Dad saves his for yelling at the TV. I talked all day and have 12 left to ask out my crush; 'Hi! So, um, I was, um, wondering, um...' burns 8, then four panicked 'Um's hit zero. She grins and types: 'Same. I used all mine talking about you.' Ends 'How many would you have left? Because in this world, you only get one thousand words a day' looping to the courtyard opening.",
+  "tone": "funny",
+  "length_s": 29.2,
+  "video_id": null,
+  "url": "https://raw.githubusercontent.com/jezzetyeet-create/horror-story/quobble-media/word-limit.mp4",
+  "posted": false,
+  "planned_for": "after thoughts, followers, battery, body-swap, price-tags and bedtime (one upload per day)",
+  "description": "How many words would you have left? 👇\n\nI had 12 words left to ask out my crush... then I said um.\n\nFollow for a new world every day 🌍\n\n#shorts #inthisworld #storytime",
+  "tags": [
+   "shorts",
+   "in this world",
+   "storytime",
+   "animation",
+   "what if",
+   "story",
+   "word limit",
+   "crush"
+  ],
+  "why_not_posted": "Windsor team limit is 1 YouTube upload a day; Dec 27's was already used before this run (0 remaining at 15:46 UTC). Tried the waiting 'thoughts' video, then this one ~12 min later: same limit error.",
   "format": "teen in-this-world"
  }
 ]
