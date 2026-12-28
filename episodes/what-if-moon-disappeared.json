@@ -1,0 +1,311 @@
+{
+ "title": "MOON GONE",
+ "slug": "what-if-moon-disappeared",
+ "story_type": "scenario",
+ "voice": "am_puck",
+ "speed": 1.22,
+ "music": "groove",
+ "pitch": 1.1,
+ "post": {
+  "youtube_title": "What Would Happen If The Moon Disappeared? 🌙 #shorts",
+  "caption": "What if the Moon vanished tonight? 🌙 #moon #space #science #whatif #facts #shorts",
+  "description": "If the Moon disappeared, nights would be much darker, moth and baby sea turtle navigation would be thrown off, tides would shrink to less than half their size (the Sun would still cause tides), and there would be no more total solar eclipses. Seasonal changes would happen slowly, not overnight. Sources: Astronomy magazine (astronomy.com/science/what-if-the-moon-disappeared-tomorrow), Live Science (livescience.com/55477-what-if-the-moon-disappeared.html).",
+  "hashtags": [
+   "moon",
+   "space",
+   "science",
+   "whatif",
+   "facts",
+   "shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "pop",
+   "text": "The Moon vanishes tonight! What happens?!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "MOON GONE!",
+     "size": 150,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "First, nights get much darker!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "shock",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "DARK NIGHTS",
+     "size": 150,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "No more full moon glow to light up the sky!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "NO MOONLIGHT",
+     "size": 130,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Night animals would be thrown off! Moths steer by moonlight!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "danger",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "shock",
+     "pose": "shake",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "MOTHS LOST",
+     "size": 150,
+     "color": [
+      255,
+      160,
+      60
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Baby sea turtles use that light to find the ocean!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "TURTLES",
+     "size": 180,
+     "color": [
+      120,
+      230,
+      120
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "The Moon also pulls the tides. They would shrink to less than half!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "shock",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "TIDES SHRINK",
+     "size": 130,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "But the Sun tugs on the oceans too, so tides stay!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "SUN TIDES",
+     "size": 150,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "And no more total solar eclipses!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "danger",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "shock",
+     "pose": "shake",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "NO ECLIPSES",
+     "size": 140,
+     "color": [
+      255,
+      90,
+      80
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Seasons wouldn't flip overnight. Scientists say changes come slowly!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "SLOW CHANGE",
+     "size": 130,
+     "color": [
+      255,
+      160,
+      60
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "So the Moon is more than a night light!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "MORE THAN LIGHT",
+     "size": 120,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop_end",
+   "text": "",
+   "opts": {
+    "theme": "calm",
+    "cta": "FOLLOW!",
+    "sub": "FOR MORE ANIMAL FACTS"
+   }
+  }
+ ]
+}

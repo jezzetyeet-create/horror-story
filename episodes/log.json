@@ -432,8 +432,23 @@
   "creature": "none",
   "setting": "pop scenes, groove music, 21s",
   "twist": "Fur, not blubber, keeps them warm",
+  "posted": "scheduled",
+  "youtube": "YouTube Short, scheduled public 2026-12-28 18:00: https://youtube.com/shorts/TcQIF_1QrDE",
+  "scheduled_for": "2026-12-28 18:00",
+  "video_id": "TcQIF_1QrDE",
+  "url": "https://www.youtube.com/watch?v=TcQIF_1QrDE"
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "what-if-moon-disappeared",
+  "title": "MOON GONE",
+  "story_type": "scenario",
+  "premise": "What if the Moon disappeared: darker nights, moths and hatchling turtles lose moonlight cues, tides under half as big (Sun still makes tides), no total solar eclipses, seasons change slowly (Astronomy, Live Science)",
+  "creature": "none",
+  "setting": "pop scenes, groove music, 23s",
+  "twist": "Sun keeps tides going; effects on seasons slow, not overnight",
   "posted": false,
-  "planned_for": "2026-12-28 18:00",
-  "youtube": "not uploaded: Windsor 1 upload/day cap (woodpecker used today's)"
+  "planned_for": "2026-12-29 18:00",
+  "youtube": "not uploaded: Windsor 1 upload/day cap (otters used today's)"
  }
 ]
