@@ -1,0 +1,281 @@
+{
+ "title": "FLAMINGO ONE LEG",
+ "slug": "flamingo-one-leg",
+ "story_type": "scenario",
+ "voice": "am_puck",
+ "speed": 1.22,
+ "music": "groove",
+ "pitch": 1.1,
+ "post": {
+  "youtube_title": "Why Do Flamingos Stand On One Leg? 🦩 #shorts",
+  "caption": "Why flamingos stand on one leg 🦩 #flamingo #animals #nature #facts #science #shorts",
+  "description": "Scientists have found two likely reasons flamingos stand on one leg. A 2017 Georgia Tech study (Chang and Ting) found the pose is a passive balance that takes almost no muscle effort, even in a dead bird. A Philadelphia Zoo study led by Matthew Anderson found more flamingos stood on one leg in cooler weather, pointing to saving body heat. Sources: news.gatech.edu (2017/05/24/tech-study-stands-flamingos-unique-pose), Live Science (animals/090917-flamingos-one-leg).",
+  "hashtags": [
+   "flamingo",
+   "animals",
+   "nature",
+   "facts",
+   "science",
+   "shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "pop",
+   "text": "Why do flamingos stand on ONE leg?!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock",
+     "pose": "shake"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "ONE LEG?!",
+     "size": 150,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Scientists found two big clues!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "TWO CLUES",
+     "size": 150,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Clue one! Their body locks into a hammock-like balance!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "LOCKED IN",
+     "size": 150,
+     "color": [
+      120,
+      230,
+      120
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "A 2017 study said it takes almost no muscle effort!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "NO EFFORT",
+     "size": 150,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Even a flamingo that had died held the pose!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "danger",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "shock"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "STAYS UP!",
+     "size": 150,
+     "color": [
+      255,
+      90,
+      80
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Clue two! Water steals body heat fast!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "shock",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "HEAT LOSS",
+     "size": 150,
+     "color": [
+      255,
+      160,
+      60
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "Tuck one leg up, and less skin is losing heat!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "body",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "STAY WARM",
+     "size": 150,
+     "color": [
+      120,
+      230,
+      120
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "In warm weather, more flamingos stood on two legs!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "calm",
+    "push": 0.1,
+    "char": {
+     "x": 300,
+     "y": 1330,
+     "s": 0.9,
+     "expr": "happy",
+     "look": "r"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "WARM? TWO!",
+     "size": 125,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop",
+   "text": "So flamingos are saving energy, and staying warm!",
+   "gap": 0.05,
+   "opts": {
+    "theme": "hot",
+    "push": 0.1,
+    "char": {
+     "x": 540,
+     "y": 1330,
+     "s": 1.0,
+     "expr": "happy"
+    },
+    "big": {
+     "y": 300,
+     "at": 0.1,
+     "text": "TWO WINS",
+     "size": 150,
+     "color": [
+      255,
+      230,
+      90
+     ]
+    },
+    "items": []
+   }
+  },
+  {
+   "kind": "pop_end",
+   "text": "",
+   "opts": {
+    "theme": "calm",
+    "cta": "FOLLOW!",
+    "sub": "FOR MORE ANIMAL FACTS"
+   }
+  }
+ ]
+}

@@ -447,8 +447,23 @@
   "creature": "none",
   "setting": "pop scenes, groove music, 23s",
   "twist": "Sun keeps tides going; effects on seasons slow, not overnight",
+  "posted": "scheduled",
+  "youtube": "YouTube Short, scheduled public 2026-12-29 18:00: https://www.youtube.com/watch?v=dRg8TYBPtXI",
+  "scheduled_for": "2026-12-29 18:00",
+  "video_id": "dRg8TYBPtXI",
+  "url": "https://www.youtube.com/watch?v=dRg8TYBPtXI"
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "flamingo-one-leg",
+  "title": "FLAMINGO ONE LEG",
+  "story_type": "scenario",
+  "premise": "Why flamingos stand on one leg: 2017 Georgia Tech study (passive balance, little muscle effort, even in a dead bird) and Philadelphia Zoo study (more one-legged in cooler weather, heat saving) (news.gatech.edu, Live Science)",
+  "creature": "none",
+  "setting": "pop scenes, groove music, 21s",
+  "twist": "Two studies, two reasons",
   "posted": false,
-  "planned_for": "2026-12-29 18:00",
-  "youtube": "not uploaded: Windsor 1 upload/day cap (otters used today's)"
+  "planned_for": "2026-12-30 18:00",
+  "youtube": "not uploaded: Windsor weekly YouTube upload limit reached (1 upload/week on free plan; resets Monday midnight Pacific)"
  }
 ]
